@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-29T00:04:29.050074+00:00",
+  "checked_at": "2026-11-29T03:44:16.244954+00:00",
   "total": 88,
-  "feeds_connected": 48,
+  "feeds_connected": 46,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -542,8 +542,8 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://www.strongerbyscience.com/feed/",
+      "status": "unavailable",
+      "feed_url": null,
       "recent_items": 0
     },
     {
@@ -737,7 +737,7 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "homepage_only",
+      "status": "unavailable",
       "feed_url": null,
       "recent_items": 0
     },
@@ -763,8 +763,8 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://e3rehab.com/feed/",
+      "status": "unavailable",
+      "feed_url": null,
       "recent_items": 0
     },
     {
@@ -776,9 +776,9 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://www.barbellmedicine.com/feed/",
-      "recent_items": 2
+      "status": "unavailable",
+      "feed_url": null,
+      "recent_items": 0
     },
     {
       "id": "painscience",
@@ -958,9 +958,9 @@
       "kind": "官方团队",
       "platform": "公开发布",
       "language": "en",
-      "status": "homepage_only",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "recent_items": 4
     },
     {
       "id": "google-ai",
@@ -1127,7 +1127,7 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "homepage_only",
+      "status": "unavailable",
       "feed_url": null,
       "recent_items": 0
     },
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 4
+      "recent_items": 2
     },
     {
       "id": "reddit-ml",
