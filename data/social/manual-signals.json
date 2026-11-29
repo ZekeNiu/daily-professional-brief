@@ -1846,5 +1846,41 @@
     "observed_at": "2026-11-28T08:00:00+08:00",
     "date_verified": true,
     "platform": "官方发布 / 中文科技媒体"
+  },
+  {
+    "id": "manual-training-science-20261127-ssg-hiit",
+    "title": "Small-Sided Games vs Running-Based HIIT in Football",
+    "url": "https://www.buzzsprout.com/1917060/episodes/20186156-small-sided-games-vs-running-based-hiit-in-football-with-dr-alireza-rabbani-and-dr-martin-buchheit?t=0",
+    "domain": "运动科学",
+    "source_author": "Training Science Podcast",
+    "author_id": "training-science-podcast",
+    "published_at": "2026-11-27",
+    "observed_at": "2026-11-29T08:25:00+08:00",
+    "date_verified": true,
+    "platform": "播客"
+  },
+  {
+    "id": "manual-hpp-20261127-fatigue-adaptation",
+    "title": "45 Fatigue impairs adaptations",
+    "url": "https://zeno.fm/podcast/high-performance-physiology/",
+    "domain": "运动科学",
+    "source_author": "High Performance Physiology",
+    "author_id": "high-performance-physiology",
+    "published_at": "2026-11-27",
+    "observed_at": "2026-11-29T08:25:00+08:00",
+    "date_verified": true,
+    "platform": "播客"
+  },
+  {
+    "id": "manual-agent-deck-20261128-v11641",
+    "title": "Agent Deck v1.16.41",
+    "url": "https://github.com/asheshgoplani/agent-deck/releases/tag/v1.16.41",
+    "domain": "AI",
+    "source_author": "Agent Deck contributors",
+    "author_id": "agent-deck",
+    "published_at": "2026-11-28T11:59:00Z",
+    "observed_at": "2026-11-29T08:25:00+08:00",
+    "date_verified": true,
+    "platform": "GitHub Release"
   }
 ]

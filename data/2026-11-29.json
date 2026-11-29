@@ -1,0 +1,251 @@
+{
+  "date": "2026-11-29",
+  "title": "每日专业资讯简报｜2026-11-29",
+  "summary": {
+    "total": 11,
+    "counts": {
+      "运动科学": 4,
+      "运动健康": 5,
+      "AI": 2
+    },
+    "signal": "最重要的进展是：今天多项研究都在提醒专业实践把分类、监测和回归决策拆开——影像分类能定位损伤，设备能追踪动作，但真正改变训练或康复仍需任务特异的功能结局。"
+  },
+  "navigation": {
+    "prev": "2026-11-28",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：测量工具与损伤分类正变得更细，但精细标签只有与真实任务、纵向变化和决策阈值连接时才产生实践价值。",
+    "运动健康": "本板块重点：重返运动与疾病风险管理不能只靠时间或单项指标，应把功能标准、暴露背景和研究设计一起纳入判断。",
+    "AI": "本板块重点：高价值更新一端是可部署的长上下文Agent模型，另一端是模型文件和工具调用带来的新型供应链风险。"
+  },
+  "items": [
+    {
+      "id": "j-20261129-bamic-update",
+      "domain": "运动科学",
+      "title": "An update on the British athletics muscle injury classification system: general considerations, rectus femoris, hamstring T-junction and calf injury",
+      "short_title": "BAMIC更新扩展到股直肌、T形交界与小腿",
+      "priority": "重点关注",
+      "one_liner": "BAMIC两篇更新把原有MRI分级框架具体扩展到股直肌、腘绳肌T形交界和小腿损伤，但它仍是诊断与沟通框架，不是重返赛场判定工具。",
+      "what": "英国田径医疗团队发布两篇配套更新：第一篇处理通用原则与股直肌，第二篇处理腘绳肌T形交界和小腿损伤。更新延续BAMIC以损伤范围0–4级和解剖位置a/b/c类组织MRI信息的思路，并针对结构更复杂、原框架难以直接套用的部位给出应用说明。",
+      "why": "同一套术语覆盖更多高发部位，可减少影像报告、临床沟通和研究分组之间的错位；但分类更细并不自动提高预后或回归判断准确性。",
+      "practice": "可将BAMIC用于标准化MRI描述和分层康复假设，同时把疼痛、力量、跑跳能力、专项暴露和负荷耐受另行记录；不要用影像级别替代功能性重返运动标准。",
+      "evidence": "同行评审临床分类更新；两篇配套文章，基于专家经验与既有证据，未报告新的前瞻性预后验证。",
+      "confidence": "中",
+      "confidence_reason": "解剖应用范围和临床语言更新明确；对预后、治疗选择和重返运动的增量效度尚未由本次文章验证。",
+      "source": {
+        "label": "British Journal of Sports Medicine（Part 1）",
+        "url": "https://doi.org/10.1136/bjsports-2025-111293"
+      },
+      "references": [
+        {
+          "label": "British Journal of Sports Medicine（Part 2）",
+          "url": "https://doi.org/10.1136/bjsports-2025-111499"
+        }
+      ],
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-vitamin-d-athletes",
+      "domain": "运动科学",
+      "title": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers",
+      "short_title": "维生素D充足与更低应力性骨折风险相关",
+      "priority": "值得了解",
+      "one_liner": "11项研究、1765名精英运动员的系统综述显示，较高维生素D状态多与更低应力性骨折风险和更高骨密度相关，但证据主体仍是观察性研究。",
+      "what": "系统综述纳入11项研究、1765名精英运动员，其中85%为男性。5项应力性骨折研究中4项发现较高维生素D水平与更低风险相关，多数骨密度研究方向一致；一项补充试验中，高CTX骨吸收标志物比例下降25%（p=0.011）。",
+      "why": "结果支持把维生素D视为骨健康风险画像的一部分，尤其适用于室内、冬季训练或既往应力性骨损伤运动员；它没有证明单独补充维生素D即可预防骨折。",
+      "practice": "高风险队伍可把25(OH)D与能量可用性、月经/内分泌、骨负荷和既往骨伤联合评估；补充策略以纠正缺乏为目标，并复测而非无限加量。",
+      "evidence": "同行评审系统综述；11项研究、n=1765，证据等级IV，样本以男性为主。",
+      "confidence": "中",
+      "confidence_reason": "多个结局方向一致且覆盖精英运动员；观察性设计和性别不平衡限制因果与剂量结论。",
+      "source": {
+        "label": "Aging Research & Sports Medicine",
+        "url": "https://doi.org/10.1002/ars2.70143"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-smartphone-markerless",
+      "domain": "运动科学",
+      "title": "Smartphone-Based Markerless Motion Capture for Lower-Limb Biomechanical Assessment in Sport and Rehabilitation: A Scoping Review of Tool Diversity and Validation Practice",
+      "short_title": "手机无标记动作捕捉验证仍高度碎片化",
+      "priority": "重点关注",
+      "one_liner": "128项研究显示手机方案已大量进入步态与下肢评估，但只有1项研究涉及变向任务，且16.4%的研究没有报告任何效度指标。",
+      "what": "范围综述纳入128项研究：110项使用无标记方法，OpenCap占24项，自建流程59项；步态占57项（44.5%），只有1项研究变向。46项以三维动作捕捉为参照的研究中，二维方案几乎不报告骨盆与横断面运动；21项研究没有报告效度指标。",
+      "why": "工具普及速度快于验证标准。对跑跳切等高动态任务，现有证据远少于步态，且不同研究的参照系统、指标和误差表达难以直接比较。",
+      "practice": "选用手机动作捕捉时先锁定具体任务和关心的平面/关节，再查看该指标是否经过同任务验证；现场应用应保留重复测量误差和人工复核，不用单一总分代替动作解释。",
+      "evidence": "同行评审范围综述；128项研究，聚焦智能手机下肢生物力学工具与验证实践。",
+      "confidence": "中",
+      "confidence_reason": "覆盖面广且明确量化验证缺口；范围综述不比较各工具在统一任务上的性能。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43092819/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-womens-football-preseason",
+      "domain": "运动科学",
+      "title": "Muscle and thigh injury incidence rate and burden are higher during pre-season than in-season in senior women’s football players",
+      "short_title": "女足季前肌肉与大腿损伤负担更高",
+      "priority": "值得了解",
+      "one_liner": "164名成年女足球员的前瞻队列中，季前肌肉损伤率为2.40/1000小时，对应赛季内1.32/1000小时；股四头肌是季前突出部位。",
+      "what": "研究跨两个赛季、英西两国收集164名成年女足球员暴露与损伤，共记录212次损伤。季前肌肉损伤率2.40 vs 1.32/1000小时（p=0.021），大腿损伤率1.82 vs 0.67/1000小时（p=0.002）；相应负担也更高，季前股四头肌损伤比例突出。",
+      "why": "总伤数更多发生在漫长赛季内，但按暴露校正后季前风险更高，说明只看绝对伤病数会错过准备期的密集风险窗口。",
+      "practice": "女足季前应优先管理训练量跃升、股四头肌负荷耐受与比赛暴露，并以每1000小时发生率和损失天数共同追踪，而非简单压低训练。",
+      "evidence": "同行评审前瞻性队列；164名成年女足球员、212次损伤，覆盖2018–2024赛季数据。",
+      "confidence": "中",
+      "confidence_reason": "前瞻暴露记录和率比清楚；观察性数据不能确定季前风险由哪一项训练因素造成。",
+      "source": {
+        "label": "British Journal of Sports Medicine",
+        "url": "https://doi.org/10.1136/bjsports-2026-112071"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-achilles-anchor-repair",
+      "domain": "运动健康",
+      "title": "Mini-open Achilles Tendon Repair With or Without Suture Anchors: A Biomechanical and Ultrasonographic Comparative Study",
+      "short_title": "跟腱微创修复加锚钉未显示功能优势",
+      "priority": "值得了解",
+      "one_liner": "24例回顾性队列平均随访30个月，两种修复均有患侧缺陷；加锚钉未改善ATRS、LEFS或VISA-Ach评分。",
+      "what": "研究比较11例无锚钉和13例加锚钉微创跟腱修复，平均随访30个月。两组患侧均保留力矩与超声结构缺陷，患者报告结局无差异：ATRS p=0.89、LEFS p=0.65、VISA-Ach p=0.29；部分力矩变量反而趋向无锚钉组。",
+      "why": "更复杂的固定方式没有转化为可见的长期功能或症状收益，提示手术构型不能替代术后负荷恢复质量。",
+      "practice": "术后评估应同时看患者报告、踝跖屈力矩、跟腱结构和功能任务；不应仅因使用锚钉就假定康复更快或回归标准可放宽。",
+      "evidence": "同行评审回顾性队列，证据等级III；n=24，平均随访30个月。",
+      "confidence": "低",
+      "confidence_reason": "结局维度较完整；样本小且非随机，组间选择和手术差异可能影响结果。",
+      "source": {
+        "label": "Foot & Ankle International",
+        "url": "https://doi.org/10.1177/10711007261504444"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-aclr-cartilage-restoration",
+      "domain": "运动健康",
+      "title": "Clinical outcomes of combined anterior cruciate ligament reconstruction and cartilage restoration procedures: A systematic review",
+      "short_title": "ACL重建合并软骨修复可改善，但技术优劣未定",
+      "priority": "值得了解",
+      "one_liner": "13项研究、380人总体显示功能和疼痛改善、重返运动率83.6%，但异质性极高且各合并术式的预测区间均跨过无效线。",
+      "what": "系统综述纳入13项研究、380名患者。总体功能、疼痛和活动水平效应量分别为2.35、1.41和1.56，但I²均超过92%，预测区间均包含零；4项研究报告重返运动率83.6%。6项研究为IV级证据。",
+      "why": "患者总体常有改善，不等于某一种软骨修复技术更优；现有间接比较很容易被缺损大小、位置和患者选择混杂。",
+      "practice": "合并手术后的决策应记录软骨缺损特征和ACL功能目标，康复进度按两种组织的限制整合；不要用83.6%的合并重返率承诺个体结果。",
+      "evidence": "同行评审系统综述；13项研究、n=380，以低等级观察性研究为主。",
+      "confidence": "中",
+      "confidence_reason": "总体方向一致；异质性和低等级设计使技术比较与个体预测不稳定。",
+      "source": {
+        "label": "The Knee",
+        "url": "https://doi.org/10.1016/j.knee.2026.104690"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-mpfl-rts",
+      "domain": "运动健康",
+      "title": "Return to sport after medial patellofemoral ligament reconstruction: A systematic review of criteria and outcomes",
+      "short_title": "MPFL术后回归仍过度依赖时间",
+      "priority": "重点关注",
+      "one_liner": "38项研究、2133膝显示91.6%重返运动，但84%的研究使用时间标准，只有34%采用条件性功能标准。",
+      "what": "系统综述纳入38项研究、2133膝，平均年龄21岁，女性占62%。总体重返运动率91.6%，平均6.4个月，恢复至原水平者79.3%；84%研究以时间作为放行标准，只有34%报告条件性标准，42%描述活动进阶。",
+      "why": "高重返率掩盖了决策过程薄弱：时间可以描述愈合窗口，却不能证明力量、控制、心理准备和专项负荷已经恢复。",
+      "practice": "MPFL术后可把时间作为最低门槛，再加入股四头肌与髋部力量、单腿任务、变向/落地、症状反应和训练暴露进阶；报告回归时区分参与、原水平和表现恢复。",
+      "evidence": "同行评审系统综述；38项研究、2133膝，回归标准报告质量不一。",
+      "confidence": "中",
+      "confidence_reason": "样本覆盖广且标准缺口量化明确；研究间手术、康复和运动定义差异较大。",
+      "source": {
+        "label": "The Knee",
+        "url": "https://doi.org/10.1016/j.knee.2026.104702"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-resistance-amyloid-rct",
+      "domain": "运动健康",
+      "title": "Effects of a 24-week resistance exercise programme on brain amyloid and Alzheimer's disease blood-based biomarkers: the AGUEDA randomised controlled trial",
+      "short_title": "24周抗阻训练未改变总体阿尔茨海默病标志物",
+      "priority": "值得了解",
+      "one_liner": "90名认知正常、缺乏运动的65–80岁成人中，每周3次抗阻训练24周未使脑淀粉样蛋白或血液标志物优于候补对照。",
+      "what": "随机试验纳入90名认知正常且缺乏运动的65–80岁成人，干预为24周、每周3次、每次约60分钟监督抗阻训练。总体脑淀粉样蛋白和血液ptau217/Aβ1-42等标志物组间无显著差异。13名APOE4携带者的探索分析显示淀粉样蛋白上升减缓（p=0.009），但样本不足以可靠检验该亚组效应。",
+      "why": "研究直接否定了‘短期抗阻训练必然改变阿尔茨海默病生物标志物’的强推断，同时不否定其力量、功能和一般健康收益。",
+      "practice": "为老年人安排抗阻训练时，继续以力量、功能和跌倒风险等已支持结局为主要目标；不要把24周方案宣传为已证实的淀粉样蛋白干预。",
+      "evidence": "同行评审随机对照试验；n=90，认知正常、缺乏运动的65–80岁成人，24周监督训练。",
+      "confidence": "高",
+      "confidence_reason": "随机设计和总体阴性结果明确；APOE4分析仅13人，不能改变主要结论。",
+      "source": {
+        "label": "British Journal of Sports Medicine",
+        "url": "https://doi.org/10.1136/bjsports-2026-112113"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-fracture-activity-cohort",
+      "domain": "运动健康",
+      "title": "Is participation in muscle-strengthening exercise or aerobic physical activity associated with lower fracture risk? A nationwide cohort study",
+      "short_title": "力量与有氧活动均关联更低骨折风险",
+      "priority": "快讯",
+      "one_liner": "韩国208万名50岁以上成人随访3.4年，力量训练与任何骨折风险HR 0.88、有氧活动HR 0.98；两者同时达标关联最强。",
+      "what": "全国队列纳入2,080,254名韩国50岁以上成人，随访中位3.4年并记录64,419次骨折。相对不活动者，力量训练与任何骨折风险HR 0.88（95%CI 0.85–0.93），有氧活动HR 0.98（0.96–0.996）；两类活动同时达标时关联更强，力量训练每周4–6天的关联最明显。",
+      "why": "结果支持骨折预防不应只强调有氧活动，肌力活动可能提供独立价值；但频率曲线来自自报行为，不能直接解释为最佳处方剂量。",
+      "practice": "中老年运动方案可同时纳入有氧、渐进抗阻和平衡训练；每周4–6天的观察关联不等于需要高频高负荷训练，剂量仍应按能力与恢复安排。",
+      "evidence": "同行评审全国观察性队列；n=2,080,254，韩国50岁以上成人，中位随访3.4年。",
+      "confidence": "中",
+      "confidence_reason": "样本巨大且结局事件充足；活动自报和健康参与者偏倚不允许因果处方推断。",
+      "source": {
+        "label": "British Journal of Sports Medicine",
+        "url": "https://doi.org/10.1136/bjsports-2026-112051"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-xing41-preview",
+      "domain": "AI",
+      "title": "Xing4.1-Preview: a 285B sparse MoE model with native 1M context",
+      "short_title": "Xing4.1预览版开放1M上下文模型",
+      "priority": "值得了解",
+      "one_liner": "Xing4.1-Preview以285B总参数、17B激活参数和原生1M上下文发布，采用Apache-2.0许可，并披露在昇腾910C与MindSpore上的训练路径。",
+      "what": "TeleChat/Xing团队发布Xing4.1-Preview稀疏MoE检查点：总参数285B、每token激活17B，原生上下文1M，面向Agent与长任务；模型卡称训练使用8192张Ascend 910C和MindSpore，并以Apache-2.0开放。",
+      "why": "它同时提供长上下文、开放权重和国产软硬件训练路径，适合评估长文档、代码库和Agent工作流；预览版基准仍主要来自团队自报。",
+      "practice": "先用真实长任务测试检索保持、工具调用、显存与吞吐，再决定是否进入生产；对1M上下文需评估有效信息利用而非只验证能否载入。",
+      "evidence": "官方模型卡与技术报告；预览检查点，官方基准，尚缺充分独立复现。",
+      "confidence": "中",
+      "confidence_reason": "模型规格、许可和发布物可核验；实际长上下文质量与部署成本主要依赖团队数据。",
+      "source": {
+        "label": "Hugging Face / XingChen-AGI",
+        "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+      },
+      "references": [
+        {
+          "label": "技术报告",
+          "url": "https://arxiv.org/abs/2611.22115"
+        }
+      ],
+      "limit": ""
+    },
+    {
+      "id": "j-20261129-malicious-gguf",
+      "domain": "AI",
+      "title": "Malicious GGUF models on Hugging Face: appended binaries and chat-template tool hijacking",
+      "short_title": "GGUF模型文件开始承载代理链路攻击",
+      "priority": "重点关注",
+      "one_liner": "一次对327万公开仓库的扫描报告5个恶意GGUF仓库、累计2428次下载；下载量不是感染数，且攻击仍需用户或Agent执行指令。",
+      "what": "MalSpark在11月26日扫描3,273,389个公开仓库，报告5个恶意GGUF仓库：2个在文件尾附加Windows RAT并污染聊天模板，3个试图通过模板劫持Agent工具调用。到11月27日累计下载2428次；这不等于2428台设备被感染，单纯加载也未完成攻击，仍需命令被执行。后续查询显示相关仓库已不可用，但未见Hugging Face正式复盘。",
+      "why": "本地模型通常被当作静态权重，GGUF又常绕过传统软件供应链检查；当模型进入有Shell或工具权限的Agent，聊天模板本身也成为执行链的一部分。",
+      "practice": "下载前固定仓库、提交与哈希；检查GGUF尾部异常数据和模板内容；模型运行环境默认禁网、只读和最小工具权限，并对生成命令保留人工确认。",
+      "evidence": "安全研究团队扫描报告与公开仓库状态核查；5个仓库、2428次下载，攻击未由独立实验室完整复现。",
+      "confidence": "中",
+      "confidence_reason": "样本、文件结构和攻击链描述具体；缺少平台官方说明、受害确认和独立复现。",
+      "source": {
+        "label": "MalSpark Research",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "今天最应采取的动作是把‘标签’和‘决策’拆开。BAMIC、手机动作捕捉和术后时间都能组织信息，但训练与回归仍要由功能任务、负荷耐受和纵向变化共同决定。",
+    "阴性结果同样能改变实践：24周抗阻训练没有改变总体阿尔茨海默病标志物，因此老年训练的主要承诺仍应落在力量、功能和跌倒风险，而不是尚未证实的疾病生物学效应。",
+    "AI团队需要把模型权重纳入软件供应链管理。哈希、沙箱、最小工具权限和命令确认不再只是代码包的要求，也适用于GGUF及其聊天模板。"
+  ],
+  "trends_url": "data/trends/2026-11-29.json"
+}

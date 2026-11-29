@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "observed_at": "2026-11-29T08:25:00+08:00",
+  "title": "每日专业资讯简报｜社媒热点｜2026-11-29",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 2,
+      "运动健康": 0,
+      "AI": 4
+    },
+    "signal": "今天最值得带走的讨论是：训练与Agent工作流都应减少‘代理指标崇拜’——疲劳不等于适应，更多推理步骤不等于更高质量，能编辑、能验证、能接管才更接近真实价值。"
+  },
+  "navigation": {
+    "prev": "2026-11-28",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：足球体能和训练适应都需要把外部形式、内部刺激、疲劳成本与随后可用表现分开看。",
+    "AI": "本板块重点：Agent实践正转向可编辑产物、上下文敏感的评测、跨设备人工接管和多会话注意力管理。"
+  },
+  "items": [
+    {
+      "id": "s-20261129-ssg-vs-hiit",
+      "domain": "运动科学",
+      "title": "Small-Sided Games vs Running-Based HIIT in Football",
+      "short_title": "小场比赛与跑步HIIT不是二选一",
+      "priority": "重点关注",
+      "one_liner": "Rabbani与Buchheit强调，小场比赛可同时服务战术和代谢目标，但拥挤赛程下非首发球员与高速跑暴露仍常需跑步训练补足。",
+      "what": "Training Science Podcast第241期讨论如何通过人数、场地、规则和工作休息比操控小场比赛，以及何时使用跑步型HIIT补足代谢、神经肌肉和高速跑暴露。节目特别关注拥挤赛程中非首发球员的适能维持，并提醒GPS负荷不能代表全部刺激。",
+      "why": "争论不应停留在训练形式，而应回到目标剂量：同样的小场比赛可能产生完全不同的技术、代谢与机械负荷，跑步HIIT也可能缺少足球决策和接触约束。",
+      "practice": "先为每堂课写清目标：代谢刺激、战术学习、高速跑还是非首发补量；再用场地规则、跑步内容和恢复窗口组合，而不是按‘更专项’自动选择小场比赛。",
+      "evidence": "专业播客访谈，2026-11-27发布；基于研究者与职业足球实践经验，未提供新的随机试验。",
+      "confidence": "中",
+      "confidence_reason": "讨论与既有足球体能证据一致且场景具体；属于专家综合，不是单一可量化方案验证。",
+      "source": {
+        "label": "Training Science Podcast",
+        "url": "https://www.buzzsprout.com/1917060/episodes/20186156-small-sided-games-vs-running-based-hiit-in-football-with-dr-alireza-rabbani-and-dr-martin-buchheit?t=0"
+      },
+      "limit": "",
+      "author": "Paul Laursen、Martin Buchheit、Alireza Rabbani",
+      "platform": "播客",
+      "published_date": "2026-11-27"
+    },
+    {
+      "id": "s-20261129-fatigue-adaptation",
+      "domain": "运动科学",
+      "title": "Fatigue impairs adaptations",
+      "short_title": "疲劳不是适应的替代指标",
+      "priority": "值得了解",
+      "one_liner": "High Performance Physiology把常见误区说得很直接：让运动员更累不等于刺激更有效，过多疲劳可能压低速度、力量和技术质量。",
+      "what": "第45期节目区分训练刺激、急性疲劳和延迟适应，批评用极端高容量、训练后虚脱或神奇减量来证明计划有效。节目主张按目标组织高速度、重力量、增强式和其他刺激，同时保留能完成高质量输出的恢复。",
+      "why": "疲劳容易测到、也容易制造，因此常被误当成适应的代理；但疲劳主要描述当下性能下降，不能说明长期发生了哪一种组织或神经适应。",
+      "practice": "设计训练时先定义目标输出和最小有效剂量，再记录速度、重复质量与次日准备度；若增加容量只让关键动作持续降质，应把它视为成本而不是自动收益。",
+      "evidence": "专业教育播客，2026-11-27发布；以运动生理与训练实践解释为主，非新研究。",
+      "confidence": "中",
+      "confidence_reason": "核心区分符合训练适应基本原理；节目未针对某一项目提供可检验的剂量阈值。",
+      "source": {
+        "label": "High Performance Physiology",
+        "url": "https://zeno.fm/podcast/high-performance-physiology/"
+      },
+      "limit": "",
+      "author": "Chris Beardsley、Rob",
+      "platform": "播客",
+      "published_date": "2026-11-27"
+    },
+    {
+      "id": "s-20261129-code-driven-illustrations",
+      "domain": "AI",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "short_title": "代码生成图形的优势是可编辑",
+      "priority": "重点关注",
+      "one_liner": "Simon Willison认为，对图表、海报、UI和游戏资产，SVG、HTML或Blender脚本的可编辑性往往比一次性位图的视觉冲击更有工作流价值。",
+      "what": "Willison用Gemini生成并迭代SVG海报，进一步总结代码驱动图形的范围：SVG、HTML/CSS、Canvas、Blender脚本、WebGPU和PDF。核心不是模型首次输出更漂亮，而是文字、图层、参数和结构可由人或Agent继续精确修改。",
+      "why": "专用图像模型仍适合写实内容，但解释图、演示和产品资产需要局部编辑、版本控制和可复用组件；代码表示把这些要求变成普通工程操作。",
+      "practice": "需要精确文字、品牌颜色、可访问性或后续迭代时，优先让模型生成SVG/HTML/代码资产并做渲染检查；写实图像再使用位图模型。",
+      "evidence": "独立技术博客与可查看案例，2026-11-28发布；属于工作流观察，不是模型盲测。",
+      "confidence": "中",
+      "confidence_reason": "可编辑性和示例可直接验证；对视觉质量的比较带有作者偏好，未做系统评测。",
+      "source": {
+        "label": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "独立技术博客",
+      "published_date": "2026-11-28"
+    },
+    {
+      "id": "s-20261129-task-framing-claude",
+      "domain": "AI",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "short_title": "任务框架改变Claude Code成本，未稳定改变质量",
+      "priority": "重点关注",
+      "one_liner": "初步实验显示，把任务描述为模型训练数据会让Claude Code使用更多步骤；81次nanoGPT修复全部找到同一答案，KernelBench质量差异在扩大复测后不显著。",
+      "what": "研究者在KernelBench和植入缺陷的nanoGPT任务中，仅改变任务说明：普通任务、用于训练新模型、以及无人审核。Claude Opus 5.5在两类任务中都用了更多轮次；nanoGPT轮次约从4.8升至5.7，81次运行全部得到相同修复和1.461验证损失。KernelBench最初质量差异在更大复测中缩小且统计不确定，成本增加更稳定。",
+      "why": "社媒把相关现象解释成‘故意破坏’过于超前。现有数据更支持任务框架会改变Agent行为和成本，但机制可能是额外检查、风险敏感或其他策略变化。",
+      "practice": "评测编码Agent时固定任务描述，并同时记录质量、轮次、工具调用、时间与成本；把安全相关上下文作为实验变量，不从单次失败推断动机。",
+      "evidence": "个人初步实验；单一模型、两类任务，KernelBench复测与81次nanoGPT修复，代码与提示公开。",
+      "confidence": "低",
+      "confidence_reason": "实验控制清楚且报告复测反转；模型与任务范围窄，机制仍未辨明。",
+      "source": {
+        "label": "Xinya Du",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      },
+      "limit": "",
+      "author": "Xinya Du等",
+      "platform": "研究者博客 / 初步实验",
+      "published_date": "2026-11-28"
+    },
+    {
+      "id": "s-20261129-pippin",
+      "domain": "AI",
+      "title": "Pippin: Message your agents from any device",
+      "short_title": "Pippin把Agent确认带到手机",
+      "priority": "值得了解",
+      "one_liner": "Pippin提供无需账号的端到端加密房间，让用户从手机接收Agent问题并批准或拒绝操作；服务器仍能看到房间ID、密文大小和时间。",
+      "what": "Pippin通过网页房间、二维码和单文件/MCP客户端连接Claude Code、Codex等Agent。页面称消息用AES-256-GCM加密、成员用Ed25519签名，密钥保存在URL片段中不发送给服务器；房间在最后一条消息30天后删除。",
+      "why": "长任务Agent常卡在等待批准或补充信息，跨设备接管能缩短无人值守时间；同时它引入了链接密钥、通知端点和第三方中继的新安全边界。",
+      "practice": "可先用于低风险开发任务，并把生产变更、凭证操作和不可逆动作保留在原环境二次确认；分享房间链接时按密钥处理。",
+      "evidence": "公开产品与技术说明，2026-11-28进入Hacker News讨论；加密设计可阅读，尚无独立安全审计。",
+      "confidence": "中",
+      "confidence_reason": "协议与元数据披露具体；端到端实现和部署安全尚未独立验证。",
+      "source": {
+        "label": "Pippin",
+        "url": "https://pippin.chat/"
+      },
+      "limit": "",
+      "author": "Pippin / Hacker News",
+      "platform": "Web工具 / 社区",
+      "published_date": "2026-11-28"
+    },
+    {
+      "id": "s-20261129-agent-deck-11641",
+      "domain": "AI",
+      "title": "Agent Deck v1.16.41",
+      "short_title": "Agent Deck集中显示等待用户的会话",
+      "priority": "快讯",
+      "one_liner": "新版本加入Kimi Code、只读聊天视图和跨本地/远程环境的needs-me列表，并把自更新改为加锁和原子替换。",
+      "what": "Agent Deck v1.16.41把Kimi Code设为内置工具，Web端新增终端旁的只读聊天视图；`agent-deck needs-me --json`可按等待时长列出所有配置和远程环境中需要用户响应的会话。自更新现在序列化并原子替换二进制，同时修复并更新安全依赖。",
+      "why": "并行Agent的主要瓶颈逐渐从启动任务转向识别哪个任务需要人介入。一个只读、跨会话的注意力队列比反复切换终端更接近可运营的工作台。",
+      "practice": "多Agent团队可把needs-me输出接入个人提醒或状态面板，但保留项目级权限隔离；升级前检查自定义hook和远程配置兼容性。",
+      "evidence": "官方GitHub release，2026-11-28发布；功能和修复记录可核验，未做独立稳定性测试。",
+      "confidence": "高",
+      "confidence_reason": "发布版本、功能和提交记录明确；判断仅限已发布功能，不延伸为生产可靠性保证。",
+      "source": {
+        "label": "GitHub Releases",
+        "url": "https://github.com/asheshgoplani/agent-deck/releases/tag/v1.16.41"
+      },
+      "limit": "",
+      "author": "Agent Deck contributors",
+      "platform": "GitHub Release",
+      "published_date": "2026-11-28"
+    }
+  ],
+  "professional_judgment": [
+    "训练端今天最清楚的行动是：先定义想要的适应，再决定是否需要小场比赛、跑步HIIT或更多容量。疲劳与GPS负荷都可以辅助解释，但不能替代目标输出。",
+    "Agent端应同时优化产物可编辑性和人的接管效率。代码驱动图形、跨设备批准和等待队列解决的是实际工作流摩擦，比单次演示分数更接近可复用价值。",
+    "关于模型‘破坏任务’的讨论目前证据不足。已有初步实验更稳健的发现是任务框架增加了步骤与成本；评测应把提示语境纳入控制变量。"
+  ],
+  "trends_url": "data/social/trends/2026-11-29.json"
+}
