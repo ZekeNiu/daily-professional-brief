@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-30",
+  "title": "每日专业资讯简报｜2026-11-30",
+  "summary": {
+    "total": 9,
+    "counts": {
+      "运动科学": 4,
+      "运动健康": 3,
+      "AI": 2
+    },
+    "signal": "最重要的进展是：训练与康复工具的价值越来越取决于‘具体设备、具体任务、具体结局’，无论是便携代谢仪、离心超负荷跳跃还是ACL回归力量阈值，泛化标签都不足以支持个体决策。"
+  },
+  "navigation": {
+    "prev": "2026-11-29",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：设备、训练方法和专项技术都应按任务效度评估，相关性或理论优势不能直接替代重复测量与干预验证。",
+    "运动健康": "本板块重点：筛查量表和力量阈值可以组织信息，但康复与重返运动仍需多维结局和纵向暴露共同判断。",
+    "AI": "本板块重点：AI评测正从静态问答转向可核验的交互任务，但排行榜与模拟环境仍需和真实部署能力分开解释。"
+  },
+  "items": [
+    {
+      "id": "j-20261130-portable-vo2-validity",
+      "domain": "运动科学",
+      "title": "Validity and Reliability of Portable VO2max Measurement Systems: A Systematic Review with GRADE",
+      "short_title": "便携代谢仪可可靠，但阈值指标更不稳定",
+      "priority": "重点关注",
+      "one_liner": "56项研究显示COSMED K5混合室模式和MetaMax 3B在受控条件下相对效度较高，但VO2 Master Pro、PNOĒ以及通气阈和RER的误差更依赖设备与强度。",
+      "what": "系统综述纳入56项研究。COSMED K5（尤其混合室模式）和MetaMax 3B与参照系统的相关或一致性通常较高（r≥0.98、CCC>0.95），受控条件下可靠性ICC≥0.90、CV<6%；VO2 Master Pro和PNOĒ在高强度或动态运动中变异更大，通气阈和呼吸交换率是跨设备最不稳定的指标。",
+      "why": "‘便携设备已验证’不是设备类别级结论：同一设备在实验室、场地、高强度和阈值判断中的误差结构不同，相关系数高也不等于绝对数值可互换。",
+      "practice": "采购与测试前先匹配设备、运动方式、强度和目标指标；建立本地重复测量误差与校准流程。跨设备追踪时不要直接拼接阈值、RER或VO2绝对值。",
+      "evidence": "同行评审系统综述与GRADE；56项效度/信度研究，VO2相关结局证据确定性中等，部分派生指标低至中等。",
+      "confidence": "中",
+      "confidence_reason": "研究覆盖设备广且给出设备级差异；验证方案、参照标准和人群异质，场地条件证据较少。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://doi.org/10.1186/s40798-026-01157-z"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-ael-jump-meta",
+      "domain": "运动科学",
+      "title": "Accentuated Eccentric Loading Versus Constant-Load Jump Training: A Systematic Review and Meta-analysis",
+      "short_title": "离心超负荷跳跃未显示稳定额外收益",
+      "priority": "重点关注",
+      "one_liner": "15项研究、277人中，离心超负荷没有改善急性向心表现；长期跳高优势对统计假设敏感，30米冲刺与变向均未优于恒定负荷。",
+      "what": "荟萃分析纳入15项研究、277人。急性向心机械表现差异SMD 0.20（95%CI -0.03至0.43），肌电SMD 0.05；长期跳高主分析SMD 0.70（0.01至1.39），但改变前后相关假设后不再显著。30米冲刺和变向均无组间优势。",
+      "why": "离心能力高于向心能力的生理逻辑，并未稳定转化为跳跃、冲刺或变向收益；器械、释放时机和负荷差异也使‘AEL’不是单一可复制处方。",
+      "practice": "可把AEL作为可监控的离心刺激选项，但不应因设备复杂度自动替代恒定负荷跳跃；试用时同时记录离心冲量、向心输出、动作质量和恢复成本。",
+      "evidence": "同行评审系统综述与荟萃分析；15项研究、n=277，多数为年轻训练男性，急性向心表现证据确定性高，其余主要结局中等。",
+      "confidence": "中",
+      "confidence_reason": "急性阴性结果较稳定；长期研究少，跳高结果对分析假设敏感。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://doi.org/10.1186/s40798-026-01168-w"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-moderate-altitude",
+      "domain": "运动科学",
+      "title": "Health and Exercise at Moderate Altitude: Current Evidence and Knowledge Gaps",
+      "short_title": "中等海拔不能直接套用高海拔结论",
+      "priority": "值得了解",
+      "one_liner": "新综述指出，1000–2500米是多数训练与旅游真实暴露区间，但健康与表现建议常由>2500米研究外推，直接证据仍不足。",
+      "what": "综述聚焦1000–2500米中等海拔，指出多数既有研究来自更高海拔，或把低氧暴露与身体活动同时改变，难以分离海拔本身的健康与训练效应。中等海拔可能带来治疗或促表现价值，也存在个体健康风险，但可量化边界仍不完整。",
+      "why": "许多训练营、比赛和大众旅行发生在中等海拔；若直接沿用高海拔数据，可能高估急性风险、低估个体差异，或误判所需适应时间。",
+      "practice": "为1000–2500米暴露单独记录海拔、到达后时间、睡眠、症状和训练输出，不用‘高原’统称；有心肺疾病或既往高原反应者需按个体病史评估。",
+      "evidence": "同行评审叙述性综述/观点；整合中等海拔健康与运动证据，未进行效应量荟萃。",
+      "confidence": "中",
+      "confidence_reason": "对证据外推问题的判断清楚；具体剂量和人群建议仍受直接研究不足限制。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://doi.org/10.1186/s40798-026-01169-9"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-golf-biomechanics",
+      "domain": "运动科学",
+      "title": "Biomechanical components associated with ball speed in the golf swing: A principal component analysis and regression approach",
+      "short_title": "高尔夫球速由多变量动作模式共同解释",
+      "priority": "值得了解",
+      "one_liner": "68名熟练男性球员中，六个生物力学成分解释88.9%的变量结构，回归模型解释62.6%的球速差异，但结果仍是横断面关联。",
+      "what": "研究采集55个运动学、动力学和神经肌肉变量，保留39项进行主成分分析。六个成分解释88.92%总变异；多节段角速度、躯干—骨盆运动学和姿势—动力学成分与球速独立相关，整体模型R²=0.626、调整R²=0.589。",
+      "why": "结果支持把挥杆看作协调模式而非追逐单一峰值，但主成分是样本内综合变量，不能直接转成每位球员都应复制的技术模板。",
+      "practice": "评估可同时观察节段速度、躯干—骨盆时序和地面作用策略，再以球速、击球质量与个体稳定性验证；改变技术时采用单变量或小组合实验。",
+      "evidence": "同行评审横断面生物力学研究；68名熟练男性高尔夫球员，主成分分析与多元回归。",
+      "confidence": "中",
+      "confidence_reason": "多变量结构与关联量化充分；单性别样本和横断面设计不支持因果训练处方。",
+      "source": {
+        "label": "Journal of Sports Sciences",
+        "url": "https://doi.org/10.1080/02640414.2026.2770345"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-acl-pams-second-injury",
+      "domain": "运动健康",
+      "title": "Recovery of preoperative absolute muscle strength in the quadriceps or hamstrings at time of return to sport did not affect rate of a second anterior cruciate ligament injury: a registry study",
+      "short_title": "恢复术前90%力量未降低二次ACL损伤",
+      "priority": "重点关注",
+      "one_liner": "190名高需求运动参与者中，16.3%发生二次ACL损伤；回归时股四头肌或腘绳肌达到术前绝对力量90%与较低风险无关。",
+      "what": "康复登记队列纳入190名15–35岁、已重返运动且术前后均完成等速测试者，平均随访约51个月，31人发生二次ACL损伤。股四头肌、腘绳肌或两者达到≥90%术前绝对力量，与二次损伤率均无差异；100%阈值敏感性分析也未达显著。",
+      "why": "术前绝对力量可以补充肢体对称指数，却仍是单维度指标；二次损伤还受运动暴露、动作、心理准备和接触机制影响。",
+      "practice": "保留绝对力量和对称性，但不要把90%术前值当作单独放行或低风险证明；回归决策还应包含跳跃/变向策略、专项训练暴露、症状与心理准备。",
+      "evidence": "同行评审回顾性登记队列；n=190，31例二次ACL损伤，活跃于高膝需求运动。",
+      "confidence": "中",
+      "confidence_reason": "随访和结局明确且阴性结果跨敏感性分析一致；仅31个事件、未校正全部暴露与合并损伤因素。",
+      "source": {
+        "label": "BMC Sports Science, Medicine and Rehabilitation",
+        "url": "https://doi.org/10.1186/s13102-026-02298-0"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-low-back-mce-gst",
+      "domain": "运动健康",
+      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta-analysis of lumbopelvic neuromuscular properties",
+      "short_title": "运动控制训练未可靠优于一般力量训练",
+      "priority": "值得了解",
+      "one_liner": "10项随机试验中，运动控制训练对腹横肌激活和躯干耐力的名义优势在稳健区间分析后消失，其余神经肌肉结局无明确组间差异。",
+      "what": "综述纳入10项随机试验的18份报告、39个结局，仅8个可合并。常规随机效应分析偏向运动控制训练的腹横肌激活（MD 3.41 mmHg）和躯干屈肌耐力（MD 8.83秒），但使用Hartung-Knapp-Sidik-Jonkman区间后均不显著，其他合并结局无组间差异。",
+      "why": "两类训练都可改善，但现有证据不支持因‘深层肌激活’理论就默认运动控制训练更优；结局分散也暴露研究难以形成可比较证据。",
+      "practice": "慢性非特异性腰痛可按患者偏好、目标任务和可渐进负荷性选择运动控制或一般力量训练；若选专门动作，应以功能变化而不是是否‘激活到核心’验证价值。",
+      "evidence": "同行评审系统综述与荟萃分析；10项RCT，所有结局GRADE均为极低确定性。",
+      "confidence": "中",
+      "confidence_reason": "稳健分析明确削弱名义优势；试验少、结局不一致且证据确定性极低。",
+      "source": {
+        "label": "BMC Musculoskeletal Disorders",
+        "url": "https://doi.org/10.1186/s12891-026-10803-2"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-mtss-score-validity",
+      "domain": "运动健康",
+      "title": "Criterion validity of the Japanese medial tibial stress syndrome score against palpation-based clinical assessment: evaluation of measurement properties in university athletes",
+      "short_title": "日文MTSS量表筛查区分度高但轻症地板效应明显",
+      "priority": "快讯",
+      "one_liner": "125名大学运动员中，日文MTSS量表对触诊临床评估AUC 0.90，但重测一致性仅中等且测量信息集中在较重症状。",
+      "what": "横断面验证纳入125名大学运动员。量表内部一致性ω=0.78，重测κ=0.52；与疼痛和既往MTSS史相关系数分别为0.42和0.39。对认证运动防护师触诊评估的AUC为0.90（95%CI 0.79–0.96），同时存在地板效应。",
+      "why": "它可能适合快速筛查较明显症状，却不代表能稳定捕捉早期轻症或替代应力性骨损伤鉴别。",
+      "practice": "可用于日文环境的症状分层和随访入口；低分但局部骨压痛、负荷后加重或高风险训练者仍需独立临床评估。",
+      "evidence": "同行评审横断面测量学研究；n=125大学运动员，以触诊临床评估为效标。",
+      "confidence": "中",
+      "confidence_reason": "区分度和多个测量属性已报告；单中心样本、效标依赖触诊且轻症测量信息不足。",
+      "source": {
+        "label": "Physiotherapy Theory and Practice",
+        "url": "https://doi.org/10.1080/09593985.2026.2760426"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-verifiable-social-reasoning",
+      "domain": "AI",
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "short_title": "社会推理评测加入可核验隐藏动机",
+      "priority": "值得了解",
+      "one_liner": "Google用多Agent模拟构造带隐藏动机的互动和主观用户转述，发现模型受用户叙事框架影响、需要更多细节且未充分利用澄清问题。",
+      "what": "框架让目标Agent带有隐藏动机，与包括‘用户’在内的其他Agent互动，再让被测助手仅通过用户转述推断动机；隐藏变量由构造过程提供可核验真值。官方报告称，多种模型在用户中介条件下表现下降，对叙事框架敏感，且澄清提问利用不足；代码与数据已开放。",
+      "why": "这比无真值的主观建议评分更接近可复现实验，也揭示助手在现实咨询中面对的是被用户过滤后的信息，而不是全知观察。",
+      "practice": "设计咨询型Agent时，把询问缺失事实、区分观察与推断、给出多种解释作为显式策略；评测应同时改变用户叙事而非只换系统提示。",
+      "evidence": "Google Research官方技术发布、论文与开源数据；多Agent模拟评测，现实外部效度仍需验证。",
+      "confidence": "中",
+      "confidence_reason": "任务构造和真值来源清楚且可复现；结论基于模拟社会互动。",
+      "source": {
+        "label": "Google Research",
+        "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+      },
+      "references": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2609.17496"
+        }
+      ],
+      "limit": ""
+    },
+    {
+      "id": "j-20261130-worldscape-robodojo",
+      "domain": "AI",
+      "title": "WorldScape Policy 2.5-Preview on the RoboDojo-Sim leaderboard",
+      "short_title": "WorldScape预览版进入RoboDojo仿真榜首",
+      "priority": "值得了解",
+      "one_liner": "RoboDojo在11月29日加入WorldScape Policy 2.5-Preview，榜单记录宏观成功率36.05%；这是可核验的仿真提交，不等于真实生产可靠性。",
+      "what": "RoboDojo-Sim榜单在11月29日加入Manifold AI的WorldScape Policy 2.5-Preview，记录42.45的任务级指标和36.05%的宏观成功率。团队同时公开模型页面，强调以世界—动作模型和上下文示范处理多任务操作。",
+      "why": "提交显示具身策略不必完全依赖外部LLM Agent链，也能在统一仿真任务上取得竞争力；但排行榜覆盖的是规定任务和环境，厂商对端侧效率与工业节拍的主张尚未独立验证。",
+      "practice": "评估机器人方案时把仿真成功率、真机迁移、干预率、节拍和失败恢复分开记录；可用该提交作为候选基线，而不是直接依据排名采购。",
+      "evidence": "官方公开基准榜单与团队模型页；预览模型、仿真评测，真实部署数据主要来自厂商陈述。",
+      "confidence": "中",
+      "confidence_reason": "榜单提交与分数可核验；模型训练细节、真机泛化和生产可靠性缺少独立复现。",
+      "source": {
+        "label": "RoboDojo Leaderboard",
+        "url": "https://robodojo-benchmark.com/leaderboard?bench=sim"
+      },
+      "references": [
+        {
+          "label": "WorldScape Policy 2.5模型页",
+          "url": "https://huggingface.co/manifoldai-research/WorldScape-Policy-2-5"
+        }
+      ],
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "今天最应更新的认识是：设备或方法的平均效度不能替代本地任务效度。便携代谢仪要按型号与指标验证，AEL要按输出与恢复成本验证，高尔夫动作成分也要在个体训练中做小步实验。",
+    "ACL重返运动不应再寻找一个能独自解释二次损伤的力量阈值。绝对力量仍值得保留，但其用途是描述能力恢复，不是单独预测未来伤病。",
+    "AI评测的可用方向是让结果更可核验：社会推理用隐藏动机提供真值，机器人用统一任务提供对照；下一步仍要补上真实环境迁移与失败恢复。"
+  ],
+  "trends_url": "data/trends/2026-11-30.json"
+}

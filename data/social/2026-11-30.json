@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "observed_at": "2026-11-30T08:18:00+08:00",
+  "title": "每日专业资讯简报·社媒热点｜2026-11-30",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 0,
+      "AI": 5
+    },
+    "signal": "今天的讨论主线是把‘演示成功’拆成可复核工作流：康复要逐步重建能力，AI工具要检查成本、可视化、数据验证与跨目标泛化。"
+  },
+  "navigation": {
+    "prev": "2026-11-29",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：康复与表现训练共享负荷适应逻辑，但目标、允许风险和进阶证据仍需按阶段区分。",
+    "AI": "本板块重点：社区开始用复现步骤、原始数据和跨目标测试质疑排行榜式结论，实际价值更多来自可检查的工具链。"
+  },
+  "items": [
+    {
+      "id": "s-20261130-rehab-performance",
+      "domain": "运动科学",
+      "title": "Is Rehab So Different from Performance Training?",
+      "short_title": "康复与表现训练共享适应逻辑",
+      "priority": "值得了解",
+      "one_liner": "Tim Gabbett把康复视为受约束的表现训练：两者都要渐进负荷、建立能力并监测反应，差别主要在阶段目标和可接受风险。",
+      "what": "Gabbett的新文章讨论康复与表现训练的连续性，主张以组织和全身负荷耐受、逐步暴露及能力重建组织过程，而不是把医疗阶段与体能训练割裂。",
+      "why": "这有助于减少从治疗室到场地之间的断层；但概念相似不意味着早期康复可以直接照搬健康运动员的强度和技能训练。",
+      "practice": "跨团队可共享同一套目标—负荷—反应记录，再按组织愈合、症状、专项需求和风险窗口调整进阶标准。",
+      "evidence": "实践者教育文章，2026-11-29发布；专业框架与案例综合，非新对照研究。",
+      "confidence": "中",
+      "confidence_reason": "框架与负荷适应原则一致且便于跨团队沟通；没有验证统一处方或阈值。",
+      "source": {
+        "label": "Gabbett Performance",
+        "url": "https://gabbettperformance.com.au/is-rehab-so-different-from-performance-training"
+      },
+      "limit": "",
+      "author": "Tim Gabbett",
+      "platform": "专业博客",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": "s-20261130-sqlite-utils-422",
+      "domain": "AI",
+      "title": "sqlite-utils 4.2.2",
+      "short_title": "sqlite-utils发布集中修复版",
+      "priority": "快讯",
+      "one_liner": "sqlite-utils 4.2.2集中合并多位贡献者的缺陷修复，适合依赖SQLite的本地研究与Agent数据管道在升级前做回归检查。",
+      "what": "Simon Willison发布sqlite-utils 4.2.2，将其描述为规模较大的缺陷修复版本；该工具提供Python库和命令行接口，用于创建、转换和查询SQLite数据。",
+      "why": "许多轻量研究、抓取和Agent工作流把SQLite当作状态或证据存储；修复版的价值主要是降低边缘数据处理错误，而不是新增显眼功能。",
+      "practice": "固定依赖版本并先在数据导入、类型转换、FTS和既有CLI脚本上跑回归测试，再更新生产环境。",
+      "evidence": "维护者发布说明，2026-11-29发布；功能状态可核验，未做独立兼容性测试。",
+      "confidence": "高",
+      "confidence_reason": "版本与发布性质明确；判断限于升级管理，不推断所有缺陷已解决。",
+      "source": {
+        "label": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+      },
+      "limit": "",
+      "author": "Simon Willison / sqlite-utils contributors",
+      "platform": "独立技术博客 / Release",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": "s-20261130-datasette-charts-05",
+      "domain": "AI",
+      "title": "datasette-charts 0.5a0",
+      "short_title": "Datasette新增三类可检查图表",
+      "priority": "值得了解",
+      "one_liner": "0.5a0新增日历热力图、箱线图和按起止日期计算的active-over-time图，适合让小型数据集快速获得可检查的探索视图。",
+      "what": "datasette-charts 0.5a0增加三类图：按日历密度显示日期分布、用四分位数与极值展示数值离散，以及根据开始/结束日期计算不同时间点的活跃记录数。维护者提供Datasette Lite演示。",
+      "why": "这些图形补齐了时间覆盖、分布和存续状态三类常见分析需求，且数据仍可回到SQLite查询核对；它仍是alpha版本。",
+      "practice": "可用于研究记录、伤病存续或Agent运行日志的快速探索；正式报告前核对缺失日期、开区间记录和箱线图异常值定义。",
+      "evidence": "维护者发布说明与在线演示，2026-11-28发布；alpha版本。",
+      "confidence": "高",
+      "confidence_reason": "功能与演示可直接核验；稳定性和大数据性能尚未形成充分使用反馈。",
+      "source": {
+        "label": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "独立技术博客 / Release",
+      "published_date": "2026-11-28"
+    },
+    {
+      "id": "s-20261130-antigravity-quota-regression",
+      "domain": "AI",
+      "title": "Antigravity CLI custom-agent quota regression report",
+      "short_title": "自定义Agent被报告消耗4倍配额",
+      "priority": "重点关注",
+      "one_liner": "公开issue用同一模型、提示与无工具Agent复现：Antigravity CLI 1.5.17自定义Agent每token配额消耗约为1.5.16的4倍，默认Agent未出现该差异。",
+      "what": "issue作者比较1.5.16与1.5.17，在独立进程、相同Gemini 4 Neon模型和最小提示下记录原生token与周/5小时配额变化。自定义Agent在1.5.17的相对消耗为4.001倍；默认Agent两版本约为1倍。issue已标注regression和billing/quota。",
+      "why": "这不是模糊的‘感觉更贵’，而是有复现脚本与控制组的社区报告；但尚未看到维护者确认根因或正式修复。",
+      "practice": "使用自定义Agent和1.5.17时先记录版本、token与配额变化，必要时冻结1.5.16；不要把个人订阅配额直接换算成公开API账单。",
+      "evidence": "GitHub社区缺陷报告，原帖2026-11-26；含复现步骤、控制组和数值，尚无官方根因确认。",
+      "confidence": "中",
+      "confidence_reason": "单一报告但实验控制和原始数据较完整；是否普遍影响其他账号、模型和平台未知。",
+      "source": {
+        "label": "GitHub Issue #1890",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      },
+      "limit": "",
+      "author": "mascarenhas / Antigravity CLI community",
+      "platform": "GitHub Issue",
+      "published_date": "2026-11-26"
+    },
+    {
+      "id": "s-20261130-dwarf-planet-workflow",
+      "domain": "AI",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "short_title": "候选天体案例展示AI科研调试链",
+      "priority": "值得了解",
+      "one_liner": "11月11日案例在29日进入Hacker News讨论：Claude协助发现轨道代码缺陷后，团队检索约500亿条轨道并在13幅历史影像中建立12年轨迹。",
+      "what": "作者称团队先在Rubin 2025数据中发现候选天体，随后因旧巡天未命中而排查流程；Claude Fable 5.2指出轨道代码问题。修复后测试约500亿条轨道，在2013–2019年13幅档案影像中找到目标，与2025观测形成12年轨迹，拟合位置误差在0.08角秒内，并已提交Minor Planet Center。",
+      "why": "有价值的部分不是‘AI发现天体’标题，而是模型参与代码审查、海量搜索、历史影像回查和领域专家验证；候选身份与尺寸仍需正式指定和后续观测。",
+      "practice": "科研Agent案例应保留代码版本、搜索空间、独立观测和专家核验；把模型定位为可审计的调试与候选生成环节。",
+      "evidence": "个人项目报告，原文2026-11-11、2026-11-29被Hacker News重新讨论；含观测链说明，尚非同行评审论文或正式天体指定。",
+      "confidence": "中",
+      "confidence_reason": "工作流和档案影像线索具体；正式天体身份、尺寸和轨道仍待外部机构完成确认。",
+      "source": {
+        "label": "Joshua Wolk",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+      },
+      "limit": "",
+      "author": "Joshua Wolk",
+      "platform": "项目博客 / Hacker News",
+      "published_date": "2026-11-11"
+    },
+    {
+      "id": "s-20261130-triplay-rl-discussion",
+      "domain": "AI",
+      "title": "TriPlay-RL safety-training discussion resurfaces",
+      "short_title": "安全训练高分可能来自重复攻击模板",
+      "priority": "重点关注",
+      "one_liner": "11月29日中文社区重新讨论ACL 2026论文：移除闭环与多样性约束后，红队对单一目标攻击率98.2%，换模型仅0.2%，说明单目标高分可能不可迁移。",
+      "what": "讨论围绕TriPlay-RL消融结果展开：没有闭环训练和多样性惩罚时，红队输出多样性降至0.004，对Nemotron-Nano-8B攻击率达98.2%，对Llama-3.1-8B-Instruct仅0.2%。完整方法把攻击者、防御者和评估者纳入迭代训练，论文摘要报告攻击有效性提高20%–50%、防御安全性提高10%–30%。",
+      "why": "它把‘安全红队得分’拆成攻击次数、表达多样性和跨目标迁移；同一模板反复命中一个模型，不等于通用红队能力。",
+      "practice": "安全评测应至少跨目标模型、报告重复度并保留有用拒答质量；不要用单一攻击成功率选择防御方案。",
+      "evidence": "ACL 2026长论文于2026-07正式发表；2026-11-29中文技术媒体重新引发讨论，原论文和代码可核验。",
+      "confidence": "中",
+      "confidence_reason": "论文与代码正式公开，关键方向由摘要支持；社媒使用的具体消融数字需结合论文设置解释。",
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/11/513642.html"
+      },
+      "references": [
+        {
+          "label": "ACL Anthology原论文",
+          "url": "https://aclanthology.org/2026.acl-long.1216/"
+        }
+      ],
+      "limit": "",
+      "author": "量子位 / TriPlay-RL团队",
+      "platform": "中文技术媒体 / 会议论文讨论",
+      "published_date": "2026-11-29"
+    }
+  ],
+  "professional_judgment": [
+    "康复与表现训练可以共享负荷适应语言，但不能抹掉组织阶段、症状反应和风险窗口。共享数据结构，比共享同一处方更重要。",
+    "Agent工具的社区验证应优先看可复现成本和失败模式。Antigravity配额issue的价值在控制组与原始计量，而不是把单一账户现象立即泛化。",
+    "AI科研案例与安全评测都在指向同一件事：模型输出必须被外部证据链约束。天体候选要回查影像和专家核验，红队能力要跨目标和检查多样性。"
+  ],
+  "trends_url": "data/social/trends/2026-11-30.json"
+}

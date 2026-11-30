@@ -30,5 +30,13 @@
   "https://www.scienceforsport.com/emotional-control-matters-in-coaching": {
     "published_date": "2026-11-09",
     "basis": "原网页明确标注Last updated: November 9th, 2026；订阅源时间为11月11日，采用网页实际日期。"
+  },
+  "https://github.com/google-antigravity/antigravity-cli/issues/1890": {
+    "published_date": "2026-11-26",
+    "basis": "GitHub原始issue明确标注opened on Nov 26, 2026；采集候选时间为Hacker News讨论时间，采用原帖日期。"
+  },
+  "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
+    "published_date": "2026-11-11",
+    "basis": "原文页明确标注NOVEMBER 11, 2026；2026-11-29为Hacker News重新讨论日期。"
   }
 }
