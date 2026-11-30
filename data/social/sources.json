@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-29T03:44:16.244954+00:00",
+  "checked_at": "2026-11-29T23:51:02.580330+00:00",
   "total": 88,
-  "feeds_connected": 46,
+  "feeds_connected": 49,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -542,8 +542,8 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://www.strongerbyscience.com/feed/",
       "recent_items": 0
     },
     {
@@ -557,7 +557,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://gabbettperformance.com.au/feed/",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "hrv4training",
@@ -737,7 +737,7 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
+      "status": "homepage_only",
       "feed_url": null,
       "recent_items": 0
     },
@@ -763,8 +763,8 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://e3rehab.com/feed/",
       "recent_items": 0
     },
     {
@@ -776,9 +776,9 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://www.barbellmedicine.com/feed/",
+      "recent_items": 2
     },
     {
       "id": "painscience",
@@ -921,7 +921,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://huggingface.co/blog/feed.xml",
-      "recent_items": 15
+      "recent_items": 14
     },
     {
       "id": "openai",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 41
+      "recent_items": 31
     },
     {
       "id": "anthropic",
@@ -973,7 +973,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "recent_items": 7
+      "recent_items": 6
     },
     {
       "id": "microsoft-research",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 19
+      "recent_items": 15
     },
     {
       "id": "bair",
@@ -1127,7 +1127,7 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
+      "status": "homepage_only",
       "feed_url": null,
       "recent_items": 0
     },
