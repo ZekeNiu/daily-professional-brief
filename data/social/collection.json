@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T23:52:07.781155+00:00",
+  "generated_at": "2026-11-30T04:13:54.609857+00:00",
   "window_start": "2026-11-16T16:00:00+00:00",
-  "as_of": "2026-11-29T23:51:02.580330+00:00",
+  "as_of": "2026-11-30T04:13:44.987372+00:00",
   "summary": {
     "authors_total": 88,
-    "homepages_read": 14,
+    "homepages_read": 12,
     "feeds_read": 49,
-    "candidates": 151,
-    "published_date_candidates": 136,
-    "already_reported": 41,
+    "candidates": 152,
+    "published_date_candidates": 137,
+    "already_reported": 46,
     "authors_with_recent_candidates": 24
   },
   "authors": [
@@ -41,7 +41,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-06T18:32:27+00:00",
-      "elapsed_seconds": 6.88,
+      "elapsed_seconds": 9.59,
       "recent_item_ids": []
     },
     {
@@ -77,7 +77,7 @@
       ],
       "parsed_items": 11,
       "latest_visible_item_at": "2026-10-28T15:35:22+00:00",
-      "elapsed_seconds": 4.37,
+      "elapsed_seconds": 0.22,
       "recent_item_ids": []
     },
     {
@@ -136,7 +136,7 @@
       ],
       "parsed_items": 2,
       "latest_visible_item_at": "2026-10-13T17:04:00+00:00",
-      "elapsed_seconds": 4.72,
+      "elapsed_seconds": 0.61,
       "recent_item_ids": []
     },
     {
@@ -218,7 +218,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2023-09-07T04:34:49+00:00",
-      "elapsed_seconds": 4.36,
+      "elapsed_seconds": 0.4,
       "recent_item_ids": []
     },
     {
@@ -275,7 +275,7 @@
       ],
       "parsed_items": 4,
       "latest_visible_item_at": "2026-07-17T08:46:08+00:00",
-      "elapsed_seconds": 4.94,
+      "elapsed_seconds": 0.92,
       "recent_item_ids": []
     },
     {
@@ -311,7 +311,7 @@
       "page_title": "Greg Lehman",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 10.81,
+      "elapsed_seconds": 0.79,
       "recent_item_ids": []
     },
     {
@@ -346,7 +346,7 @@
       ],
       "parsed_items": 5,
       "latest_visible_item_at": "2026-11-19T11:00:00+00:00",
-      "elapsed_seconds": 5.5,
+      "elapsed_seconds": 0.16,
       "recent_item_ids": [
         "30f7048f22a1"
       ]
@@ -392,7 +392,7 @@
       "page_title": "adammeakins.com",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 19.59,
+      "elapsed_seconds": 1.89,
       "recent_item_ids": []
     },
     {
@@ -423,7 +423,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-04-13T21:24:45+00:00",
-      "elapsed_seconds": 4.24,
+      "elapsed_seconds": 0.35,
       "recent_item_ids": []
     },
     {
@@ -454,7 +454,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-10-25T01:28:41+00:00",
-      "elapsed_seconds": 3.24,
+      "elapsed_seconds": 0.38,
       "recent_item_ids": []
     },
     {
@@ -538,9 +538,10 @@
         }
       ],
       "parsed_items": 30,
-      "latest_visible_item_at": "2026-11-29T22:28:22+00:00",
-      "elapsed_seconds": 3.07,
+      "latest_visible_item_at": "2026-11-29T23:58:09+00:00",
+      "elapsed_seconds": 0.13,
       "recent_item_ids": [
+        "e079ec726cf1",
         "e4cec6c9ac72",
         "e9d4642a1f7c",
         "26a48ef67e2d",
@@ -569,8 +570,7 @@
         "1df80ba4eb1b",
         "8c4432adfe17",
         "6b2d356ac9f7",
-        "1c2cff6fe549",
-        "52461be624b7"
+        "1c2cff6fe549"
       ]
     },
     {
@@ -601,7 +601,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-11-09T19:04:26+00:00",
-      "elapsed_seconds": 3.1,
+      "elapsed_seconds": 0.3,
       "recent_item_ids": []
     },
     {
@@ -632,7 +632,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-10-20T07:00:00+00:00",
-      "elapsed_seconds": 3.58,
+      "elapsed_seconds": 0.18,
       "recent_item_ids": []
     },
     {
@@ -663,7 +663,7 @@
       ],
       "parsed_items": 215,
       "latest_visible_item_at": "2026-11-22T00:00:00+00:00",
-      "elapsed_seconds": 2.79,
+      "elapsed_seconds": 0.12,
       "recent_item_ids": [
         "0ada1934a078"
       ]
@@ -696,7 +696,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2025-01-16T00:00:00+00:00",
-      "elapsed_seconds": 3.52,
+      "elapsed_seconds": 0.45,
       "recent_item_ids": []
     },
     {
@@ -727,7 +727,7 @@
       ],
       "parsed_items": 53,
       "latest_visible_item_at": "2026-07-04T00:00:00+00:00",
-      "elapsed_seconds": 3.18,
+      "elapsed_seconds": 0.13,
       "recent_item_ids": []
     },
     {
@@ -752,7 +752,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-11-15T12:10:37+00:00",
-      "elapsed_seconds": 3.6,
+      "elapsed_seconds": 0.2,
       "recent_item_ids": []
     },
     {
@@ -784,7 +784,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-15T14:00:00+00:00",
-      "elapsed_seconds": 3.47,
+      "elapsed_seconds": 0.22,
       "recent_item_ids": []
     },
     {
@@ -809,7 +809,7 @@
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 4.32,
+      "elapsed_seconds": 1.76,
       "recent_item_ids": []
     },
     {
@@ -834,7 +834,7 @@
       ],
       "parsed_items": 12,
       "latest_visible_item_at": "2026-11-25T17:00:00+00:00",
-      "elapsed_seconds": 2.85,
+      "elapsed_seconds": 0.25,
       "recent_item_ids": [
         "1a8022c339dc",
         "f92df39a212c"
@@ -862,7 +862,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-20T03:59:44+00:00",
-      "elapsed_seconds": 3.36,
+      "elapsed_seconds": 0.56,
       "recent_item_ids": [
         "7bcf8f1f8eea",
         "ec55e337ee28"
@@ -890,7 +890,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-23T02:50:50+00:00",
-      "elapsed_seconds": 3.38,
+      "elapsed_seconds": 0.45,
       "recent_item_ids": [
         "e3c3545c534c"
       ]
@@ -917,7 +917,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-07-18T20:07:15+00:00",
-      "elapsed_seconds": 3.3,
+      "elapsed_seconds": 0.39,
       "recent_item_ids": []
     },
     {
@@ -936,23 +936,23 @@
       "attempts": [
         {
           "url": "https://sportsscientists.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 503: Service Unavailable"
+          "status": "URLError",
+          "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sportsscientists.com'. (_ssl.c:1081)>"
         },
         {
           "url": "https://sportsscientists.com/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 503: Service Unavailable"
+          "status": "URLError",
+          "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sportsscientists.com'. (_ssl.c:1081)>"
         },
         {
           "url": "https://sportsscientists.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 503: Service Unavailable"
+          "status": "URLError",
+          "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sportsscientists.com'. (_ssl.c:1081)>"
         }
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 11.55,
+      "elapsed_seconds": 1.67,
       "recent_item_ids": []
     },
     {
@@ -977,7 +977,7 @@
       ],
       "parsed_items": 15,
       "latest_visible_item_at": "2026-06-11T19:24:38+00:00",
-      "elapsed_seconds": 5.17,
+      "elapsed_seconds": 1.96,
       "recent_item_ids": []
     },
     {
@@ -1011,7 +1011,7 @@
       "page_title": "Gabbett Performance – Professional development for coaches, teams, clubs and players.",
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-29T05:06:44+00:00",
-      "elapsed_seconds": 11.08,
+      "elapsed_seconds": 3.27,
       "recent_item_ids": [
         "0c5e9e6122f3",
         "5bfbfc215e3f"
@@ -1050,7 +1050,7 @@
       "page_title": "HRV4Training Blog",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 13.68,
+      "elapsed_seconds": 1.02,
       "recent_item_ids": []
     },
     {
@@ -1086,7 +1086,7 @@
       "page_title": "Marco Altini",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 8.78,
+      "elapsed_seconds": 0.34,
       "recent_item_ids": []
     },
     {
@@ -1111,7 +1111,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-17T19:16:23+00:00",
-      "elapsed_seconds": 3.36,
+      "elapsed_seconds": 0.23,
       "recent_item_ids": [
         "92a52818934c"
       ]
@@ -1271,7 +1271,7 @@
       "page_title": "ALTIS - Coach Education",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 17.6,
+      "elapsed_seconds": 5.25,
       "recent_item_ids": []
     },
     {
@@ -1302,7 +1302,7 @@
       "page_title": "Upside Strength - Performance, Physiology, Education Joinchat",
       "parsed_items": 25,
       "latest_visible_item_at": "2026-06-01T18:57:36+00:00",
-      "elapsed_seconds": 10.45,
+      "elapsed_seconds": 3.7,
       "recent_item_ids": []
     },
     {
@@ -1327,7 +1327,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-20T15:44:26+00:00",
-      "elapsed_seconds": 4.73,
+      "elapsed_seconds": 0.28,
       "recent_item_ids": [
         "022d61f2c6ad"
       ]
@@ -1354,7 +1354,7 @@
       ],
       "parsed_items": 290,
       "latest_visible_item_at": "2026-11-23T10:00:00+00:00",
-      "elapsed_seconds": 6.01,
+      "elapsed_seconds": 1.59,
       "recent_item_ids": [
         "3e478f46a947"
       ]
@@ -1369,37 +1369,29 @@
       "platform": "博客",
       "language": "en",
       "feed_url": null,
-      "status": "homepage_only",
-      "homepage_read": true,
-      "social_links": [
-        "https://twitter.com/PhysioNetwork"
-      ],
+      "status": "unavailable",
+      "homepage_read": false,
+      "social_links": [],
       "attempts": [
         {
           "url": "https://www.physio-network.com/feed/",
-          "status": "ParseError",
-          "detail": "undefined entity: line 86, column 96"
+          "status": "HTTPError",
+          "detail": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.physio-network.com/blog/",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.physio-network.com/feed",
-          "status": "ParseError",
-          "detail": "undefined entity: line 86, column 96"
-        },
-        {
-          "url": "https://www.physio-network.com/feed.xml",
           "status": "HTTPError",
-          "detail": "HTTP Error 404: Not Found"
+          "detail": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.physio-network.com/feed/",
+          "status": "HTTPError",
+          "detail": "HTTP Error 403: Forbidden"
         }
       ],
-      "resolved_homepage": "https://www.physio-network.com/blog/",
-      "page_title": "Physiotherapy Blog — 400+ Expert Physical Therapy Blogs",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 19.63,
+      "elapsed_seconds": 0.35,
       "recent_item_ids": []
     },
     {
@@ -1424,7 +1416,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-25T05:00:00+00:00",
-      "elapsed_seconds": 3.64,
+      "elapsed_seconds": 0.35,
       "recent_item_ids": [
         "52023645c5e8"
       ]
@@ -1451,7 +1443,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-06-21T13:00:00+00:00",
-      "elapsed_seconds": 4.79,
+      "elapsed_seconds": 2.02,
       "recent_item_ids": []
     },
     {
@@ -1476,7 +1468,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-17T16:54:09+00:00",
-      "elapsed_seconds": 4.07,
+      "elapsed_seconds": 1.09,
       "recent_item_ids": [
         "5dee1dc95dd1",
         "a4d81cdba974"
@@ -1513,7 +1505,7 @@
       "page_title": "PainScience.com",
       "parsed_items": 31,
       "latest_visible_item_at": "2026-11-17T07:00:00+00:00",
-      "elapsed_seconds": 6.28,
+      "elapsed_seconds": 0.24,
       "recent_item_ids": [
         "a325722283b4"
       ]
@@ -1619,19 +1611,19 @@
         {
           "url": "https://www.sportsinjurybulletin.com/feed",
           "status": "HTTPError",
-          "detail": "HTTP Error 404: Not Found"
+          "detail": "HTTP Error 404: "
         },
         {
           "url": "https://www.sportsinjurybulletin.com/feed.xml",
           "status": "HTTPError",
-          "detail": "HTTP Error 404: Not Found"
+          "detail": "HTTP Error 404: "
         }
       ],
       "resolved_homepage": "https://www.sportsinjurybulletin.com/",
       "page_title": "Sports Injury Bulletin - Home",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 11.87,
+      "elapsed_seconds": 1.89,
       "recent_item_ids": []
     },
     {
@@ -1656,7 +1648,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-10-31T17:00:00+00:00",
-      "elapsed_seconds": 2.98,
+      "elapsed_seconds": 0.13,
       "recent_item_ids": []
     },
     {
@@ -1681,7 +1673,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-11-28T03:45:59+00:00",
-      "elapsed_seconds": 7.13,
+      "elapsed_seconds": 0.22,
       "recent_item_ids": [
         "ca54f43c56df",
         "bf74e6c19e53",
@@ -1724,7 +1716,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-11-14T12:23:15+00:00",
-      "elapsed_seconds": 3.79,
+      "elapsed_seconds": 0.26,
       "recent_item_ids": []
     },
     {
@@ -1749,7 +1741,7 @@
       ],
       "parsed_items": 15,
       "latest_visible_item_at": "2026-02-18T23:25:52+00:00",
-      "elapsed_seconds": 4.14,
+      "elapsed_seconds": 0.85,
       "recent_item_ids": []
     },
     {
@@ -1774,7 +1766,7 @@
       ],
       "parsed_items": 919,
       "latest_visible_item_at": "2026-11-27T00:00:00+00:00",
-      "elapsed_seconds": 3.47,
+      "elapsed_seconds": 0.21,
       "recent_item_ids": [
         "c2bd79531046",
         "a734da9d3a1d",
@@ -1814,7 +1806,7 @@
       ],
       "parsed_items": 1430,
       "latest_visible_item_at": "2026-11-24T13:00:00+00:00",
-      "elapsed_seconds": 3.94,
+      "elapsed_seconds": 0.22,
       "recent_item_ids": [
         "ac2f786b30f6",
         "7758c04a6293",
@@ -1891,7 +1883,7 @@
       ],
       "parsed_items": 100,
       "latest_visible_item_at": "2026-11-24T13:07:53+00:00",
-      "elapsed_seconds": 2.95,
+      "elapsed_seconds": 0.68,
       "recent_item_ids": [
         "616293296550",
         "895b540db6a8",
@@ -1921,7 +1913,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-11-24T16:00:00+00:00",
-      "elapsed_seconds": 7.01,
+      "elapsed_seconds": 0.39,
       "recent_item_ids": [
         "a7a0adf7d6c7",
         "4f5fe20de68e",
@@ -1953,7 +1945,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-17T16:52:17+00:00",
-      "elapsed_seconds": 3.37,
+      "elapsed_seconds": 0.59,
       "recent_item_ids": [
         "c238bc1166ac",
         "60d6d445e0da"
@@ -1981,7 +1973,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-25T15:00:00+00:00",
-      "elapsed_seconds": 3.43,
+      "elapsed_seconds": 0.27,
       "recent_item_ids": [
         "bbd93c6708a5"
       ]
@@ -2026,7 +2018,7 @@
       "page_title": "LangChain Blog",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 30.35,
+      "elapsed_seconds": 0.86,
       "recent_item_ids": []
     },
     {
@@ -2065,7 +2057,7 @@
       "page_title": "Blog – LlamaIndex",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 10.77,
+      "elapsed_seconds": 0.46,
       "recent_item_ids": []
     },
     {
@@ -2091,7 +2083,7 @@
       ],
       "parsed_items": 36,
       "latest_visible_item_at": "2026-11-24T05:00:00+00:00",
-      "elapsed_seconds": 3.44,
+      "elapsed_seconds": 0.24,
       "recent_item_ids": [
         "56bc9e13007f",
         "16d92acc5235",
@@ -2132,7 +2124,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-09T09:00:00+00:00",
-      "elapsed_seconds": 4.55,
+      "elapsed_seconds": 0.37,
       "recent_item_ids": []
     },
     {
@@ -2157,7 +2149,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-09-21T14:23:46+00:00",
-      "elapsed_seconds": 4.1,
+      "elapsed_seconds": 0.71,
       "recent_item_ids": []
     },
     {
@@ -2182,7 +2174,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2025-03-26T00:00:00+00:00",
-      "elapsed_seconds": 3.68,
+      "elapsed_seconds": 0.12,
       "recent_item_ids": []
     },
     {
@@ -2217,7 +2209,7 @@
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 10.54,
+      "elapsed_seconds": 0.15,
       "recent_item_ids": []
     },
     {
@@ -2252,7 +2244,7 @@
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 9.93,
+      "elapsed_seconds": 0.14,
       "recent_item_ids": []
     },
     {
@@ -2284,33 +2276,30 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "homepage_only",
-      "homepage_read": true,
+      "status": "unavailable",
+      "homepage_read": false,
       "feed_url": null,
-      "social_links": [
-        "https://x.com/deeplearningai"
-      ],
+      "social_links": [],
       "attempts": [
         {
           "url": "https://www.deeplearning.ai/the-batch/",
-          "status": "ok"
+          "status": "HTTPError",
+          "detail": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.deeplearning.ai/feed",
           "status": "HTTPError",
-          "detail": "HTTP Error 404: Not Found"
+          "detail": "HTTP Error 403: Forbidden"
         },
         {
           "url": "https://www.deeplearning.ai/feed.xml",
           "status": "HTTPError",
-          "detail": "HTTP Error 404: Not Found"
+          "detail": "HTTP Error 403: Forbidden"
         }
       ],
-      "resolved_homepage": "https://www.deeplearning.ai/the-batch",
-      "page_title": "The Batch | DeepLearning.AI | AI News & Insights",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 14.22,
+      "elapsed_seconds": 0.19,
       "recent_item_ids": []
     },
     {
@@ -2341,7 +2330,7 @@
       "page_title": "Tech Blog | ✰Vicki Boykis✰",
       "parsed_items": 20,
       "latest_visible_item_at": "2026-10-29T00:00:00+00:00",
-      "elapsed_seconds": 6.43,
+      "elapsed_seconds": 0.36,
       "recent_item_ids": []
     },
     {
@@ -2365,9 +2354,10 @@
         }
       ],
       "parsed_items": 10,
-      "latest_visible_item_at": "2026-11-29T14:27:27+00:00",
-      "elapsed_seconds": 4.82,
+      "latest_visible_item_at": "2026-11-30T00:41:41+00:00",
+      "elapsed_seconds": 1.27,
       "recent_item_ids": [
+        "76697cda234f",
         "d70cce037ed6",
         "b44c9e89437b",
         "50783689f7e9",
@@ -2376,8 +2366,7 @@
         "73d8cd4671d7",
         "fa760f82a880",
         "2519556643f1",
-        "c9e2ab33d788",
-        "9091e56914be"
+        "c9e2ab33d788"
       ]
     },
     {
@@ -2422,12 +2411,12 @@
         }
       ],
       "parsed_items": 3,
-      "latest_visible_item_at": "2026-11-26T09:30:00+00:00",
-      "elapsed_seconds": 4.55,
+      "latest_visible_item_at": "2026-11-29T23:29:35+00:00",
+      "elapsed_seconds": 1.12,
       "recent_item_ids": [
+        "bfde48919180",
         "e98dcaeedc0a",
-        "9c7391fb01e4",
-        "a3a7902a5490"
+        "9c7391fb01e4"
       ]
     },
     {
@@ -2551,12 +2540,13 @@
           "entries": 30
         }
       ],
-      "parsed_items": 2,
-      "latest_visible_item_at": "2026-11-29T23:39:37+00:00",
-      "elapsed_seconds": 4.57,
+      "parsed_items": 3,
+      "latest_visible_item_at": "2026-11-30T01:08:47+00:00",
+      "elapsed_seconds": 0.24,
       "recent_item_ids": [
-        "5e3b6c9f20fc",
-        "cc1729875938"
+        "cc1729875938",
+        "736bcfb92a8c",
+        "8829fadd271a"
       ]
     },
     {
@@ -2602,7 +2592,70 @@
   ],
   "candidates": [
     {
-      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "published_at": "2026-11-30T01:08:47+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-other",
+      "domain": "AI",
+      "author_id": "hacker-news",
+      "source_author": "Hacker News · AI讨论",
+      "feed_url": "https://news.ycombinator.com/rss",
+      "platform": "社区",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "736bcfb92a8c",
+      "observed_authors": [
+        "Hacker News · AI讨论"
+      ]
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "published_at": "2026-11-30T00:41:41+00:00",
+      "date_kind": "published",
+      "byline": "贾浩楠",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-other",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "76697cda234f",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "published_at": "2026-11-29T23:58:09+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-agent",
+      "domain": "AI",
+      "author_id": "simon-willison",
+      "source_author": "Simon Willison",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "platform": "博客",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "e079ec726cf1",
+      "observed_authors": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
       "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "published_at": "2026-11-29T23:39:37+00:00",
       "date_kind": "published",
@@ -2616,10 +2669,33 @@
       "feed_url": "https://news.ycombinator.com/rss",
       "platform": "社区",
       "language": "en",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-11-30"
+      ],
       "id": "cc1729875938",
       "observed_authors": [
         "Hacker News · AI讨论"
+      ]
+    },
+    {
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "url": "https://sspai.com/post/119766",
+      "published_at": "2026-11-29T23:29:35+00:00",
+      "date_kind": "published",
+      "byline": "少数派编辑部",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "sspai",
+      "source_author": "少数派 · AI应用",
+      "feed_url": "https://sspai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "bfde48919180",
+      "observed_authors": [
+        "少数派 · AI应用"
       ]
     },
     {
@@ -2637,7 +2713,9 @@
       "feed_url": "https://simonwillison.net/atom/everything/",
       "platform": "博客",
       "language": "en",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-11-30"
+      ],
       "id": "e4cec6c9ac72",
       "observed_authors": [
         "Simon Willison"
@@ -2683,27 +2761,6 @@
       "id": "b44c9e89437b",
       "observed_authors": [
         "量子位"
-      ]
-    },
-    {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "published_at": "2026-11-29T10:46:31+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-agent",
-      "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "5e3b6c9f20fc",
-      "observed_authors": [
-        "Hacker News · AI讨论"
       ]
     },
     {
@@ -2763,7 +2820,9 @@
       "feed_url": "https://gabbettperformance.com.au/feed/",
       "platform": "博客",
       "language": "en",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-11-30"
+      ],
       "id": "0c5e9e6122f3",
       "observed_authors": [
         "Tim Gabbett / Gabbett Performance"
@@ -2805,7 +2864,9 @@
       "feed_url": "https://www.qbitai.com/feed",
       "platform": "博客",
       "language": "zh",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-11-30"
+      ],
       "id": "73d8cd4671d7",
       "observed_authors": [
         "量子位"
@@ -2898,27 +2959,6 @@
       ]
     },
     {
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
-      "published_at": "2026-11-28T14:29:15+00:00",
-      "date_kind": "published",
-      "byline": "henry",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-model",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "9091e56914be",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
       "title": "datasette-charts-pie 0.1a0",
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
       "published_at": "2026-11-28T06:28:23+00:00",
@@ -2975,7 +3015,9 @@
       "feed_url": "https://simonwillison.net/atom/everything/",
       "platform": "博客",
       "language": "en",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-11-30"
+      ],
       "id": "2d2735a204ce",
       "observed_authors": [
         "Simon Willison"
@@ -3247,27 +3289,6 @@
       "id": "3d2697b636d7",
       "observed_authors": [
         "Hugging Face"
-      ]
-    },
-    {
-      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-      "url": "https://sspai.com/post/119560",
-      "published_at": "2026-11-26T00:08:07+00:00",
-      "date_kind": "published",
-      "byline": "少数派编辑部",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-model",
-      "domain": "AI",
-      "author_id": "sspai",
-      "source_author": "少数派 · AI应用",
-      "feed_url": "https://sspai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "a3a7902a5490",
-      "observed_authors": [
-        "少数派 · AI应用"
       ]
     },
     {
@@ -3585,6 +3606,27 @@
       "id": "5e8eba5b15ac",
       "observed_authors": [
         "Simon Willison"
+      ]
+    },
+    {
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "published_at": "2026-11-24T21:49:50+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-other",
+      "domain": "AI",
+      "author_id": "hacker-news",
+      "source_author": "Hacker News · AI讨论",
+      "feed_url": "https://news.ycombinator.com/rss",
+      "platform": "社区",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "8829fadd271a",
+      "observed_authors": [
+        "Hacker News · AI讨论"
       ]
     },
     {
@@ -5143,27 +5185,6 @@
         "2026-11-19"
       ],
       "id": "1c2cff6fe549",
-      "observed_authors": [
-        "Simon Willison"
-      ]
-    },
-    {
-      "title": "The PSF end-of-year fundraiser",
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser",
-      "published_at": "2026-11-18T14:44:48+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-agent",
-      "domain": "AI",
-      "author_id": "simon-willison",
-      "source_author": "Simon Willison",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "platform": "博客",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "52461be624b7",
       "observed_authors": [
         "Simon Willison"
       ]
