@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-30T04:13:44.987372+00:00",
+  "checked_at": "2026-12-01T11:48:00.122646+00:00",
   "total": 88,
-  "feeds_connected": 49,
+  "feeds_connected": 47,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -246,8 +246,8 @@
           "url": "https://twitter.com/erikMeira"
         }
       ],
-      "status": "feed_ok",
-      "feed_url": "https://thesciencept.com/feed/",
+      "status": "unavailable",
+      "feed_url": null,
       "recent_items": 0
     },
     {
@@ -345,7 +345,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://www.oneusefulthing.org/feed",
-      "recent_items": 0
+      "recent_items": 1
     },
     {
       "id": "hamel-husain",
@@ -713,7 +713,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blogs.bmj.com/bjsm/feed/",
-      "recent_items": 1
+      "recent_items": 4
     },
     {
       "id": "jospt-insights",
@@ -726,7 +726,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://feeds.resonaterecordings.com/jospt",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "physio-network",
@@ -791,7 +791,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.painscience.com/rss.xml",
-      "recent_items": 1
+      "recent_items": 0
     },
     {
       "id": "clinical-edge",
@@ -895,7 +895,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.interconnects.ai/feed",
-      "recent_items": 0
+      "recent_items": 1
     },
     {
       "id": "the-gradient",
@@ -921,7 +921,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://huggingface.co/blog/feed.xml",
-      "recent_items": 14
+      "recent_items": 17
     },
     {
       "id": "openai",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 31
+      "recent_items": 28
     },
     {
       "id": "anthropic",
@@ -958,9 +958,9 @@
       "kind": "官方团队",
       "platform": "公开发布",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "recent_items": 4
+      "status": "homepage_only",
+      "feed_url": null,
+      "recent_items": 0
     },
     {
       "id": "google-ai",
@@ -973,7 +973,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "recent_items": 6
+      "recent_items": 8
     },
     {
       "id": "microsoft-research",
@@ -999,7 +999,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://github.blog/ai-and-ml/feed/",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "langchain",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 15
+      "recent_items": 13
     },
     {
       "id": "bair",
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 3
+      "recent_items": 2
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 3
+      "recent_items": 4
     },
     {
       "id": "reddit-ml",
