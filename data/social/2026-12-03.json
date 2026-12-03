@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "observed_at": "2026-12-03T07:58:15+08:00",
+  "title": "每日专业资讯简报·社媒热点｜2026-12-03",
+  "summary": {
+    "total": 7,
+    "counts": {
+      "运动科学": 2,
+      "运动健康": 1,
+      "AI": 4
+    },
+    "signal": "今天的公开讨论共同指向‘少而可行动的信号’：运动监控减少无效问题，测试设备固定流程，AI工具则把模型调用、类型检查和使用证据嵌入实际工作链。"
+  },
+  "navigation": {
+    "prev": "2026-11-30",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：监控价值来自能改变解释和行动的最小信号集，流程一致性优先于新增指标。",
+    "运动健康": "本板块重点：持续性脑震荡视觉症状需要主动筛查和明确转诊，而不是把等待当作默认治疗。",
+    "AI": "本板块重点：社区关注点从“模型能做什么”转向工具如何进入工程链、如何计费以及如何被真实使用。"
+  },
+  "items": [
+    {
+      "id": "s-20261203-mental-load-monitoring",
+      "domain": "运动科学",
+      "title": "Two questions we never asked: adding the mental layer to the load-response monitoring quadrant",
+      "short_title": "用两道问题补上训练监控的心理负荷",
+      "priority": "重点关注",
+      "one_liner": "Buchheit建议只增加晨间心理疲劳和课后认知/情绪负荷各一项，并明确不建立虚假的“心理绿灯”。",
+      "what": "文章把心理维度加入既有代谢—神经肌肉负荷反应框架：晨间问“现在多心理疲劳”，课后用0–10分评价认知与情绪要求；场地课很少超过两道附加问题。",
+      "why": "规则变化可提高心理负荷，即使外部或生理负荷不升；但心理指标目前没有可与GPS类比的单一客观真值。",
+      "practice": "先用两项最小量表与sRPE并行，连续记录何时真正改变训练解释；不要建立未经验证的红黄绿阈值。",
+      "evidence": "实践者方法文章/体育表现科学报告，2026-12-01；基于既有问卷与训练研究的应用框架。",
+      "confidence": "中",
+      "confidence_reason": "方法简洁且有既有研究支撑；阈值、响应性和跨队伍效度尚未建立。",
+      "source": {
+        "label": "Martin Buchheit",
+        "url": "https://martin-buchheit.net/2026/12/01/two-questions-we-never-asked-adding-the-mental-layer-to-the-load-response-monitoring-quadrant/"
+      },
+      "limit": "",
+      "author": "Martin Buchheit等",
+      "platform": "专业博客 / 实践报告",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": "s-20261203-hawkin-pivot-workflow",
+      "domain": "运动科学",
+      "title": "Accelerate Isometric Workflow with the Hawkin Pivot",
+      "short_title": "Pivot把多协议等长测试集中到固定工作流",
+      "priority": "值得了解",
+      "one_liner": "Hawkin用Pivot固定角度与装置流程，并明确建议“路测与路测、固定架与固定架”分别建基线，避免把同一软件误当成可互换测量。",
+      "what": "Hawkin Dynamics发布Pivot固定式测试架，强调通过快速调节和重新定位，在同一套硬件上连续完成多种等长力量测试协议，并保持统一的数据采集流程。",
+      "why": "团队测试的瓶颈常在换位、固定和协议切换，而不只在传感器本身；减少这些环节的差异，有助于提高批量测试的一致性与可追溯性。",
+      "practice": "若用于常规监测，先锁定关节角度、固定点、预张力、指令与测试顺序，再用同一装置建立个体基线；把节省的换位时间用于熟悉化和重复测量。",
+      "evidence": "厂商产品与技术文章，2026-12-02发布；工作流与结构信息可直接核实，效率和测量改进主张尚无独立对照测试。",
+      "confidence": "中",
+      "confidence_reason": "测试标准化原则和引用数据具体；文章由厂商发布。",
+      "source": {
+        "label": "Hawkin Dynamics",
+        "url": "https://www.hawkindynamics.com/blog/accelerate-your-isometric-workflow-in-sport"
+      },
+      "limit": "",
+      "author": "Hawkin Dynamics",
+      "platform": "厂商技术博客",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "s-20261203-concuss-vision-therapy",
+      "domain": "运动健康",
+      "title": "Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency",
+      "short_title": "脑震荡后持续近视力问题不宜只等待",
+      "priority": "重点关注",
+      "one_liner": "CONCUSS团队称11–25岁持续症状患者中，12次治疗后调节不足解决率86%，等待6周仅28%；延迟不降低最终疗效，但延长功能受限。",
+      "what": "作者博客解读随机试验：纳入伤后4–24周仍有聚散不足的11–25岁患者，近80%同时有调节障碍。立即治疗12次后86%解决，等待6周组28%；两组完成16次治疗后最终结果相近。",
+      "why": "阅读、电脑和近距离任务困难可能是可治疗视觉障碍，而不只是一般脑震荡症状；等待的主要成本是多六周的学校、工作和运动功能受限。",
+      "practice": "持续症状评估加入近点聚散和调节幅度筛查；异常时转介熟悉脑震荡视觉康复的眼科专业人员。",
+      "evidence": "试验作者的BJSM博客解读，2026-12-01；随机延迟治疗设计，博客未完整呈现全部样本与偏倚信息。",
+      "confidence": "中",
+      "confidence_reason": "随机比较和绝对比例具体；本条依据作者解读而非完整论文逐表核查。",
+      "source": {
+        "label": "BJSM Blog",
+        "url": "https://blogs.bmj.com/bjsm/2026/12/01/effectiveness-of-office-based-vergence-accommodative-therapy-with-movement-for-accommodative-dysfunction-in-concussion-related-convergence-insufficiency-concuss-randomized-clinical-trial/"
+      },
+      "limit": "",
+      "author": "Mitchell Scheiman等",
+      "platform": "BJSM Blog / 试验作者解读",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": "s-20261203-ty-1",
+      "domain": "AI",
+      "title": "ty 1.0: an extremely fast Python type checker and language server",
+      "short_title": "ty 1.0进入生产可用阶段",
+      "priority": "重点关注",
+      "one_liner": "Astral宣布ty 1.0稳定；OpenAI内部迁移报告类型检查中位加速24倍、峰值内存下降73%，但这些是项目方与单一大规模用户数据。",
+      "what": "ty以Rust实现，兼具命令行类型检查与语言服务器。官方基准称在18个项目中16个冷启动最快；Python typing一致性套件中的误报/漏报降至14/13，并已成为OpenAI最广泛部署的类型检查器。",
+      "why": "对AI coding工作流，快速增量类型检查可作为Agent每轮修改后的低成本反馈；速度只有在诊断正确、配置可迁移时才转化为生产价值。",
+      "practice": "在一个真实仓库中与mypy/Pyright并跑，比较诊断差异、Django/插件支持和CI耗时；先设非阻断门槛再切换主检查器。",
+      "evidence": "Astral官方1.0发布与OpenAI内部部署数据，2026-12-01；功能可核验，性能主要为官方基准。",
+      "confidence": "中",
+      "confidence_reason": "版本、安装和一致性数据明确；跨仓库性能与兼容性仍需本地验证。",
+      "source": {
+        "label": "Astral",
+        "url": "https://astral.sh/blog/ty-1.0"
+      },
+      "limit": "",
+      "author": "Charlie Marsh / Astral",
+      "platform": "官方发布",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": "s-20261203-vercel-mcp-ai-gateway",
+      "domain": "AI",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "short_title": "Vercel MCP把模型调用变成Agent工具",
+      "priority": "值得了解",
+      "one_liner": "新增文本、图像、决策和结构化提取四类工具，可在一次Agent会话中链式调用，并直接使用团队AI Gateway额度。",
+      "what": "四个MCP工具分别生成文本、最多4张图、回答带类型的决策问题并输出分数/概率，以及从文本、PDF和图像提取字段；认证沿用Vercel MCP登录，不需单独API key。",
+      "why": "模型网关从后台API变成可被编码Agent直接编排的工具，降低接入成本，也使额度、权限和工具返回值成为新的工作流边界。",
+      "practice": "先给决策与提取工具定义严格schema、额度上限和日志；图像生成—自动评分链必须保留人工抽检，避免模型自评闭环。",
+      "evidence": "Vercel官方变更日志，2026-12-02；功能发布事实，未独立测试质量与成本。",
+      "confidence": "高",
+      "confidence_reason": "工具名称、输入输出与认证方式由官方明确；效果取决于所选模型和工作流。",
+      "source": {
+        "label": "Vercel Changelog",
+        "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models"
+      },
+      "limit": "",
+      "author": "Josh Souphanthong / Vercel",
+      "platform": "官方变更日志",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "s-20261203-frontier-demand",
+      "domain": "AI",
+      "title": "The demand for frontier intelligence",
+      "short_title": "企业用户对大推理模型请求增长3.5倍",
+      "priority": "值得了解",
+      "one_liner": "OpenAI样本中，4月20日至11月22日每位活跃企业用户的大推理模型周请求增3.5倍，全部模型请求仅增1.4倍。",
+      "what": "研究分析ChatGPT Business与Enterprise用户在GPT-5.5、5.6和6发布后的行为。技术岗位更常使用大推理模型；19个部门中，GDPval能力增益与使用份额增长相关系数0.34。",
+      "why": "使用正在向更强模型迁移，但0.34相关意味着基准改进只解释部分采用；价格、延迟、权限和任务设计仍是实际部署变量。",
+      "practice": "企业AI采用应按任务记录模型选择、成功率、人工返工和成本，而不是只统计消息量；基准提升可作为候选信号，不能替代工作流评估。",
+      "evidence": "OpenAI Economic Research官方分析，2026-12-02；平台内部观察数据，样本限ChatGPT Business/Enterprise。",
+      "confidence": "中",
+      "confidence_reason": "增长倍数和样本范围明确；厂商内部数据缺少外部复核，相关不代表因果。",
+      "source": {
+        "label": "OpenAI Economic Research",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
+      },
+      "limit": "",
+      "author": "Elliott Mokski、Suproteem Sarkar",
+      "platform": "官方研究发布",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": "s-20261203-amazon-ergo-discussion",
+      "domain": "AI",
+      "title": "Podcast #21: Amazon's Ergo Open Model and the open-weight landscape",
+      "short_title": "Ergo引发美国开放权重模型再评估",
+      "priority": "快讯",
+      "one_liner": "Nathan Lambert认为Ergo若能在下游后训练和实际测试中复现官方成绩，可能改变中美开放权重格局；当前仍应把结论视为待验证判断。",
+      "what": "Interconnects节目围绕Amazon Ergo的1.1T总参数、55B激活MoE及编码/Agent定位展开。Lambert公开判断其可能成为美国开放权重模型的重要转折，但同时把关键条件放在独立vibe tests和下游后训练表现。",
+      "why": "开放权重价值不只看原始榜单，还看可后训练性、部署成本、工具使用和社区复现；早期讨论的价值是提出验证条件，不是确认领先。",
+      "practice": "等待或自行测试权重、许可证、显存/吞吐、长任务稳定性和微调收益；把厂商榜单与社区复现分开记录。",
+      "evidence": "独立研究者播客/评论，2026-12-02；基于新模型公开材料的早期讨论，独立系统测试尚不足。",
+      "confidence": "低",
+      "confidence_reason": "判断来自资深开放模型研究者且验证条件明确；模型刚发布，缺少独立复现。",
+      "source": {
+        "label": "Interconnects",
+        "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+      },
+      "limit": "",
+      "author": "Nathan Lambert",
+      "platform": "播客 / 通讯",
+      "published_date": "2026-12-02"
+    }
+  ],
+  "professional_judgment": [
+    "运动监控本期最实用的更新是做减法：心理维度先保留两道会改变解释的问题，力量测试则把装置、角度和基线分开管理。",
+    "脑震荡后持续阅读或屏幕困难不应被归入笼统的“还没恢复”。简单聚散与调节筛查可以决定是否需要专业视觉康复转诊。",
+    "AI工具链正在把模型调用嵌入CI、MCP和类型检查。部署价值应以诊断正确率、额度、人工返工和失败日志来衡量，而不是以接入速度代替效果。"
+  ],
+  "trends_url": "data/social/trends/2026-12-03.json"
+}

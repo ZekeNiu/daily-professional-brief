@@ -1882,5 +1882,77 @@
     "observed_at": "2026-11-29T08:25:00+08:00",
     "date_verified": true,
     "platform": "GitHub Release"
+  },
+  {
+    "id": "manual-buchheit-20261201-mental-load",
+    "title": "Two questions we never asked: adding the mental layer to the load-response monitoring quadrant",
+    "url": "https://martin-buchheit.net/2026/12/01/two-questions-we-never-asked-adding-the-mental-layer-to-the-load-response-monitoring-quadrant/",
+    "domain": "运动科学",
+    "source_author": "Martin Buchheit等",
+    "author_id": "martin-buchheit",
+    "published_at": "2026-12-01",
+    "observed_at": "2026-12-03T07:58:15+08:00",
+    "date_verified": true,
+    "platform": "专业博客 / 实践报告"
+  },
+  {
+    "id": "manual-hawkin-20261202-pivot",
+    "title": "Accelerate Isometric Workflow with the Hawkin Pivot",
+    "url": "https://www.hawkindynamics.com/blog/accelerate-your-isometric-workflow-in-sport",
+    "domain": "运动科学",
+    "source_author": "Hawkin Dynamics",
+    "author_id": "hawkin-dynamics",
+    "published_at": "2026-12-02",
+    "observed_at": "2026-12-03T07:58:15+08:00",
+    "date_verified": true,
+    "platform": "厂商技术博客"
+  },
+  {
+    "id": "manual-astral-20261201-ty-1",
+    "title": "ty 1.0: an extremely fast Python type checker and language server",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "domain": "AI",
+    "source_author": "Charlie Marsh / Astral",
+    "author_id": "astral",
+    "published_at": "2026-12-01",
+    "observed_at": "2026-12-03T07:58:15+08:00",
+    "date_verified": true,
+    "platform": "官方发布"
+  },
+  {
+    "id": "manual-vercel-20261202-mcp-gateway",
+    "title": "Vercel MCP can now run AI Gateway models",
+    "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+    "domain": "AI",
+    "source_author": "Josh Souphanthong / Vercel",
+    "author_id": "vercel",
+    "published_at": "2026-12-02",
+    "observed_at": "2026-12-03T07:58:15+08:00",
+    "date_verified": true,
+    "platform": "官方变更日志"
+  },
+  {
+    "id": "manual-openai-20261202-frontier-demand",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+    "domain": "AI",
+    "source_author": "Elliott Mokski、Suproteem Sarkar",
+    "author_id": "openai",
+    "published_at": "2026-12-02",
+    "observed_at": "2026-12-03T07:58:15+08:00",
+    "date_verified": true,
+    "platform": "官方研究发布"
+  },
+  {
+    "id": "manual-interconnects-20261202-amazon-ergo",
+    "title": "Podcast #21: Amazon's Ergo Open Model and the open-weight landscape",
+    "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "domain": "AI",
+    "source_author": "Nathan Lambert",
+    "author_id": "nathan-lambert",
+    "published_at": "2026-12-02",
+    "observed_at": "2026-12-03T07:58:15+08:00",
+    "date_verified": true,
+    "platform": "播客 / 通讯"
   }
 ]

@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-03",
+  "title": "每日专业资讯简报｜2026-12-03",
+  "summary": {
+    "total": 11,
+    "counts": {
+      "运动科学": 4,
+      "运动健康": 4,
+      "AI": 3
+    },
+    "signal": "最重要的进展是：训练与康复中的“机制代理指标”再次被实际结局检验——NIRS排序、肩袖EMG正常化和跑步力量增益都不能自动等同于更好的表现或恢复。"
+  },
+  "navigation": {
+    "prev": "2026-11-30",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：热环境、跑步经济性、鞋钉牵引和肌氧监测都需要用实际任务结局验证，不能把合理机制直接当成效果。",
+    "运动健康": "本板块重点：康复应优先追踪疼痛、功能和负荷耐受；代理指标与术后流程只有在改变结局时才值得加码。",
+    "AI": "本板块重点：Agent能力正在从演示走向可复现实验，但公开基准、厂商发布与真实工作流仍要分别解释。"
+  },
+  "items": [
+    {
+      "id": "j-20261203-soccer-cooling-breaks",
+      "domain": "运动科学",
+      "title": "Assessing the Feasibility and Efficacy of Different Cooling Break Durations in Soccer",
+      "short_title": "高温足球赛中3分钟冷却优于两次90秒",
+      "priority": "重点关注",
+      "one_liner": "17名训练男性在WBGT 29.1°C的比赛中，单次3分钟冷却使平均核心温度低约0.5°C、疲劳评分更低；两次90秒未显示额外益处。",
+      "what": "观察性场地研究比较每半场一次3分钟冷却与两次90秒冷却。3分钟组峰值核心温度38.9°C，对照方案39.4°C；平均核心温度38.4°C与38.9°C，疲劳评分中位数4与8。90秒方案覆盖距离更高，但出汗率相近。",
+      "why": "把同样总时长切成更多短暂停顿，并没有换来更好的热应激控制；真正影响降温的可能是单次可执行的持续时间，而非暂停次数。",
+      "practice": "在类似热环境的足球组织中，优先把每半场3分钟冷却作为可执行基线，并同步记录核心温度或替代热负荷指标、补液和比赛强度；不要用本研究解释女性、青少年或更高湿度环境。",
+      "evidence": "同行评审观察性场地研究；17名训练男性，环境33.5°C、相对湿度32%、WBGT 29.1°C。",
+      "confidence": "中",
+      "confidence_reason": "核心温度和主观疲劳差异明确且场景真实；样本小、非随机，组间跑动距离不同。",
+      "source": {
+        "label": "Clinical Journal of Sport Medicine / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43102995/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-uphill-running-economy",
+      "domain": "运动科学",
+      "title": "The Effect of Resistance Training on Uphill Running Economy and Biomechanics",
+      "short_title": "8周力量训练未改善上坡跑经济性",
+      "priority": "重点关注",
+      "one_liner": "25名休闲跑者随机研究中，8周下肢力量训练提高跖屈力量，却未改变平地、5%或10%坡度的跑步经济性、关节功或刚度。",
+      "what": "25名休闲跑者随机分为力量训练与对照组；训练聚焦髋伸、膝伸和跖屈。跖屈力量出现显著组别×时间交互，但三个坡度条件下跑步经济性、关节功和关节刚度均无显著改变，个体经济性变化也不与力量或生物力学变化相关。",
+      "why": "力量提高本身不保证在给定速度和坡度下减少代谢成本；‘更强’到‘更经济’之间仍需要专项动作与神经肌肉转移。",
+      "practice": "跑者可保留力量训练用于力量、耐受与伤病管理，但若目标是上坡经济性，应单独验证坡跑技术、配速和专项训练；用同速度氧耗或代谢功确认转移，而不是只看1RM或等速力量。",
+      "evidence": "同行评审随机对照研究；n=25（女性12名），8周干预，休闲跑者。",
+      "confidence": "中",
+      "confidence_reason": "随机设计且同时测量经济性与生物力学；样本小、训练周期和对象限制结论范围。",
+      "source": {
+        "label": "Journal of Strength and Conditioning Research / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42413900/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-cleat-fatigue-knee-mechanics",
+      "domain": "运动科学",
+      "title": "Sex-Moderated Effects of Soccer Cleat Stud Shape and Fatigue on Traction and Knee Joint Mechanics During Lateral Cutting",
+      "short_title": "鞋钉形状未直接改变膝力学，但疲劳下牵引呈性别差异",
+      "priority": "值得了解",
+      "one_liner": "20名大学年龄足球参与者中，椭圆与刀片鞋钉对膝力学无交互效应；初始触地牵引利用率却出现鞋钉×疲劳×性别交互。",
+      "what": "10男10女分别穿两种鞋钉完成疲劳前后侧向切入。研究未发现鞋钉形状与疲劳对膝关节力学的交互，但观察到性别和疲劳主效应，以及初始触地牵引利用率的三向交互。",
+      "why": "这削弱了‘某种鞋钉必然提高或降低ACL相关膝负荷’的简单判断，同时提示相同地面—鞋具组合可能在疲劳后产生不同的性别特异性接地策略。",
+      "practice": "鞋具评估应把性别、疲劳状态、场地表面和牵引指标一起测试；采购或伤病预防决策不要只凭鞋钉外形，也不要把牵引差异直接等同于ACL风险变化。",
+      "evidence": "同行评审交叉实验；20名大学年龄足球参与者，运动学与动力学测量。",
+      "confidence": "中",
+      "confidence_reason": "实验控制与机制问题明确；样本小，未测量伤病结局。",
+      "source": {
+        "label": "Journal of Applied Biomechanics / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42468935/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-nirs-training-adaptation",
+      "domain": "运动科学",
+      "title": "Training-Induced Adaptations in Skeletal Muscle Oxygenation in Athletes and Healthy Individuals: A Systematic Review and Network Meta-Analysis",
+      "short_title": "NIRS训练适应排名没有显著胜者",
+      "priority": "值得了解",
+      "one_liner": "27项研究的网络荟萃中，没有训练方式在肌肉去氧或再氧合指标上显著优于不训练；BFR排名靠前仅属探索性。",
+      "what": "综述纳入27项研究（16项随机、11项非随机）。所有训练方式相对不训练的95%置信区间均跨零。血流限制训练在去氧和再氧合的p-score分别为0.75和0.80，但运动员亚组去氧异质性I²达77.7%。",
+      "why": "网络排名会在没有显著组间差异时仍产生“第一名”；同时去氧和再氧合可能代表不同机制，不能互换为单一肌氧适应分数。",
+      "practice": "NIRS可用于标准化条件下的个体趋势，但不应按这份排序选择BFR或低氧方案；固定设备、部位、脂肪厚度处理和恢复算法，并把指标与表现或功能结局配对。",
+      "evidence": "同行评审系统综述与网络荟萃；27项研究，PROSPERO预注册。",
+      "confidence": "中",
+      "confidence_reason": "综合设计完整且阴性结果清楚；方案与人群异质，排名本身不稳定。",
+      "source": {
+        "label": "Journal of Strength and Conditioning Research / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42474333/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-tendon-postprocedure-rehab",
+      "domain": "运动健康",
+      "title": "A Systematic Review of Postprocedural Rehabilitation Protocols Following Percutaneous Needle Tenotomy and Ultrasonic Debridement for Gluteal, Proximal Hamstring, and Patellar Tendinopathy",
+      "short_title": "肌腱微创术后康复流程高度不一致",
+      "priority": "重点关注",
+      "one_liner": "27项研究中仅44%提供结构化康复计划；NSAID限制1–28天、激素避免10天至1年，说明术后流程尚没有可靠统一处方。",
+      "what": "系统综述覆盖髌腱13项、臀腱6项、近端腘绳肌3项和多肌腱5项研究。70%设置运动限制，44%提供详细康复，11%限制负重，56%同时使用PRP；活动进阶、机械负荷和药物限制差异很大。",
+      "why": "术式名称并不能告诉临床团队何时开始负荷、负荷到什么程度；同时合并PRP使‘术后方案有效’更难归因。",
+      "practice": "在缺少统一指南时，按组织、症状、功能和负荷反应记录进阶，而不是复制固定日历；清楚标注是否合并PRP和药物限制，以便解释恢复轨迹。",
+      "evidence": "同行评审系统综述；27项术后研究，主要为流程描述，缺少高质量比较试验。",
+      "confidence": "中",
+      "confidence_reason": "流程差异有直接数据支持；不能据此比较哪套方案更优。",
+      "source": {
+        "label": "American Journal of Physical Medicine & Rehabilitation / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42299894/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-pain-catastrophizing-exercise",
+      "domain": "运动健康",
+      "title": "Is Exercise Effective at Reducing Pain Catastrophizing in People With Chronic Nonspecific Spinal Pain? A Systematic Review and Meta-Analysis",
+      "short_title": "运动未稳定优于对照降低腰痛灾难化",
+      "priority": "值得了解",
+      "one_liner": "8项研究、1271人中，慢性腰痛的短期和中期主分析均无显著优势；排除一项异质研究后才出现效应。",
+      "what": "主分析显示短期4项研究536人、中期3项258人均无显著组间差异，SMD约-0.40至-0.32，异质性I² 82.8%–84.5%。事后排除一项运动控制研究后，短期SMD -0.49、中期-0.67。",
+      "why": "敏感性分析改变结论，说明‘运动可以减少灾难化’高度依赖纳入方案；疼痛灾难化也不是所有运动干预都会直接改变的同一靶点。",
+      "practice": "继续以运动改善功能、活动和耐受，但若灾难化是主要障碍，应直接评估并配置相应教育或心理策略；不要把运动完成自动解释为认知改变。",
+      "evidence": "同行评审系统综述与荟萃分析；8项研究、n=1271，整体证据极低至低。",
+      "confidence": "中",
+      "confidence_reason": "主分析与敏感性差异透明；偏倚风险和异质性明显。",
+      "source": {
+        "label": "Clinical Journal of Pain / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42786912/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-rotator-cuff-emg",
+      "domain": "运动健康",
+      "title": "Muscle Activation, Pain and Disability Changes With Rehabilitation Interventions in Patients With Rotator Cuff Tendinopathy: A Systematic Review",
+      "short_title": "肩袖康复不必以EMG正常化为目标",
+      "priority": "值得了解",
+      "one_liner": "22项研究、828人中，疼痛或功能常改善而EMG变化方向不一致；专门改变肌激活的附加成分没有带来额外临床收益。",
+      "what": "19项研究报告疼痛或功能改善，但上斜方肌、下斜方肌和前锯肌激活既有上升也有下降。6项随机试验中，4项出现组间EMG差异，添加的肌激活成分却未进一步改善疼痛或功能。",
+      "why": "肌电变化不是肩袖恢复的必要中介；追求某块肌‘正确激活’可能增加训练复杂度，却没有改变患者结局。",
+      "practice": "把疼痛、功能、负荷耐受和任务表现放在首位；EMG只在它能解释具体动作或调整负荷时使用，不把归一化波形作为康复通关标准。",
+      "evidence": "同行评审系统综述；22项研究、n=828，其中12项随机试验；临床结局证据低至极低。",
+      "confidence": "中",
+      "confidence_reason": "多个比较一致显示EMG与临床改善脱钩；研究质量和EMG方法差异较大。",
+      "source": {
+        "label": "JOSPT Open / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43101920/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-bmd-women-meta",
+      "domain": "运动健康",
+      "title": "A systematic review and meta-analysis of the effects of high-intensity, impact, and strength training on bone mineral density in premenopausal and postmenopausal women",
+      "short_title": "高强度与冲击训练对绝经后骨密度效应小而明确",
+      "priority": "值得了解",
+      "one_liner": "8项RCT、379人中，绝经后女性股骨颈和腰椎骨密度出现小幅显著改善；绝经前女性未见同样结果。",
+      "what": "6项绝经后研究267人、2项绝经前研究112人。合并干预在绝经后女性股骨颈效应0.47、腰椎0.36，均达统计显著；绝经前组未显示显著效应。",
+      "why": "骨反应可能受年龄与激素状态调节；同一个‘高强度/冲击/力量’标签不能假设跨生命阶段产生相同效果。",
+      "practice": "绝经后骨健康方案可纳入渐进力量和冲击刺激，并同时管理技术、跌倒与骨折风险；评估周期应足够长，优先追踪部位特异骨密度而非短期体能替代指标。",
+      "evidence": "同行评审系统综述与荟萃分析；8项随机试验、n=379。",
+      "confidence": "中",
+      "confidence_reason": "随机试验合并支持绝经后小效应；研究数量少且干预类型被合并。",
+      "source": {
+        "label": "Menopause / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42578477/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-chatgpt-dots-expansion",
+      "domain": "AI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "short_title": "ChatGPT主动助手扩展到Plus并增强跨应用执行",
+      "priority": "重点关注",
+      "one_liner": "OpenAI将dots扩展到全球Plus、Pro和Business，并默认启用Enterprise；新增后台任务可见性、连接应用上下文与经批准的登录/结账流程。",
+      "what": "官方公告称dots已覆盖Plus、Pro、Business Standard/Premium，并在Enterprise默认启用。更新包括查看正在执行与监控的任务、连接邮箱/日历/Drive和插件、改善云电脑登录；美国Plus/Pro可在确认后通过Wallet完成支付。",
+      "why": "产品重点从一次性对话转向持续责任、跨应用状态和可审计动作；实际价值取决于连接权限、批准边界和任务失败可见性，而不只是模型能力。",
+      "practice": "先把持续任务限定为低风险、可回滚流程，明确哪些动作必须批准；上线前测试连接断开、重复执行、过期上下文和错误付款等失败模式。",
+      "evidence": "OpenAI官方产品公告，2026-12-02；发布事实可核验，效果案例主要为厂商陈述。",
+      "confidence": "高",
+      "confidence_reason": "可用范围和功能由官方明确发布；真实可靠性尚需独立使用数据。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-frontiercs2",
+      "domain": "AI",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "short_title": "FrontierCS 2用真实论文代码库评测科研Agent",
+      "priority": "值得了解",
+      "one_liner": "48个真实计算机科学论文仓库中，最佳Agent在5小时内超过作者代码的任务为28个；不同运行框架和成本显著影响排名。",
+      "what": "基准移除48篇论文代码库的关键贡献，要求Agent在真实仓库和工作负载中重建，并在隐藏测试的每项指标上超过作者实现。Claude Opus 5.5通过28/48，Gemini 4 Carbon/Argon各26；完整48任务评测的高端配置估算约1400美元。",
+      "why": "它比单元测试更接近系统研究工作，但一次运行、公开任务和特定harness会把模型、工具链与随机性混在一起；排名不能简化为模型能力。",
+      "practice": "做科研编码Agent评测时，同时报告仓库级任务、隐藏工作负载、运行轨迹、harness和成本；对关键结论至少重复运行，并保留人工代码审查。",
+      "evidence": "Berkeley AI Research官方基准发布；48任务、13领域、20个模型/框架组合，代码、运行轨迹和排行榜公开。",
+      "confidence": "中",
+      "confidence_reason": "任务与评分可复核且贴近真实代码库；每任务单次运行和公开集污染仍影响外推。",
+      "source": {
+        "label": "Berkeley AI Research",
+        "url": "https://bairblog.github.io/2026/12/02/fcs2/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261203-molmoweb2",
+      "domain": "AI",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "short_title": "MolmoWeb 2开放视觉网页Agent训练配方",
+      "priority": "值得了解",
+      "one_liner": "Ai2发布4B–27B权重、数据与训练代码；27B经RL后Online-Mind2Web成功率由64.8%升至75.3%，有害请求拒绝率达95.5%。",
+      "what": "MolmoWeb 2基于Qwen3.5，发布三种规模、约3.4万条浏览轨迹、训练代码和评测工具。27B在Odysseys完美完成率46.0%，Online-Mind2Web成功率75.3%；加入4000条拒绝样本后，WebTailBench拒绝率由61.9%升至95.5%。",
+      "why": "开放权重之外，真正可复用的是数据生成、异步RL和安全训练链；但在线网站变化及模型裁判会影响分数可比性。",
+      "practice": "若要训练垂直网页Agent，可复用其轨迹与评测框架，但应建立自己的网站快照、动作日志、独立成功判据和有害任务集；不要用单一公开榜单代替业务验收。",
+      "evidence": "Ai2官方技术发布与开源模型/数据/代码，2026-12-02；主要效果来自团队自测。",
+      "confidence": "中",
+      "confidence_reason": "材料开放、指标具体；尚缺独立复现且在线评测会漂移。",
+      "source": {
+        "label": "Allen Institute for AI",
+        "url": "https://allenai.org/blog/molmoweb2"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "今天最值得采取的行动，是把训练与康复监控从“机制正确”改成“结局闭环”：力量、NIRS或EMG只有在解释表现、功能或负荷耐受时才增加决策价值。",
+    "热环境足球安排可直接采用更具体的执行假设：在类似WBGT下优先测试每半场一次3分钟冷却，并同步记录比赛强度与热负荷，而不是把总暂停时长随意切碎。",
+    "Agent评测应同时保存任务、harness、成本、运行轨迹与失败恢复。FrontierCS 2和MolmoWeb 2都说明，模型名称本身不足以预测真实工作流表现。"
+  ],
+  "trends_url": "data/trends/2026-12-03.json"
+}
