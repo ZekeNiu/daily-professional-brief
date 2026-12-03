@@ -1,0 +1,3583 @@
+{
+  "version": 3,
+  "start": "2026-11-20",
+  "end": "2026-12-03",
+  "as_of": "2026-12-03T07:58:15+08:00",
+  "unit": "来源数／日",
+  "rows": [
+    {
+      "id": "s-sport-stimulus-fatigue-cost",
+      "domain": "运动科学",
+      "label": "训练刺激与身心负荷连续体",
+      "summary": "训练形式、疲劳成本与主观心理负荷的讨论都要求先定义目标适应，再解释相同外部负荷下的个体反应。",
+      "summary_refs": [
+        "manual-hpp-20261127-fatigue-adaptation",
+        "manual-buchheit-20261201-mental-load"
+      ],
+      "confidence": "中",
+      "confidence_reason": "实践者内容覆盖训练形式、疲劳与心理负荷监测，方向一致但未给出统一剂量阈值。",
+      "kind": "topic",
+      "source_count": 5,
+      "item_count": 5,
+      "points": [
+        {
+          "date": "2026-11-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-25",
+          "value": 1,
+          "item_ids": [
+            "manual-scienceforsport-20261125-post-match-lifting"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-27",
+          "value": 2,
+          "item_ids": [
+            "manual-hpp-20261127-fatigue-adaptation",
+            "manual-training-science-20261127-ssg-hiit"
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-29",
+          "value": 1,
+          "item_ids": [
+            "0c5e9e6122f3"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1,
+          "item_ids": [
+            "manual-buchheit-20261201-mental-load"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "s-ai-agent-engineering-toolchain",
+      "domain": "AI",
+      "label": "Agent工程反馈与工具调用",
+      "summary": "快速类型检查与MCP模型调用把Agent工程拆成更短的静态反馈和可审计工具步骤。",
+      "summary_refs": [
+        "manual-astral-20261201-ty-1",
+        "manual-vercel-20261202-mcp-gateway"
+      ],
+      "confidence": "中",
+      "confidence_reason": "ty 1.0与Vercel MCP均为可核实的官方功能发布，但端到端效率收益仍主要来自厂商说明。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 2,
+      "points": [
+        {
+          "date": "2026-11-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-28",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1,
+          "item_ids": [
+            "manual-astral-20261201-ty-1"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1,
+          "item_ids": [
+            "manual-vercel-20261202-mcp-gateway"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "s-ai-organizational-adoption-gap",
+      "domain": "AI",
+      "label": "前沿模型需求与组织落差",
+      "summary": "使用增长与组织研究共同显示，模型能力扩散速度快于流程重构、评估和治理能力的形成。",
+      "summary_refs": [
+        "manual-openai-20261202-frontier-demand",
+        "ee4f4765ef21"
+      ],
+      "confidence": "中",
+      "confidence_reason": "OpenAI使用数据提供需求侧事实，Mollick的组织分析提供独立的实施侧观察。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 2,
+      "points": [
+        {
+          "date": "2026-11-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-28",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1,
+          "item_ids": [
+            "ee4f4765ef21"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1,
+          "item_ids": [
+            "manual-openai-20261202-frontier-demand"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "s-ai-open-model-deployment",
+      "domain": "AI",
+      "label": "开放模型的能力与部署账本",
+      "summary": "开放权重讨论正从参数规模转向训练透明度、任务能力、硬件成本和可维护性。",
+      "summary_refs": [
+        "10d2162787d2",
+        "manual-interconnects-20261202-amazon-ergo"
+      ],
+      "confidence": "中",
+      "confidence_reason": "Hugging Face生态报告与Amazon Ergo评论从生态统计和模型实践提供独立信号。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 2,
+      "points": [
+        {
+          "date": "2026-11-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-28",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1,
+          "item_ids": [
+            "10d2162787d2"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1,
+          "item_ids": [
+            "manual-interconnects-20261202-amazon-ergo"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "other-sport",
+      "domain": "运动科学",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 10,
+      "item_count": 11,
+      "points": [
+        {
+          "date": "2026-11-20",
+          "value": 3,
+          "item_ids": [
+            "7bcf8f1f8eea",
+            "ec55e337ee28",
+            "manual-cu-20261120-exercise-snacks",
+            "manual-training-science-20261120-hiit"
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "value": 1,
+          "item_ids": [
+            "manual-hpp-20261121-gpp"
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "value": 1,
+          "item_ids": [
+            "manual-aspetar-20261122-supplement-workshop"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "value": 2,
+          "item_ids": [
+            "manual-complementarytraining-20261123-water-polo-monitoring",
+            "manual-scienceforsport-20261123-ai-human-movement"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "value": 1,
+          "item_ids": [
+            "manual-mysportscience-20261124-glycogen-recovery"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "value": 1,
+          "item_ids": [
+            "manual-gabbett-20261125-sleep-high-performance"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-28",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1,
+          "item_ids": [
+            "manual-hawkin-20261202-pivot"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "other-health",
+      "domain": "运动健康",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 6,
+      "item_count": 9,
+      "points": [
+        {
+          "date": "2026-11-20",
+          "value": 1,
+          "item_ids": [
+            "manual-bjsm-20261120-sailgp-emergency"
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-23",
+          "value": 1,
+          "item_ids": [
+            "3e478f46a947"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "value": 2,
+          "item_ids": [
+            "manual-jospt-20261124-hip-oa-risk",
+            "manual-sta-20261124-postpartum-return-sport"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "value": 1,
+          "item_ids": [
+            "manual-physiotutors-20261125-acsm-resistance"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-28",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 2,
+          "item_ids": [
+            "2e5f0a315849",
+            "5fe4dacb4e25",
+            "e16c206cdc0b"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1,
+          "item_ids": [
+            "e38e700f119f"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "other-ai",
+      "domain": "AI",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 33,
+      "item_count": 141,
+      "points": [
+        {
+          "date": "2026-11-20",
+          "value": 8,
+          "item_ids": [
+            "056cf0b58a3d",
+            "1df80ba4eb1b",
+            "3f7f7cffebe4",
+            "63610b904de2",
+            "701a571706ec",
+            "7ad44f990f0c",
+            "8145fefb47ff",
+            "824c03b970f1",
+            "c1a2af93db54",
+            "e443815a0717",
+            "f54713977487",
+            "manual-hn-50554973",
+            "manual-hn-50577265",
+            "manual-metr-20261120-capability-update"
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "value": 5,
+          "item_ids": [
+            "005f4a3e6757",
+            "0d8e213cc0d8",
+            "3592d59cf6f8",
+            "7220e54bdf8a",
+            "manual-langchain-20261121-knowledge-factory",
+            "manual-reddit-20261121-agent-mcts",
+            "manual-together-20261121-prompt-leakage"
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "value": 3,
+          "item_ids": [
+            "0ada1934a078",
+            "1a10f1676d46",
+            "aaa55aaf5989"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4,
+          "item_ids": [
+            "10878202550b",
+            "1259b534687d",
+            "71ff2ee8bf23",
+            "manual-moonshot-20261123-kimi-code-280-canary",
+            "manual-simonwillison-20261123-datasette-charts",
+            "manual-simonwillison-20261123-ladybird-alpha"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "value": 7,
+          "item_ids": [
+            "07fffdf07c77",
+            "105d2dd6f5d6",
+            "3d5981388f51",
+            "4f5fe20de68e",
+            "616293296550",
+            "7758c04a6293",
+            "7e14b56be674",
+            "895b540db6a8",
+            "8985b71bb3dd",
+            "89a905d5eae9",
+            "8a1e43faf94f",
+            "a3c9028eefd6",
+            "ac2f786b30f6",
+            "b0689cf87ab5",
+            "e22d419cf187",
+            "manual-githubdesktop-20261124-assisted-commits",
+            "manual-simonwillison-20261124-astra-history",
+            "manual-simonwillison-20261124-llm-inflection-points"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "value": 6,
+          "item_ids": [
+            "0077e07924e4",
+            "2ec26a87fbca",
+            "8829fadd271a",
+            "a7a0adf7d6c7",
+            "df3be113c8ae",
+            "manual-allenai-20261125-scientists-agents",
+            "manual-github-20261125-modernization-evidence"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "value": 7,
+          "item_ids": [
+            "3c53fbfc405d",
+            "3d2697b636d7",
+            "5e3b6c9f20fc",
+            "819f2bb8e324",
+            "821974e79513",
+            "968543292084",
+            "a3a7902a5490",
+            "a734da9d3a1d",
+            "ccba21fa2272",
+            "dbe542754cd1",
+            "fc654cd8c7a7",
+            "manual-simonwillison-20261126-sqlite-rsync",
+            "manual-sspai-20261126-agora-android-byok",
+            "manual-sspai-20261126-ai-keynote-diagrams"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "value": 6,
+          "item_ids": [
+            "3763ab016eb6",
+            "4fb8ef7a2b51",
+            "5bdd6335cec8",
+            "c2bd79531046",
+            "ca65119ba78f",
+            "manual-latentspace-20261126-clay-gtm-agents",
+            "manual-qbitai-20261127-agent-clickbench",
+            "manual-tencent-20261127-hy3d36"
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "value": 8,
+          "item_ids": [
+            "26a48ef67e2d",
+            "2d2735a204ce",
+            "47e927e57960",
+            "699839fb3828",
+            "82d791fb8b44",
+            "9091e56914be",
+            "99e9785f96c1",
+            "9dc3d1a6657d",
+            "9e4ae7f8dcf4",
+            "b31b4d1d92fd",
+            "bb7d17bdebf7",
+            "c9e2ab33d788",
+            "ca54f43c56df",
+            "f8fd9895e291",
+            "manual-agent-deck-20261128-v11641",
+            "manual-latentspace-20261127-training-data-market",
+            "manual-runtimenotes-20261127-inkling-gb10",
+            "manual-sessiongraph-20261127"
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "value": 3,
+          "item_ids": [
+            "2519556643f1",
+            "40c14367680e",
+            "50783689f7e9",
+            "513a74769bdd",
+            "73d8cd4671d7",
+            "b44c9e89437b",
+            "c6a43a45d7c8",
+            "d70cce037ed6",
+            "e9d4642a1f7c",
+            "fa760f82a880",
+            "ff2c732ca71c"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9,
+          "item_ids": [
+            "0676586d151b",
+            "08fba4038b5b",
+            "2677296c67a7",
+            "2e598992e77a",
+            "3a1de30a38f6",
+            "5308b84da02e",
+            "6852b0c2f676",
+            "736bcfb92a8c",
+            "76697cda234f",
+            "8bfe8a897677",
+            "a435f3dde9cf",
+            "bfde48919180",
+            "c342853d324f",
+            "d8ce1ccdf4ac",
+            "e079ec726cf1",
+            "e4cec6c9ac72",
+            "ed36a6f663dd"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 8,
+          "item_ids": [
+            "16d36cda143f",
+            "1f023697b399",
+            "304abe969b2d",
+            "368fbe7661f7",
+            "53520e50dc23",
+            "5f8b02eab42e",
+            "65e68664bd3f",
+            "7823fede14c0",
+            "af6f245f558b",
+            "b0781d4fb6cf",
+            "b30685681e0f",
+            "c24804afa1a1",
+            "d32bb701a094",
+            "d62724b66bea",
+            "db3c60c33339",
+            "dd91bbeb33a5",
+            "fa677352e65f",
+            "fa7600b4695b"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "056cf0b58a3d",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "1df80ba4eb1b",
+      "title": "PostgreSQL 19 Released",
+      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "3f7f7cffebe4",
+      "title": "Token fraud is here and it’s BAD (YouTube)",
+      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "63610b904de2",
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "701a571706ec",
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "7ad44f990f0c",
+      "title": "Combatting adversarial distillation",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "7bcf8f1f8eea",
+      "title": "Winter Speed Training After Fall Sports",
+      "url": "https://simplifaster.com/articles/winter-speed-training-after-fall-sports",
+      "date": "2026-11-20",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "SimpliFaster"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "sport-speed"
+    },
+    {
+      "id": "8145fefb47ff",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "824c03b970f1",
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c1a2af93db54",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "url": "https://openai.com/index/introducing-medchembench",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "e443815a0717",
+      "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
+      "url": "https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "ec55e337ee28",
+      "title": "TFC 2026 and Late-Season Readiness for Football",
+      "url": "https://simplifaster.com/articles/tfc-2026-and-late-season-readiness-for-football",
+      "date": "2026-11-20",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "SimpliFaster"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "sport-load"
+    },
+    {
+      "id": "f54713977487",
+      "title": "llm-gemini 0.38.1",
+      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "manual-bjsm-20261120-sailgp-emergency",
+      "title": "Emergency care at full foil: how preparation, teamwork and rehearsed drills keep SailGP sailors safe in Sassnitz",
+      "url": "https://blogs.bmj.com/bjsm/2026/11/20/emergency-care-at-full-foil-how-preparation-teamwork-and-rehearsed-drills-keep-sailgp-sailors-safe-in-sassnitz/",
+      "date": "2026-11-20",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "Hella Kornatzki / SailGP medical team"
+      ],
+      "platform": "专业博客",
+      "first_seen": "2026-11-23T07:58:28+08:00",
+      "last_seen": "2026-11-23T07:58:28+08:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "manual-cu-20261120-exercise-snacks",
+      "title": "Exercise Snacks and Blood Sugar",
+      "url": "https://news.cuanschutz.edu/department-of-medicine/exercise-snacks-and-blood-sugar",
+      "date": "2026-11-20",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "University of Colorado Anschutz"
+      ],
+      "platform": "机构新闻",
+      "first_seen": "2026-11-22T08:04:35+08:00",
+      "last_seen": "2026-11-22T08:04:35+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "manual-hn-50554973",
+      "title": "Show HN: ADE Index – a sourced and ranked index of 975 agentic coding tools",
+      "url": "https://news.ycombinator.com/item?id=50554973",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "ADE Index developer / Hacker News community"
+      ],
+      "platform": "Hacker News",
+      "first_seen": "2026-11-21T08:42:00+08:00",
+      "last_seen": "2026-11-21T08:42:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-hn-50577265",
+      "title": "Language Models Can Rewrite Their Own Weights",
+      "url": "https://news.ycombinator.com/item?id=50577265",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Jiajun Fan et al. / Hacker News community"
+      ],
+      "platform": "Hacker News",
+      "first_seen": "2026-11-22T08:04:35+08:00",
+      "last_seen": "2026-11-22T08:04:35+08:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "manual-metr-20261120-capability-update",
+      "title": "Q4 2026 capability update",
+      "url": "https://evals.alignment.org/blog/2026-11-20-q4-2026-capability-update/",
+      "date": "2026-11-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "METR"
+      ],
+      "platform": "研究博客",
+      "first_seen": "2026-11-22T08:04:35+08:00",
+      "last_seen": "2026-11-22T08:04:35+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-training-science-20261120-hiit",
+      "title": "The Science of Time-Efficient Training: HIIT, Fitness, and Exercise Snacks",
+      "url": "https://www.buzzsprout.com/1917060/episodes/20146206-the-science-of-time-efficient-training-hiit-fitness-and-exercise-snacks-with-xinyu-zeng-mingyue-yin-and-dr-martin-buchheit",
+      "date": "2026-11-20",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Paul Laursen / Martin Buchheit / Xinyu Zeng / Mingyue Yin"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-21T08:42:00+08:00",
+      "last_seen": "2026-11-21T08:42:00+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "005f4a3e6757",
+      "title": "[AINews] Riemann Hypothesis proved...twice independently",
+      "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently",
+      "date": "2026-11-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "0d8e213cc0d8",
+      "title": "Quoting Ravi Vakil",
+      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil",
+      "date": "2026-11-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "3592d59cf6f8",
+      "title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
+      "url": "https://latent.space/p/formal-verification",
+      "date": "2026-11-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "7220e54bdf8a",
+      "title": "Quoting Levent Alpöge",
+      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge",
+      "date": "2026-11-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "manual-hpp-20261121-gpp",
+      "title": "44. GPP",
+      "url": "https://metacast.app/podcast/high-performance-physiology/8gNI3hBN/44-gpp/SJjp3eFN",
+      "date": "2026-11-21",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Chris Beardsley / Rob Mauceri"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-22T08:04:35+08:00",
+      "last_seen": "2026-11-22T08:04:35+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "manual-langchain-20261121-knowledge-factory",
+      "title": "How to build a knowledge factory for AI agents",
+      "url": "https://www.langchain.com/blog/knowledge-factory",
+      "date": "2026-11-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Harrison Chase"
+      ],
+      "platform": "开发者博客",
+      "first_seen": "2026-11-23T07:58:28+08:00",
+      "last_seen": "2026-11-23T07:58:28+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-reddit-20261121-agent-mcts",
+      "title": "MCTS over LLM coding agents: the value function is the bottleneck",
+      "url": "https://www.reddit.com/r/reinforcementlearning/comments/1y1zptp/mcts_over_llm_coding_agents_the_value_function_is/",
+      "date": "2026-11-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Natsuhiro Suzuki"
+      ],
+      "platform": "Reddit / GitHub",
+      "first_seen": "2026-11-23T07:58:28+08:00",
+      "last_seen": "2026-11-23T07:58:28+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-together-20261121-prompt-leakage",
+      "title": "Security event: Prompt leakage for requests in June and July of 2026",
+      "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "date": "2026-11-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Vipul Ved Prakash"
+      ],
+      "platform": "官方博客",
+      "first_seen": "2026-11-23T07:58:28+08:00",
+      "last_seen": "2026-11-23T07:58:28+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "0ada1934a078",
+      "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+      "url": "https://eugeneyan.com/writing/public-evals",
+      "date": "2026-11-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Eugene Yan"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "1a10f1676d46",
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "date": "2026-11-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "aaa55aaf5989",
+      "title": "Muru",
+      "url": "https://simonwillison.net/2026/Nov/21/muru",
+      "date": "2026-11-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-aspetar-20261122-supplement-workshop",
+      "title": "Sports Supplements: Benefits, Risks & Practical Use",
+      "url": "https://www.aspetar.com/en/professionals/our-events/sports-supplement-workshop",
+      "date": "2026-11-22",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Aspetar"
+      ],
+      "platform": "专业机构活动",
+      "first_seen": "2026-11-23T07:58:28+08:00",
+      "last_seen": "2026-11-23T07:58:28+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "10878202550b",
+      "title": "Connected intelligence for in-house legal",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "date": "2026-11-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "1259b534687d",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "date": "2026-11-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "3e478f46a947",
+      "title": "Ep 289: Which risk factors matter for hip osteoarthritis? With Dr Lexie Wright",
+      "url": "https://feeds.resonaterecordings.com/media/jospt/01a1ddac-ebb8-7333-8f1b-95cfa3750a5c/01a1e1ac-4a59-7155-bce0-3dae5f77f6a2/jospti-dr-lexie-wright-full-audiomp3.mp3",
+      "date": "2026-11-23",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "JOSPT Insights"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "health-rtp"
+    },
+    {
+      "id": "71ff2ee8bf23",
+      "title": "Select Styling Specimens",
+      "url": "https://simonwillison.net/2026/Nov/22/select-styling",
+      "date": "2026-11-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "manual-complementarytraining-20261123-water-polo-monitoring",
+      "title": "The Water Is the Problem: Building the Monitoring System Water Polo Never Had",
+      "url": "https://complementarytraining.com/the-water-is-the-problem-building-the-monitoring-system-water-polo-never-had/",
+      "date": "2026-11-23",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Vuk Stevanović / Complementary Training"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-26T08:18:00+08:00",
+      "last_seen": "2026-11-26T08:18:00+08:00",
+      "category_id": "sport-load"
+    },
+    {
+      "id": "manual-moonshot-20261123-kimi-code-280-canary",
+      "title": "Kimi Code CLI 2.8.0-canary.20261123144244-c0e9faf",
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.8.0-canary.20261123144244-c0e9faf",
+      "date": "2026-11-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "MoonshotAI Kimi Code"
+      ],
+      "platform": "GitHub Releases",
+      "first_seen": "2026-11-24T08:32:00+08:00",
+      "last_seen": "2026-11-24T08:32:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-scienceforsport-20261123-ai-human-movement",
+      "title": "Can AI Understand Human Movement?",
+      "url": "https://scienceforsport.fireside.fm/347",
+      "date": "2026-11-23",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Richard Graves / Maria Greicer"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-25T07:55:00+08:00",
+      "last_seen": "2026-11-25T07:55:00+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "manual-simonwillison-20261123-datasette-charts",
+      "title": "Release: datasette-charts 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
+      "date": "2026-11-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "开发者博客 / GitHub",
+      "first_seen": "2026-11-24T08:32:00+08:00",
+      "last_seen": "2026-11-24T08:32:00+08:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "manual-simonwillison-20261123-ladybird-alpha",
+      "title": "Ladybird’s first alpha release",
+      "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+      "date": "2026-11-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison / Ladybird"
+      ],
+      "platform": "开发者博客 / 开源项目",
+      "first_seen": "2026-11-24T08:32:00+08:00",
+      "last_seen": "2026-11-24T08:32:00+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "07fffdf07c77",
+      "title": "datasette-charts 0.2a0",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "105d2dd6f5d6",
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "url": "https://simonwillison.net/2026/Nov/23/glm-54",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "3d5981388f51",
+      "title": "datasette-agent 0.7a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "4f5fe20de68e",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "616293296550",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T03:44:16.244954+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "7758c04a6293",
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "7e14b56be674",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "895b540db6a8",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T03:44:16.244954+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "8985b71bb3dd",
+      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "89a905d5eae9",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "8a1e43faf94f",
+      "title": "llm-glm 0.1",
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "a3c9028eefd6",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "ac2f786b30f6",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "b0689cf87ab5",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "e22d419cf187",
+      "title": "datasette-charts 0.2a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "manual-githubdesktop-20261124-assisted-commits",
+      "title": "GitHub Desktop 3.7.1-beta1: Copilot assisted commits can split changes into commits",
+      "url": "https://github.com/desktop/desktop/releases/tag/release-3.7.1-beta1",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Desktop"
+      ],
+      "platform": "GitHub Releases",
+      "first_seen": "2026-11-25T07:55:00+08:00",
+      "last_seen": "2026-11-25T07:55:00+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-jospt-20261124-hip-oa-risk",
+      "title": "Which risk factors matter for hip osteoarthritis?",
+      "url": "https://podcasts.apple.com/au/podcast/ep-289-which-risk-factors-matter-for-hip-osteoarthritis/id1522929437?i=1000803567593",
+      "date": "2026-11-24",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "JOSPT Insights / Lexie Wright"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-25T07:55:00+08:00",
+      "last_seen": "2026-11-25T07:55:00+08:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "manual-mysportscience-20261124-glycogen-recovery",
+      "title": "How fast do liver and muscle glycogen recover after hard exercise?",
+      "url": "https://www.mysportscience.com/post/how-fast-do-liver-and-muscle-glycogen-recover-after-hard-exercise",
+      "date": "2026-11-24",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Cas Fuchs"
+      ],
+      "platform": "专业博客",
+      "first_seen": "2026-11-24T08:32:00+08:00",
+      "last_seen": "2026-11-24T08:32:00+08:00",
+      "category_id": "sport-speed"
+    },
+    {
+      "id": "manual-simonwillison-20261124-astra-history",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison / Mark Humphries"
+      ],
+      "platform": "开发者博客 / Substack",
+      "first_seen": "2026-11-25T07:55:00+08:00",
+      "last_seen": "2026-11-25T07:55:00+08:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "manual-simonwillison-20261124-llm-inflection-points",
+      "title": "Three LLM inflection points in twelve months",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
+      "date": "2026-11-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "开发者博客",
+      "first_seen": "2026-11-26T08:18:00+08:00",
+      "last_seen": "2026-11-26T08:18:00+08:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "manual-sta-20261124-postpartum-return-sport",
+      "title": "Return to sport after pregnancy — a sports medicine lens",
+      "url": "https://podcasts.apple.com/br/podcast/the-sta-clinician-podcast/id1540427581",
+      "date": "2026-11-24",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "The STA Clinician Podcast / Gráinne Donnelly"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-25T07:55:00+08:00",
+      "last_seen": "2026-11-25T07:55:00+08:00",
+      "category_id": "health-rtp"
+    },
+    {
+      "id": "0077e07924e4",
+      "title": "An Indic Voice Agent with CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "date": "2026-11-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "2ec26a87fbca",
+      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab",
+      "date": "2026-11-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8829fadd271a",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "date": "2026-11-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-11-30T04:13:44.987372+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "a7a0adf7d6c7",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
+      "date": "2026-11-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "df3be113c8ae",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "date": "2026-11-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-allenai-20261125-scientists-agents",
+      "title": "Where scientists draw the line on AI agents",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "date": "2026-11-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Allen Institute for AI"
+      ],
+      "platform": "研究团队博客",
+      "first_seen": "2026-11-26T08:18:00+08:00",
+      "last_seen": "2026-11-26T08:18:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-gabbett-20261125-sleep-high-performance",
+      "title": "You Can’t Sleep Your Way to High Performance!",
+      "url": "https://gabbettperformance.com.au/you-cant-sleep-your-way-to-high-performance",
+      "date": "2026-11-25",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Tim Gabbett / Gabbett Performance"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-27T08:12:00+08:00",
+      "last_seen": "2026-11-27T08:12:00+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "manual-github-20261125-modernization-evidence",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "date": "2026-11-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub / Sam Quakenbush"
+      ],
+      "platform": "官方技术博客",
+      "first_seen": "2026-11-26T08:18:00+08:00",
+      "last_seen": "2026-11-26T08:18:00+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-physiotutors-20261125-acsm-resistance",
+      "title": "ACSM 2026 Resistance Training Guidelines: What Physiotherapists Need to Know",
+      "url": "https://www.physiotutors.com/acsm-resistance-training-guidelines",
+      "date": "2026-11-25",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "Physiotutors"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-26T08:18:00+08:00",
+      "last_seen": "2026-11-26T08:18:00+08:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "manual-scienceforsport-20261125-post-match-lifting",
+      "title": "Lifting Weights After A Match?",
+      "url": "https://www.scienceforsport.com/lifting-weights-after-a-match/",
+      "date": "2026-11-25",
+      "domain": "运动科学",
+      "topic_id": "s-sport-stimulus-fatigue-cost",
+      "sources": [
+        "Science for Sport / Eric Curry"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-26T08:18:00+08:00",
+      "last_seen": "2026-11-26T08:18:00+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "3c53fbfc405d",
+      "title": "Quoting Scott Aaronson",
+      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "3d2697b636d7",
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "5e3b6c9f20fc",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-29T23:51:02.580330+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "819f2bb8e324",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "821974e79513",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "968543292084",
+      "title": "datasette-charts 0.3a0",
+      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "a3a7902a5490",
+      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
+      "url": "https://sspai.com/post/119560",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T23:51:02.580330+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "a734da9d3a1d",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "ccba21fa2272",
+      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "dbe542754cd1",
+      "title": "Quoting Jack Despain Zhou",
+      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "fc654cd8c7a7",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-simonwillison-20261126-sqlite-rsync",
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-27T08:12:00+08:00",
+      "last_seen": "2026-11-27T08:12:00+08:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "manual-sspai-20261126-agora-android-byok",
+      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
+      "url": "https://sspai.com/post/116773",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派"
+      ],
+      "platform": "中文博客",
+      "first_seen": "2026-11-27T08:12:00+08:00",
+      "last_seen": "2026-11-27T08:12:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-sspai-20261126-ai-keynote-diagrams",
+      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
+      "url": "https://sspai.com/post/119563",
+      "date": "2026-11-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "胡拉图说 / 少数派"
+      ],
+      "platform": "中文博客",
+      "first_seen": "2026-11-27T08:12:00+08:00",
+      "last_seen": "2026-11-27T08:12:00+08:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "3763ab016eb6",
+      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+      "url": "https://www.qbitai.com/2026/11/513320.html",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "4fb8ef7a2b51",
+      "title": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "5bdd6335cec8",
+      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+      "url": "https://www.qbitai.com/2026/11/513352.html",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c2bd79531046",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "ca65119ba78f",
+      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+      "url": "https://www.qbitai.com/2026/11/513346.html",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "manual-hpp-20261127-fatigue-adaptation",
+      "title": "45 Fatigue impairs adaptations",
+      "url": "https://zeno.fm/podcast/high-performance-physiology/",
+      "date": "2026-11-27",
+      "domain": "运动科学",
+      "topic_id": "s-sport-stimulus-fatigue-cost",
+      "sources": [
+        "High Performance Physiology"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-29T08:25:00+08:00",
+      "last_seen": "2026-11-29T08:25:00+08:00",
+      "category_id": "sport-load"
+    },
+    {
+      "id": "manual-latentspace-20261126-clay-gtm-agents",
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "播客 / 通讯",
+      "first_seen": "2026-11-27T08:12:00+08:00",
+      "last_seen": "2026-11-27T08:12:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-qbitai-20261127-agent-clickbench",
+      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
+      "url": "https://www.qbitai.com/2026/11/513163.html",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "TabbyML / 量子位"
+      ],
+      "platform": "团队案例 / 中文科技媒体",
+      "first_seen": "2026-11-28T08:00:00+08:00",
+      "last_seen": "2026-11-28T08:00:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-tencent-20261127-hy3d36",
+      "title": "Tencent Hunyuan Hy3D 3.6 for professional 3D asset generation",
+      "url": "https://www.ithome.com/1/033/282.htm",
+      "date": "2026-11-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "腾讯混元 / IT之家"
+      ],
+      "platform": "官方发布 / 中文科技媒体",
+      "first_seen": "2026-11-28T08:00:00+08:00",
+      "last_seen": "2026-11-28T08:00:00+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-training-science-20261127-ssg-hiit",
+      "title": "Small-Sided Games vs Running-Based HIIT in Football",
+      "url": "https://www.buzzsprout.com/1917060/episodes/20186156-small-sided-games-vs-running-based-hiit-in-football-with-dr-alireza-rabbani-and-dr-martin-buchheit?t=0",
+      "date": "2026-11-27",
+      "domain": "运动科学",
+      "topic_id": "s-sport-stimulus-fatigue-cost",
+      "sources": [
+        "Training Science Podcast"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-11-29T08:25:00+08:00",
+      "last_seen": "2026-11-29T08:25:00+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "26a48ef67e2d",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "2d2735a204ce",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "47e927e57960",
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "699839fb3828",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "82d791fb8b44",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "9091e56914be",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T23:51:02.580330+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "99e9785f96c1",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "9dc3d1a6657d",
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "url": "https://www.qbitai.com/2026/11/513463.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "9e4ae7f8dcf4",
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "b31b4d1d92fd",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "bb7d17bdebf7",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T00:04:29.050074+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c9e2ab33d788",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "ca54f43c56df",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "f8fd9895e291",
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "url": "https://www.qbitai.com/2026/11/513484.html",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T03:44:16.244954+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-agent-deck-20261128-v11641",
+      "title": "Agent Deck v1.16.41",
+      "url": "https://github.com/asheshgoplani/agent-deck/releases/tag/v1.16.41",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Agent Deck contributors"
+      ],
+      "platform": "GitHub Release",
+      "first_seen": "2026-11-29T08:25:00+08:00",
+      "last_seen": "2026-11-29T08:25:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "manual-latentspace-20261127-training-data-market",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space / Gabe Greenberg"
+      ],
+      "platform": "播客 / 通讯",
+      "first_seen": "2026-11-28T08:00:00+08:00",
+      "last_seen": "2026-11-28T08:00:00+08:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "manual-runtimenotes-20261127-inkling-gb10",
+      "title": "Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Anand D N / Runtime Notes"
+      ],
+      "platform": "个人技术博客 / Hacker News",
+      "first_seen": "2026-11-28T08:00:00+08:00",
+      "last_seen": "2026-11-28T08:00:00+08:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "manual-sessiongraph-20261127",
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "url": "https://sessiongraph.ai/",
+      "date": "2026-11-28",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "SessionGraph / Hacker News"
+      ],
+      "platform": "开源工具 / 社区",
+      "first_seen": "2026-11-28T08:00:00+08:00",
+      "last_seen": "2026-11-28T08:00:00+08:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "0c5e9e6122f3",
+      "title": "Is Rehab So Different from Performance Training?",
+      "url": "https://gabbettperformance.com.au/is-rehab-so-different-from-performance-training",
+      "date": "2026-11-29",
+      "domain": "运动科学",
+      "topic_id": "s-sport-stimulus-fatigue-cost",
+      "sources": [
+        "Tim Gabbett / Gabbett Performance"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "sport-load"
+    },
+    {
+      "id": "2519556643f1",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "40c14367680e",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "50783689f7e9",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "513a74769bdd",
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "73d8cd4671d7",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "b44c9e89437b",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "c6a43a45d7c8",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat/",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-11-29T00:04:29.050074+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "d70cce037ed6",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "e9d4642a1f7c",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T00:04:29.050074+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "fa760f82a880",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "ff2c732ca71c",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "date": "2026-11-29",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "0676586d151b",
+      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+      "url": "https://www.qbitai.com/2026/11/513962.html",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "08fba4038b5b",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "2677296c67a7",
+      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+      "url": "https://sspai.com/post/119669",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "2e598992e77a",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "2e5f0a315849",
+      "title": "Ep 290: Navigating the health technology revolution, with Miguel Farraj",
+      "url": "https://feeds.resonaterecordings.com/media/jospt/01a201d8-8986-70db-bd3e-3b5a8afdca8c/01a20615-52d9-72e2-af19-6a68e08ce82c/jospt-e290-navigating-the-health-technology-revolution-with-miguel-farraj-full-a.mp3",
+      "date": "2026-11-30",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "JOSPT Insights"
+      ],
+      "platform": "播客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "health-rtp"
+    },
+    {
+      "id": "3a1de30a38f6",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "5308b84da02e",
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Nathan Lambert / Interconnects"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "5fe4dacb4e25",
+      "title": "Optimising exercise prescription: Identifying the potential therapeutic window for breast cancer recovery",
+      "url": "https://blogs.bmj.com/bjsm/2026/11/30/optimising-exercise-prescription-identifying-the-potential-therapeutic-window-for-breast-cancer-recovery",
+      "date": "2026-11-30",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "6852b0c2f676",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "736bcfb92a8c",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-11-30T04:13:44.987372+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "76697cda234f",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-30T04:13:44.987372+00:00",
+      "last_seen": "2026-11-30T04:13:44.987372+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "8bfe8a897677",
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "url": "https://www.qbitai.com/2026/11/513919.html",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "a435f3dde9cf",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "bfde48919180",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "url": "https://sspai.com/post/119766",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-30T04:13:44.987372+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c342853d324f",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "d8ce1ccdf4ac",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "e079ec726cf1",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-30T04:13:44.987372+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "e16c206cdc0b",
+      "title": "What do we know about high-performing female athletes?",
+      "url": "https://blogs.bmj.com/bjsm/2026/11/30/what-do-we-know-about-high-performing-female-athletes",
+      "date": "2026-11-30",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "e4cec6c9ac72",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-11-29T23:51:02.580330+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "ed36a6f663dd",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "date": "2026-11-30",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "10d2162787d2",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "s-ai-open-model-deployment",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "16d36cda143f",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "1f023697b399",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "304abe969b2d",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "368fbe7661f7",
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "url": "https://www.qbitai.com/2026/12/514038.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "53520e50dc23",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "5f8b02eab42e",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "65e68664bd3f",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "7823fede14c0",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "af6f245f558b",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "b0781d4fb6cf",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "b30685681e0f",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c24804afa1a1",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "d32bb701a094",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Microsoft Research"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "d62724b66bea",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "db3c60c33339",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "dd91bbeb33a5",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "e38e700f119f",
+      "title": "Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency: CONCUSS Randomized Clinical Trial",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/01/effectiveness-of-office-based-vergence-accommodative-therapy-with-movement-for-accommodative-dysfunction-in-concussion-related-convergence-insufficiency-concuss-randomized-clinical-trial",
+      "date": "2026-12-01",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "ee4f4765ef21",
+      "title": "The Organizational AI Gap",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "s-ai-organizational-adoption-gap",
+      "sources": [
+        "Ethan Mollick"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "fa677352e65f",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "fa7600b4695b",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-01T11:48:00.122646+00:00",
+      "last_seen": "2026-12-01T11:48:00.122646+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "manual-astral-20261201-ty-1",
+      "title": "ty 1.0: an extremely fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "date": "2026-12-01",
+      "domain": "AI",
+      "topic_id": "s-ai-agent-engineering-toolchain",
+      "sources": [
+        "Charlie Marsh / Astral"
+      ],
+      "platform": "官方发布",
+      "first_seen": "2026-12-03T07:58:15+08:00",
+      "last_seen": "2026-12-03T07:58:15+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-buchheit-20261201-mental-load",
+      "title": "Two questions we never asked: adding the mental layer to the load-response monitoring quadrant",
+      "url": "https://martin-buchheit.net/2026/12/01/two-questions-we-never-asked-adding-the-mental-layer-to-the-load-response-monitoring-quadrant/",
+      "date": "2026-12-01",
+      "domain": "运动科学",
+      "topic_id": "s-sport-stimulus-fatigue-cost",
+      "sources": [
+        "Martin Buchheit等"
+      ],
+      "platform": "专业博客 / 实践报告",
+      "first_seen": "2026-12-03T07:58:15+08:00",
+      "last_seen": "2026-12-03T07:58:15+08:00",
+      "category_id": "sport-load"
+    },
+    {
+      "id": "manual-hawkin-20261202-pivot",
+      "title": "Accelerate Isometric Workflow with the Hawkin Pivot",
+      "url": "https://www.hawkindynamics.com/blog/accelerate-your-isometric-workflow-in-sport",
+      "date": "2026-12-02",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Hawkin Dynamics"
+      ],
+      "platform": "厂商技术博客",
+      "first_seen": "2026-12-03T07:58:15+08:00",
+      "last_seen": "2026-12-03T07:58:15+08:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "manual-interconnects-20261202-amazon-ergo",
+      "title": "Podcast #21: Amazon's Ergo Open Model and the open-weight landscape",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "date": "2026-12-02",
+      "domain": "AI",
+      "topic_id": "s-ai-open-model-deployment",
+      "sources": [
+        "Nathan Lambert"
+      ],
+      "platform": "播客 / 通讯",
+      "first_seen": "2026-12-03T07:58:15+08:00",
+      "last_seen": "2026-12-03T07:58:15+08:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "manual-openai-20261202-frontier-demand",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "date": "2026-12-02",
+      "domain": "AI",
+      "topic_id": "s-ai-organizational-adoption-gap",
+      "sources": [
+        "Elliott Mokski、Suproteem Sarkar"
+      ],
+      "platform": "官方研究发布",
+      "first_seen": "2026-12-03T07:58:15+08:00",
+      "last_seen": "2026-12-03T07:58:15+08:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "manual-vercel-20261202-mcp-gateway",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "date": "2026-12-02",
+      "domain": "AI",
+      "topic_id": "s-ai-agent-engineering-toolchain",
+      "sources": [
+        "Josh Souphanthong / Vercel"
+      ],
+      "platform": "官方变更日志",
+      "first_seen": "2026-12-03T07:58:15+08:00",
+      "last_seen": "2026-12-03T07:58:15+08:00",
+      "category_id": "ai-model"
+    }
+  ],
+  "total_items": 172,
+  "total_sources": 58,
+  "channel": "social",
+  "date_basis": "公开内容发布日期",
+  "directions": [
+    {
+      "id": "sport-other",
+      "domain": "运动科学",
+      "title": "运动科学综合",
+      "change": "最近收录：Accelerate Isometric Workflow with the Hawkin Pivot",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 3,
+      "evidence": [
+        {
+          "id": "manual-scienceforsport-20261125-post-match-lifting",
+          "title": "Lifting Weights After A Match?",
+          "url": "https://www.scienceforsport.com/lifting-weights-after-a-match/",
+          "date": "2026-11-25",
+          "domain": "运动科学",
+          "topic_id": "sport-other",
+          "sources": [
+            "Science for Sport / Eric Curry"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-11-26T08:18:00+08:00",
+          "last_seen": "2026-11-26T08:18:00+08:00",
+          "label": "Lifting Weights After A Match?",
+          "note": ""
+        },
+        {
+          "id": "manual-training-science-20261127-ssg-hiit",
+          "title": "Small-Sided Games vs Running-Based HIIT in Football",
+          "url": "https://www.buzzsprout.com/1917060/episodes/20186156-small-sided-games-vs-running-based-hiit-in-football-with-dr-alireza-rabbani-and-dr-martin-buchheit?t=0",
+          "date": "2026-11-27",
+          "domain": "运动科学",
+          "topic_id": "sport-other",
+          "sources": [
+            "Training Science Podcast"
+          ],
+          "platform": "播客",
+          "first_seen": "2026-11-29T08:25:00+08:00",
+          "last_seen": "2026-11-29T08:25:00+08:00",
+          "label": "Small-Sided Games vs Running-Based HIIT in Football",
+          "note": ""
+        },
+        {
+          "id": "manual-hawkin-20261202-pivot",
+          "title": "Accelerate Isometric Workflow with the Hawkin Pivot",
+          "url": "https://www.hawkindynamics.com/blog/accelerate-your-isometric-workflow-in-sport",
+          "date": "2026-12-02",
+          "domain": "运动科学",
+          "topic_id": "sport-other",
+          "sources": [
+            "Hawkin Dynamics"
+          ],
+          "platform": "厂商技术博客",
+          "first_seen": "2026-12-03T07:58:15+08:00",
+          "last_seen": "2026-12-03T07:58:15+08:00",
+          "label": "Accelerate Isometric Workflow with the Hawkin Pivot",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "health-other",
+      "domain": "运动健康",
+      "title": "运动健康综合",
+      "change": "最近收录：Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency: CONCUSS Randomized Clinical Trial",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 1,
+      "evidence": [
+        {
+          "id": "5fe4dacb4e25",
+          "title": "Optimising exercise prescription: Identifying the potential therapeutic window for breast cancer recovery",
+          "url": "https://blogs.bmj.com/bjsm/2026/11/30/optimising-exercise-prescription-identifying-the-potential-therapeutic-window-for-breast-cancer-recovery",
+          "date": "2026-11-30",
+          "domain": "运动健康",
+          "topic_id": "health-other",
+          "sources": [
+            "BJSM Blog"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-01T11:48:00.122646+00:00",
+          "last_seen": "2026-12-01T11:48:00.122646+00:00",
+          "label": "Optimising exercise prescription: Identifying the potential therapeutic window for breast cancer recovery",
+          "note": ""
+        },
+        {
+          "id": "e16c206cdc0b",
+          "title": "What do we know about high-performing female athletes?",
+          "url": "https://blogs.bmj.com/bjsm/2026/11/30/what-do-we-know-about-high-performing-female-athletes",
+          "date": "2026-11-30",
+          "domain": "运动健康",
+          "topic_id": "health-other",
+          "sources": [
+            "BJSM Blog"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-01T11:48:00.122646+00:00",
+          "last_seen": "2026-12-01T11:48:00.122646+00:00",
+          "label": "What do we know about high-performing female athletes?",
+          "note": ""
+        },
+        {
+          "id": "e38e700f119f",
+          "title": "Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency: CONCUSS Randomized Clinical Trial",
+          "url": "https://blogs.bmj.com/bjsm/2026/12/01/effectiveness-of-office-based-vergence-accommodative-therapy-with-movement-for-accommodative-dysfunction-in-concussion-related-convergence-insufficiency-concuss-randomized-clinical-trial",
+          "date": "2026-12-01",
+          "domain": "运动健康",
+          "topic_id": "health-other",
+          "sources": [
+            "BJSM Blog"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-01T11:48:00.122646+00:00",
+          "last_seen": "2026-12-01T11:48:00.122646+00:00",
+          "label": "Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency: CONCUSS Randomized Clinical Trial",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "ai-other",
+      "domain": "AI",
+      "title": "AI应用与行业",
+      "change": "最近收录：The demand for frontier intelligence",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 3,
+      "evidence": [
+        {
+          "id": "c24804afa1a1",
+          "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+          "url": "https://www.qbitai.com/2026/12/514193.html",
+          "date": "2026-12-01",
+          "domain": "AI",
+          "topic_id": "ai-other",
+          "sources": [
+            "量子位"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-01T11:48:00.122646+00:00",
+          "last_seen": "2026-12-01T11:48:00.122646+00:00",
+          "label": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+          "note": ""
+        },
+        {
+          "id": "manual-astral-20261201-ty-1",
+          "title": "ty 1.0: an extremely fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "date": "2026-12-01",
+          "domain": "AI",
+          "topic_id": "ai-other",
+          "sources": [
+            "Charlie Marsh / Astral"
+          ],
+          "platform": "官方发布",
+          "first_seen": "2026-12-03T07:58:15+08:00",
+          "last_seen": "2026-12-03T07:58:15+08:00",
+          "label": "ty 1.0: an extremely fast Python type checker and language server",
+          "note": ""
+        },
+        {
+          "id": "manual-openai-20261202-frontier-demand",
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+          "date": "2026-12-02",
+          "domain": "AI",
+          "topic_id": "ai-other",
+          "sources": [
+            "Elliott Mokski、Suproteem Sarkar"
+          ],
+          "platform": "官方研究发布",
+          "first_seen": "2026-12-03T07:58:15+08:00",
+          "last_seen": "2026-12-03T07:58:15+08:00",
+          "label": "The demand for frontier intelligence",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "topic_mode": "ai",
+  "topic_analysis": {
+    "generated_at": "2026-12-03T08:24:00+08:00",
+    "generated_by": "ChatGPT",
+    "source_fingerprint": "3bb28c90d92a8e55f78460dd473a177f9f2f4e38ab14fc47a23409e565ad8c95",
+    "input_items": 172,
+    "grouped_items": 11
+  }
+}
