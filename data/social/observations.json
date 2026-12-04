@@ -13415,6 +13415,104 @@
       "platform": "官方变更日志",
       "first_seen": "2026-12-03T07:58:15+08:00",
       "last_seen": "2026-12-03T07:58:15+08:00"
+    },
+    {
+      "id": "manual-ai2-20261203-molmo3",
+      "title": "Molmo3: Open multimodal agents for the physical world",
+      "url": "https://allenai.org/blog/molmo3",
+      "date": "2026-12-03",
+      "domain": "AI",
+      "topic_id": "ai-agent",
+      "sources": [
+        "Ai2"
+      ],
+      "platform": "官方研究发布",
+      "first_seen": "2026-12-04T07:49:16+08:00",
+      "last_seen": "2026-12-04T07:49:16+08:00"
+    },
+    {
+      "id": "manual-complementarytraining-20261203-agile-periodization",
+      "title": "Philosophy Behind Agile Periodization: Phenomena, Theories, and Models – Part 2",
+      "url": "https://complementarytraining.com/philosophy-behind-agile-periodization-phenomena-theories-and-models-part-2/",
+      "date": "2026-12-03",
+      "domain": "运动科学",
+      "topic_id": "sport-load",
+      "sources": [
+        "Complementary Training"
+      ],
+      "platform": "专业博客",
+      "first_seen": "2026-12-04T07:49:16+08:00",
+      "last_seen": "2026-12-04T07:49:16+08:00"
+    },
+    {
+      "id": "manual-intuit-openai-20261203-nightfalcon",
+      "title": "NightFalcon: Building AI agents that reason like attackers",
+      "url": "https://openai.com/index/intuit-nightfalcon/",
+      "date": "2026-12-03",
+      "domain": "AI",
+      "topic_id": "ai-agent",
+      "sources": [
+        "Intuit、OpenAI"
+      ],
+      "platform": "官方案例",
+      "first_seen": "2026-12-04T07:49:16+08:00",
+      "last_seen": "2026-12-04T07:49:16+08:00"
+    },
+    {
+      "id": "manual-mikereinold-20261203-quad-graft",
+      "title": "Are Quad Tendon ACL Grafts Causing More Pain and Stiffness?",
+      "url": "https://mikereinold.com/are-quad-tendon-acl-grafts-causing-more-pain-and-stiffness/",
+      "date": "2026-12-03",
+      "domain": "运动健康",
+      "topic_id": "health-rtp",
+      "sources": [
+        "Mike Reinold"
+      ],
+      "platform": "专业博客",
+      "first_seen": "2026-12-04T07:49:16+08:00",
+      "last_seen": "2026-12-04T07:49:16+08:00"
+    },
+    {
+      "id": "manual-openai-20261203-alignment",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "date": "2026-12-03",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "官方研究发布",
+      "first_seen": "2026-12-04T07:49:16+08:00",
+      "last_seen": "2026-12-04T07:49:16+08:00"
+    },
+    {
+      "id": "manual-simon-20261203-pqc-reaction",
+      "title": "Matthew Prince on post-quantum migration urgency",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "date": "2026-12-03",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "专业博客",
+      "first_seen": "2026-12-04T07:49:16+08:00",
+      "last_seen": "2026-12-04T07:49:16+08:00"
+    },
+    {
+      "id": "manual-google-20261203-mid-conversation",
+      "title": "Mid-conversation instructions and tool updates in the Gemini API",
+      "url": "https://blog.google/technology/developers/gemini-api-mid-conversation-instructions/",
+      "date": "2026-12-04",
+      "domain": "AI",
+      "topic_id": "ai-agent",
+      "sources": [
+        "Google for Developers"
+      ],
+      "platform": "官方博客",
+      "first_seen": "2026-12-04T07:49:16+08:00",
+      "last_seen": "2026-12-04T07:49:16+08:00"
     }
   ]
 }
