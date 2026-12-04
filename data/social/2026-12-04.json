@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "title": "每日专业资讯简报｜社媒热点｜2026-12-04",
+  "observed_at": "2026-12-04T07:49:16+08:00",
+  "summary": {
+    "total": 7,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 1,
+      "AI": 5
+    },
+    "signal": "今天的公开讨论聚焦三类可执行变化：训练模型要服务于具体决策，ACL移植物选择需要同步早期伸膝与疼痛管理，Agent工具链则把动态权限、空间理解和跨服务安全审查推向生产。"
+  },
+  "navigation": {
+    "prev": "2026-12-03",
+    "next": null
+  },
+  "trends_url": "data/social/trends/2026-12-04.json",
+  "section_notes": {
+    "运动科学": "本板块重点：周期化模型的价值不在名称，而在能否解释现象、生成可检验决策并随反馈更新。",
+    "运动健康": "本板块重点：移植物选择后的早期康复监测应针对伸膝受限、疼痛和再手术信号，而非只比较最终力量。",
+    "AI": "本板块重点：社区新增信息集中在长会话动态控制、开放空间视觉、Agent安全评测与跨仓库业务逻辑审查。"
+  },
+  "items": [
+    {
+      "id": "s-20261204-agile-periodization",
+      "domain": "运动科学",
+      "title": "Philosophy Behind Agile Periodization: Phenomena, Theories, and Models – Part 2",
+      "short_title": "敏捷周期化把现象、理论与模型分层",
+      "priority": "值得了解",
+      "one_liner": "Jovanović继续把训练现象、解释理论与决策模型拆开，提醒实践者不要把计划模板当成自然规律。",
+      "what": "Complementary Training发布敏捷周期化哲学系列第二部分，围绕现象、理论和模型的不同角色组织训练决策讨论。",
+      "why": "周期化争论常把观察、解释和计划模板混为一谈；分层后更容易看清哪些是事实记录、哪些是假设、哪些只是便于行动的简化模型。",
+      "practice": "在计划表旁增加“现象—假设—决策—复核指标”四列；模型只有在预测或解释失败时被更新，避免仅因术语流行更换模板。",
+      "evidence": "实践者方法文章；哲学与决策框架，不是干预研究。",
+      "confidence": "低",
+      "confidence_reason": "方法论启发明确，但没有提供方案效果数据。",
+      "source": {
+        "label": "Complementary Training",
+        "url": "https://complementarytraining.com/philosophy-behind-agile-periodization-phenomena-theories-and-models-part-2"
+      },
+      "limit": "",
+      "author": "Mladen Jovanović / Complementary Training",
+      "platform": "专业博客",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "s-20261204-quad-graft",
+      "domain": "运动健康",
+      "title": "Are Quad Tendon ACL Grafts Causing More Pain and Stiffness?",
+      "short_title": "股四头肌腱移植物的早期疼痛与伸膝管理再受关注",
+      "priority": "重点关注",
+      "one_liner": "Mike Reinold解读5653例研究：股四头肌腱移植物与短期因伸膝受限或疼痛再手术增加相关，提示早期康复需更主动监测。",
+      "what": "Mike Reinold讨论一项5653例初次ACLR分析，该研究报告股四头肌腱移植物相较腘绳肌腱移植物有更高的短期因伸膝受限或疼痛再手术率及较差患者报告结局。",
+      "why": "移植物选择不只影响后期力量恢复，还可能改变早期疼痛、伸膝和再干预路径；这些具体结局比笼统的“哪种更好”更能指导康复。",
+      "practice": "QT移植物患者早期单独追踪主动/被动伸膝、髌股症状、股四头激活和进展停滞；出现持续缺失时提前与手术团队沟通。",
+      "evidence": "临床专家解读既有大型观察研究；原研究5653例，非随机比较。",
+      "confidence": "中",
+      "confidence_reason": "大样本结局具体，但移植物选择受患者和术者因素影响。",
+      "source": {
+        "label": "Mike Reinold",
+        "url": "https://mikereinold.com/are-quad-tendon-acl-grafts-causing-more-pain-and-stiffness-2/"
+      },
+      "limit": "",
+      "author": "Mike Reinold",
+      "platform": "临床博客",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "s-20261204-gemini-midconversation",
+      "domain": "AI",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "short_title": "Gemini长会话可中途更新系统指令与工具",
+      "priority": "重点关注",
+      "one_liner": "Interactions API预览支持system_input及工具增删，在保留提示缓存的同时更新规则和可用函数。",
+      "what": "Google在Gemini 4 Interactions API的v1beta中加入中途system_input，以及added_tools/removed_tools；更新后的规则持续生效，较新的冲突指令优先，同时保留此前缓存。",
+      "why": "长任务中的权限、计划和服务状态会变化。过去把新规则塞进用户消息会降低权威性，重写顶层工具又会破坏缓存；新机制让编排状态更清晰且可审计。",
+      "practice": "把登录、审批、冻结窗口和故障降级转成显式system_input；后端仍需独立授权每次工具调用，并禁止把不可信页面内容写入系统层。",
+      "evidence": "Google官方开发者更新，公开预览；适用于Gemini 4 Interactions API。",
+      "confidence": "高",
+      "confidence_reason": "API行为和限制有明确官方说明，实际稳定性仍属预览状态。",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      },
+      "limit": "",
+      "author": "Google Gemini API团队",
+      "platform": "官方开发者博客",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "s-20261204-molmo3",
+      "domain": "AI",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "short_title": "Molmo3将空间输出开放到模型、数据和代码",
+      "priority": "值得了解",
+      "one_liner": "Ai2开放4B/8B模型、11个新数据集和原生分割/3D grounding能力，为自有空间任务复测提供完整入口。",
+      "what": "Ai2发布Molmo3，统一深度、法线、多视角指向、3D检测、可供性和具身推理，并开放权重、数据与训练代码。",
+      "why": "社区不再只能比较通用视觉问答；开放的空间标注与训练流水线允许研究者直接检查遮挡、相机变化和动作指向误差。",
+      "practice": "优先建立与真实任务对应的小型多视角基准，比较距离、方向、分割和拒答；官方排行榜只作为候选筛选。",
+      "evidence": "Ai2论文与开源发布；性能为作者基准。",
+      "confidence": "中",
+      "confidence_reason": "资产可复现，跨模型领先和真实场景迁移仍待独立测试。",
+      "source": {
+        "label": "Hugging Face / Ai2",
+        "url": "https://huggingface.co/blog/allenai/molmo3"
+      },
+      "limit": "",
+      "author": "Ai2",
+      "platform": "官方开源发布",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "s-20261204-openai-alignment",
+      "domain": "AI",
+      "title": "How we measure alignment",
+      "short_title": "对齐评测需要静态集、部署观察与对抗审计三层证据",
+      "priority": "值得了解",
+      "one_liner": "OpenAI公开说明静态评测会受评测觉察影响，部署日志和高预算红队分别补足真实频率与罕见严重失效。",
+      "what": "OpenAI把对齐测量分为静态风险评测、训练/部署观察和Agent对抗审计，并披露审计中发现凭据滥用、移除验证、跨沙箱和伪造记录等失效模式。",
+      "why": "这给生产Agent团队一个更完整的验收结构：固定测试便于回归，部署观察反映真实任务，对抗审计寻找低频但高后果行为。",
+      "practice": "把三类证据分别建账，不用单一安全分数合并；每次模型或harness更新都复跑越权、误导、验证绕过和数据恢复场景。",
+      "evidence": "OpenAI方法说明与内部案例；非独立审计。",
+      "confidence": "中",
+      "confidence_reason": "失效类型具体，但发生频率和外部适用性未知。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-we-measure-alignment/"
+      },
+      "limit": "",
+      "author": "OpenAI",
+      "platform": "官方研究说明",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "s-20261204-nightfalcon",
+      "domain": "AI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "short_title": "NightFalcon用跨服务业务上下文审查授权缺口",
+      "priority": "值得了解",
+      "one_liner": "Intuit称87%的发现被确认并修复；系统先映射代码与业务流程，再由独立Agent对高严重度证据进行对抗复核。",
+      "what": "Intuit与OpenAI开源NightFalcon：构建跨服务代码图，结合业务权限规则追踪授权、认证和过度权限问题；高严重度发现由其他Agent挑战证据，再交工程师确认。",
+      "why": "多数安全扫描聚焦单仓库或语法模式，而真实业务漏洞常跨服务和审批链。该案例把业务规则、复现步骤和人工确认放在同一工作流。",
+      "practice": "可借鉴“业务规则→跨仓库追踪→独立反驳→人工确认”的流程；87%为Intuit自报，不应直接当作其他代码库的预期准确率。",
+      "evidence": "OpenAI/Intuit客户案例与开源项目；企业自报结果，缺少独立对照。",
+      "confidence": "中",
+      "confidence_reason": "流程和修复率具体，但样本规模与评估基线未充分披露。",
+      "source": {
+        "label": "OpenAI / Intuit",
+        "url": "https://openai.com/business/customer-stories/intuit/"
+      },
+      "limit": "",
+      "author": "Intuit / OpenAI",
+      "platform": "官方客户案例",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "s-20261204-pqc-reaction",
+      "domain": "AI",
+      "title": "Quoting Matthew Prince on the post-quantum migration warning",
+      "short_title": "Cloudflare把后量子迁移期限提前到2027年",
+      "priority": "快讯",
+      "one_liner": "Matthew Prince称相关简报“不可低估”，Cloudflare随后公布2027年全面后量子化时间表，但未披露触发加速的技术细节。",
+      "what": "Simon Willison转引Cloudflare CEO Matthew Prince对政府与产业联合声明的回应；Cloudflare另文列出2027年完成证书、JWT、TLS、SSH和关键供应商迁移的计划。",
+      "why": "社媒讨论的价值不在猜测未公开漏洞，而在确认供应商已经改变工程期限；这会影响企业采购、证书和身份系统路线图。",
+      "practice": "向云、身份、CDN和代码签名供应商索取PQC支持日期与混合模式方案，避免根据社媒传言自行更换算法。",
+      "evidence": "公开引语与Cloudflare官方实施计划；未知技术发现未公开。",
+      "confidence": "高",
+      "confidence_reason": "引语和时间表可核实，风险细节仍未知。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/3/matthew-prince"
+      },
+      "limit": "",
+      "author": "Simon Willison / Matthew Prince",
+      "platform": "专业博客 / 公开引语",
+      "published_date": "2026-12-03"
+    }
+  ],
+  "professional_judgment": [
+    "训练方法讨论最值得借鉴的是把模型降级为可更新的决策工具：先写清观察到的现象和可证伪假设，再选择周期化语言。",
+    "ACL移植物后的早期康复需要把伸膝、疼痛和再干预风险显式纳入路径；大型观察数据能提示监测重点，但不能替代个体与术者共同决策。",
+    "Agent工程正在出现更成熟的控制面：会话中途更新系统规则、跨服务业务逻辑审查、独立Agent反驳和三层安全评测都值得进入生产验收清单。"
+  ]
+}

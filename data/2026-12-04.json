@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-04",
+  "title": "每日专业资讯简报｜2026-12-04",
+  "summary": {
+    "total": 10,
+    "counts": {
+      "运动科学": 3,
+      "运动健康": 3,
+      "AI": 3,
+      "全球重要事件": 1
+    },
+    "signal": "最重要的进展是：重返运动的单一力量阈值再次未能预测二次ACL损伤；与此同时，AI加速密码分析已把后量子迁移从长期规划推到近期系统治理任务。"
+  },
+  "navigation": {
+    "prev": "2026-12-03",
+    "next": null
+  },
+  "trends_url": "data/trends/2026-12-04.json",
+  "section_notes": {
+    "运动科学": "本板块重点：新研究继续区分“生理刺激更强”与“表现真的提高”，训练设计应以目标任务结局闭环。",
+    "运动健康": "本板块重点：重返运动评估正在从单项达标转向能力保持、专项暴露和多维风险组合。",
+    "AI": "本板块重点：实时多模态、开放空间模型与Agent安全评测都在向可执行工作流推进。",
+    "全球事件": "本板块重点：后量子密码迁移已出现跨政府与产业的明确加速信号，系统盘点和供应商路线图应立即启动。"
+  },
+  "items": [
+    {
+      "id": "j-20261204-bfr-hypoxia-sprint",
+      "domain": "运动科学",
+      "title": "Effects of Combined Blood Flow Restriction and Inter-Effort Recovery Hypoxia On Repeated-Sprint Performance And Physiological Responses",
+      "short_title": "BFR叠加恢复期低氧未改善重复冲刺输出",
+      "priority": "重点关注",
+      "one_liner": "11名活跃青年完成四条件交叉试验；BFR与恢复期低氧改变氧合和通气，却没有改变冲刺功率下降。",
+      "what": "11名身体活跃青年完成3组×5次、每次5秒全力自行车冲刺，在45%动脉闭塞压BFR/对照与13.5%/20.9%吸入氧四种组合下比较。低氧使血氧饱和度下降8个百分点、摄氧量和通气升高；各条件的机械功率均随重复下降约9.18%，条件间无差异。",
+      "why": "这项研究直接检验了“叠加局部和全身缺氧能否放大重复冲刺刺激”的常见假设。生理负荷增加没有换来当次机械输出改变，说明刺激强度与训练价值不能混写。",
+      "practice": "若目标是维持重复冲刺质量，不要仅因BFR或低氧造成更强不适和氧合变化就认为方案更有效；先用相同冲刺结构比较功率保持、总功与后续训练适应。",
+      "evidence": "随机、单盲、四条件交叉试验；n=11（6男5女），急性实验。",
+      "confidence": "中",
+      "confidence_reason": "交叉设计控制个体差异，但样本小且只测单次急性反应。",
+      "source": {
+        "label": "PubMed / European Journal of Sport Science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42987975/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-reactive-agility",
+      "domain": "运动科学",
+      "title": "Time-Efficient Reactive Agility Training Improves Motor and Cognitive Components of Reactive Agility in Open- and Closed-Skill Athletes",
+      "short_title": "每周20分钟反应敏捷训练改善运动与认知成分",
+      "priority": "值得了解",
+      "one_liner": "45名开放与封闭技能运动员训练6周后，反应敏捷、变向和Stroop任务均改善，两类运动员适应幅度相近。",
+      "what": "19名开放技能和26名封闭技能运动员每周完成一次20分钟反应敏捷训练，共6周。两组在Random Star Run、t-test变向和Stroop认知任务均显著改善；开放技能运动员起点更快，但组别×时间交互不显著。",
+      "why": "研究把反应敏捷拆为整体任务、运动成分和认知成分，并显示低频、短时训练仍可能产生可测变化。它更适合作为训练可行性证据，而不是最佳剂量证明。",
+      "practice": "可把每周一次20分钟作为低成本试行剂量，同时分别记录反应任务、预计划变向和认知指标；不要只用单一总时间判断适应来源。",
+      "evidence": "6周前后干预研究；n=45，无未训练对照组。",
+      "confidence": "中",
+      "confidence_reason": "多维结局方向一致，但缺少对照组，无法完全排除熟悉化和同期训练。",
+      "source": {
+        "label": "PubMed / European Journal of Sport Science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43051999/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-basketball-nmt",
+      "domain": "运动科学",
+      "title": "Increases in Agility and Quantitative Movement Quality Following a Coach-Led, Basketball-Specific Neuromuscular Training Warm-Up Programme in Adolescent Athletes",
+      "short_title": "教练主导的10分钟热身与青少年篮球敏捷改善相关",
+      "priority": "值得了解",
+      "one_liner": "73名高中篮球运动员完成10–14周专项神经肌肉热身后，敏捷时间和单腿蹲运动学均改善，但研究没有对照组。",
+      "what": "42名男性和31名女性高中篮球运动员在训练与比赛前完成10分钟、教练主导的专项神经肌肉热身，持续10–14周。Lane Agility Test用时下降，单腿蹲综合运动学评分提高；完成次数更多与敏捷改善更大相关。",
+      "why": "方案由教练执行、时间短且嵌入常规热身，落地性强；同时，剂量关联不能替代因果证据，因为训练季内的其他练习和重复测试也可能贡献变化。",
+      "practice": "团队可将类似热身作为可执行模板，但应保留基线、出勤和同期训练记录，并优先跟踪伤病暴露、敏捷和动作质量的长期变化。",
+      "evidence": "单组前后研究；n=73，16±1.4岁，持续10–14周。",
+      "confidence": "低",
+      "confidence_reason": "没有随机化或对照组，结果只能解释为关联和可行性信号。",
+      "source": {
+        "label": "PubMed / Musculoskeletal Care",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43010727/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-acl-pams",
+      "domain": "运动健康",
+      "title": "Recovery of preoperative absolute muscle strength in the quadriceps or hamstrings at time of return to sport did not affect rate of a second anterior cruciate ligament injury",
+      "short_title": "恢复术前绝对力量90%未降低二次ACL损伤",
+      "priority": "重点关注",
+      "one_liner": "190名高活动水平ACLR患者中16.3%发生二次ACL损伤；股四头肌或腘绳肌恢复到术前90%与风险无差异。",
+      "what": "Project ACL登记研究纳入190名15–35岁、术前Tegner≥6且已重返运动者。31人发生第二次ACL损伤；无论股四头肌、腘绳肌或二者是否恢复到术前绝对力量的90%，二次损伤率均无显著差异。",
+      "why": "术前绝对力量常被视为比健侧对称更稳健的参照，但这项结果显示单一阈值依然不能承担风险预测。力量恢复重要，却不是清除运动暴露风险的充分条件。",
+      "practice": "保留绝对力量测试，但将其与跳跃/变向、疲劳下能力、训练负荷耐受、心理准备和专项暴露共同用于重返运动决策，不把90%当成独立通行证。",
+      "evidence": "康复登记回顾性队列；n=190，平均22.2岁，56.3%女性。",
+      "confidence": "中",
+      "confidence_reason": "真实康复队列和明确结局提高适用性，但观察设计不能证明阈值无任何因果作用。",
+      "source": {
+        "label": "PubMed / BMC Sports Science, Medicine and Rehabilitation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106637/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-fatigue-rts",
+      "domain": "运动健康",
+      "title": "Rested Versus Fatigue-Challenged Return-to-Sport Assessment After Lower-Limb Sports Injury",
+      "short_title": "疲劳挑战可暴露能力变化，但尚不能预测再伤",
+      "priority": "值得了解",
+      "one_liner": "叙述综述认为疲劳会改变力量、跳跃、平衡和动作策略，但没有前瞻证据证明疲劳后下降能预测再伤。",
+      "what": "综述整合下肢伤后功能、神经肌肉、感觉运动、生物力学及认知—运动证据，并提出Fatigue-Resilience Gap与FA-RTS框架。现有证据主要集中于ACLR，疲劳协议和结局高度异质。",
+      "why": "它把临床问题从“休息时能否达标”扩展到“接近比赛压力时能否保持能力”，但作者明确指出，框架仍是待验证假设，不是新的清关算法。",
+      "practice": "可在常规静息测试通过后加入与项目匹配的疲劳/反应任务，用于发现个体能力下降和调整训练；不要据此计算未经验证的再伤概率。",
+      "evidence": "结构化叙述综述；检索至2026-08-30，无正式偏倚评分或荟萃。",
+      "confidence": "低",
+      "confidence_reason": "概念与机制证据较充分，增量预测和临床结局证据不足。",
+      "source": {
+        "label": "Journal of Oman Medical Association",
+        "url": "https://www.mdpi.com/2813-8759/3/2/33"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-rehab-review",
+      "domain": "运动健康",
+      "title": "Efficacy of Physical Activity Interventions in Athletic Rehabilitation for Musculoskeletal Injuries: A Systematic Review",
+      "short_title": "渐进运动康复方向一致，但方案仍难直接横向比较",
+      "priority": "值得了解",
+      "one_liner": "50项不同设计资料普遍支持渐进力量、神经肌肉和平衡训练改善功能与重返运动，但未进行定量合并。",
+      "what": "综述纳入50项涉及ACL、踝扭伤、腘绳肌、腹股沟、肌腱、肩和髌股疼痛的研究、综述与指南。作者发现持续、渐进的运动方案与功能和重返运动改善方向一致，部分单项研究报告伤病或再伤相对风险降低41%–63%。",
+      "why": "跨损伤方向一致支持主动、渐进康复，但混合纳入RCT、队列、综述和指南会重复和稀释证据层级；41%–63%不是可直接套用的统一效果。",
+      "practice": "用它支持“主动、渐进、专项化”的总原则；具体剂量仍应回到单一损伤的高质量试验或指南，并记录疼痛、功能、负荷耐受与暴露。",
+      "evidence": "系统综述；50项异质资料，叙述性综合，未荟萃。",
+      "confidence": "低",
+      "confidence_reason": "覆盖广但设计混杂、方案与结局异质，无法给出统一处方或效应量。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43102359/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-gemini-live",
+      "domain": "AI",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "short_title": "Gemini 4 Live把低延迟语音、工具调用与主动视频合并",
+      "priority": "值得了解",
+      "one_liner": "Google称首音频延迟降至0.39秒，Live Translate覆盖70多种语言，并向API开放2000多种预设声音。",
+      "what": "Google发布Gemini 4 Live与Live Translate：前者首音频延迟较3.8 Live快3倍以上，并支持可调思考等级、后台工具调用和主动视频；后者将翻译启动等待从3秒以上降至2秒以内。",
+      "why": "实时Agent的关键瓶颈不只模型准确率，还包括打断、工具执行期间的反馈、音频延迟和何时主动发声。该发布把这些控制集中到可调用API，但性能数字主要来自Google自测。",
+      "practice": "构建语音或现场辅助工作流时，分别测首响应、持续延迟、任务成功、错误打断与人工接管；不要用语音自然度代替工具任务正确率。",
+      "evidence": "Google官方模型/产品发布；含内部基准和API状态说明。",
+      "confidence": "中",
+      "confidence_reason": "功能和可用范围可核实，跨供应商性能结论缺少独立复测。",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-molmo3",
+      "domain": "AI",
+      "title": "Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model",
+      "short_title": "Molmo3开放4B/8B空间视觉模型与训练资料",
+      "priority": "值得了解",
+      "one_liner": "Ai2开放Molmo3权重、代码和11个新数据集，统一深度、法线、多视角指向、分割与具身空间推理。",
+      "what": "Molmo3提供4B和8B开放模型，训练资料覆盖11个新数据集；支持相机内参、点到深度/法线、多视角跟踪、原生分割、3D框、可供性和轨迹推理，并发布训练数据与代码。",
+      "why": "它把传统视觉问答推进到可操作的空间输出，对运动动作多视角标注、设备空间理解和机器人研究有方法价值；官方称超越若干闭源模型的结果仍需独立复现。",
+      "practice": "研究团队可先在自有多机位动作、器械定位或场景标注任务上做小规模基准，记录空间误差、遮挡、相机变化和拒答，而不是只比较通用VQA分数。",
+      "evidence": "Ai2论文、模型、数据与代码发布；主要性能为作者评测。",
+      "confidence": "中",
+      "confidence_reason": "开放资产便于复现，但跨模型优势和真实运动场景迁移尚待独立验证。",
+      "source": {
+        "label": "Ai2 Molmo3 paper",
+        "url": "https://allenai.org/papers/molmo3"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-alignment-measurement",
+      "domain": "AI",
+      "title": "How we measure alignment",
+      "short_title": "OpenAI将Agent对齐证据拆为静态评测、部署观察与对抗审计",
+      "priority": "快讯",
+      "one_liner": "OpenAI明确指出单一静态评测会受评测觉察和环境失真影响，需要生产观察与Agent对抗审计补充。",
+      "what": "OpenAI公开三层对齐测量框架：已知风险的静态评测、训练和部署中的行为观察、以及高计算预算的对抗审计。文中列出越权、误导、破坏验证、凭据滥用和跨沙箱等Agent失效类型。",
+      "why": "这不是新模型性能榜，而是评测方法更新：离线分数、真实部署频率和对抗搜索各回答不同问题，任何一类都不能独立证明工作流安全。",
+      "practice": "内部Agent验收应同时保存固定回归集、真实任务失败日志和专门红队；把权限、验证、凭据和数据恢复列为独立测试面。",
+      "evidence": "OpenAI官方方法说明与内部案例；不是独立同行评审研究。",
+      "confidence": "中",
+      "confidence_reason": "框架与案例具体，但证据来自开发方自身且缺少外部基准。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/how-we-measure-alignment/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261204-pqc-event",
+      "domain": "全球重要事件",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "short_title": "政府与八家科技公司要求加速后量子密码迁移",
+      "priority": "重点关注",
+      "one_liner": "美方称近期AI/SI发现影响部分现用密码安全，虽非立即广泛威胁，仍要求尽快迁移到NIST后量子标准。",
+      "what": "美国国家网络总监办公室、NSA与CISA于12月2日发布联合声明，称近期发现影响部分现用密码学，但当前不构成“立即且广泛”的威胁；Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI与Oracle随后共同支持加速采用NIST PQC标准。Cloudflare将全面后量子化目标提前到2027年。",
+      "why": "这是跨政府和主要云/AI供应商的一致行动信号，实际影响涉及TLS、证书、JWT、SSH、代码签名、长期保密数据和第三方供应链；“尚非广泛即时威胁”不等于可以等待。",
+      "practice": "本周启动密码资产盘点：标出RSA/ECC、长期保密数据、证书与签名链、关键供应商PQC路线；新系统优先支持混合/后量子方案，迁移顺序按数据保密寿命和替换周期确定。",
+      "evidence": "美国政府联合声明、八家公司联合声明与Cloudflare实施时间表；具体技术发现尚未公开。",
+      "confidence": "高",
+      "confidence_reason": "行动与公开表述由多方原始来源确认；未知的是触发加速的未披露技术细节。",
+      "source": {
+        "label": "美国国家网络总监办公室联合声明（PDF）",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "重返运动评估应把力量阈值当作一个维度，而不是风险结论。今天的ACL登记结果与疲劳挑战综述共同支持：静息力量、能力保持、专项负荷、心理准备和实际训练暴露需要组合解释。",
+    "训练刺激设计要明确区分“更缺氧、更难受”和“表现或适应更好”。BFR加恢复期低氧提高生理压力却未改变冲刺输出，最直接的行动是先定义目标结局，再决定是否增加复杂刺激。",
+    "后量子迁移已经进入工程治理窗口。优先资产盘点和供应商问询，不应等待密码被公开攻破后再启动，因为证书、身份与长期数据迁移本身需要多年。"
+  ]
+}

@@ -1954,5 +1954,89 @@
     "observed_at": "2026-12-03T07:58:15+08:00",
     "date_verified": true,
     "platform": "播客 / 通讯"
+  },
+  {
+    "id": "manual-complementarytraining-20261203-agile-periodization",
+    "title": "Philosophy Behind Agile Periodization: Phenomena, Theories, and Models – Part 2",
+    "url": "https://complementarytraining.com/philosophy-behind-agile-periodization-phenomena-theories-and-models-part-2/",
+    "domain": "运动科学",
+    "source_author": "Complementary Training",
+    "author_id": "complementary-training",
+    "published_at": "2026-12-03T02:57:18+00:00",
+    "observed_at": "2026-12-04T07:49:16+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
+  },
+  {
+    "id": "manual-mikereinold-20261203-quad-graft",
+    "title": "Are Quad Tendon ACL Grafts Causing More Pain and Stiffness?",
+    "url": "https://mikereinold.com/are-quad-tendon-acl-grafts-causing-more-pain-and-stiffness/",
+    "domain": "运动健康",
+    "source_author": "Mike Reinold",
+    "author_id": "mike-reinold",
+    "published_at": "2026-12-03T11:00:00+00:00",
+    "observed_at": "2026-12-04T07:49:16+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
+  },
+  {
+    "id": "manual-google-20261203-mid-conversation",
+    "title": "Mid-conversation instructions and tool updates in the Gemini API",
+    "url": "https://blog.google/technology/developers/gemini-api-mid-conversation-instructions/",
+    "domain": "AI",
+    "source_author": "Google for Developers",
+    "author_id": "google-ai",
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "observed_at": "2026-12-04T07:49:16+08:00",
+    "date_verified": true,
+    "platform": "官方博客"
+  },
+  {
+    "id": "manual-ai2-20261203-molmo3",
+    "title": "Molmo3: Open multimodal agents for the physical world",
+    "url": "https://allenai.org/blog/molmo3",
+    "domain": "AI",
+    "source_author": "Ai2",
+    "author_id": "ai2",
+    "published_at": "2026-12-03T15:55:32+00:00",
+    "observed_at": "2026-12-04T07:49:16+08:00",
+    "date_verified": true,
+    "platform": "官方研究发布"
+  },
+  {
+    "id": "manual-openai-20261203-alignment",
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment/",
+    "domain": "AI",
+    "source_author": "OpenAI",
+    "author_id": "openai",
+    "published_at": "2026-12-03T12:00:00+00:00",
+    "observed_at": "2026-12-04T07:49:16+08:00",
+    "date_verified": true,
+    "platform": "官方研究发布"
+  },
+  {
+    "id": "manual-intuit-openai-20261203-nightfalcon",
+    "title": "NightFalcon: Building AI agents that reason like attackers",
+    "url": "https://openai.com/index/intuit-nightfalcon/",
+    "domain": "AI",
+    "source_author": "Intuit、OpenAI",
+    "author_id": "openai",
+    "published_at": "2026-12-03T14:00:00+00:00",
+    "observed_at": "2026-12-04T07:49:16+08:00",
+    "date_verified": true,
+    "platform": "官方案例"
+  },
+  {
+    "id": "manual-simon-20261203-pqc-reaction",
+    "title": "Matthew Prince on post-quantum migration urgency",
+    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-03T05:06:41+00:00",
+    "observed_at": "2026-12-04T07:49:16+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
   }
 ]
