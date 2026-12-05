@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-05",
+  "title": "每日专业资讯简报｜2026-12-05",
+  "summary": {
+    "total": 8,
+    "counts": {
+      "运动科学": 4,
+      "运动健康": 2,
+      "AI": 2
+    },
+    "signal": "最重要的进展是：运动负荷机器学习研究的主要短板不是缺少算法，而是验证与落地——46项研究中21项被评为高数据泄漏风险，仅1项达到该综述定义的实施级标准。"
+  },
+  "navigation": {
+    "prev": "2026-12-04",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：模型、补充手段和生物力学指标只有在个体内、任务特异且避免数据泄漏的验证中，才足以进入训练决策。",
+    "运动健康": "本板块重点：即时动作提示可以改变膝关节负荷，但术后与介入后康复仍需要把短时实验效应和长期进程证据分开。",
+    "AI": "本板块重点：开放模型正同时向本地多模态和边缘机器人推进，但性能主张仍需用目标硬件与真实任务复核。"
+  },
+  "items": [
+    {
+      "id": "j-20261205-ml-training-load-review",
+      "domain": "运动科学",
+      "title": "Machine learning for training-load monitoring in athletes: a scoping review of applications, data sources, algorithms, and translational readiness",
+      "short_title": "训练负荷机器学习的验证成熟度明显落后于模型数量",
+      "priority": "重点关注",
+      "one_liner": "46项研究中21项存在高数据泄漏风险，仅3项做了时间、外部或前瞻验证，只有1项达到综述定义的实施级标准。",
+      "what": "范围综述纳入46项用机器学习生成训练负荷相关输出的研究，覆盖GPS/GNSS、惯性传感、问卷、训练记录和生理可穿戴数据。主要验证方式为简单训练—测试划分（14项）或验证不清（9项）；21项被评为高数据泄漏风险、9项不明确，只有3项进行了时间、外部或前瞻验证，1项达到综述定义的实施级标准。",
+      "why": "现有文献常把同一运动员、同一时间序列或预测时点之后的信息混入验证，导致离线准确率高估真实部署表现。真正决定模型价值的是它能否回答明确场景：预测同一运动员未来训练、泛化到新运动员，还是迁移到另一支队伍。",
+      "practice": "在训练负荷建模方案中，先写清预测对象、可用信息截止时点和部署场景，再按运动员或时间切分数据；必须与简单可执行基线在同一测试集比较，并把前瞻试运行中的决策改变和工作负担作为验收指标。",
+      "evidence": "范围综述；检索4个数据库至2026-05-30，纳入46项研究，并独立评价验证方式、泄漏风险、可行动性和实施成熟度。",
+      "confidence": "高",
+      "confidence_reason": "综述对验证结构和泄漏风险进行了系统编码，结论直接对应模型部署；但原始研究高度异质。",
+      "source": {
+        "label": "BMC Sports Science, Medicine and Rehabilitation",
+        "url": "https://doi.org/10.1186/s13102-026-02324-1"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261205-single-leg-cmj-within-athlete",
+      "domain": "运动科学",
+      "title": "Intra-individual relationships between jump height and lower-limb joint kinetics in single-leg countermovement jumps in male athletes",
+      "short_title": "单腿CMJ的组间相关不能直接解释个人当日波动",
+      "priority": "重点关注",
+      "one_liner": "52名男运动员各做12次单腿CMJ；个体内跳高变化与髋、踝动力学相关，但膝关节动力学只在运动员间比较中相关。",
+      "what": "52名男性大学运动员在一次测试中完成12次最大努力单腿反向跳。层级模型显示，个体内更高的跳高与髋伸力矩、髋功率和正功，以及踝跖屈力矩和正功呈正向关系，膝关节动力学没有固定效应；但运动员间比较时，髋和膝动力学均与跳高相关。所有下肢动力学变量的个体内斜率还存在显著个体差异。",
+      "why": "这直接指出常见解释错误：横断面上“跳得高的人膝功率更大”，不等于同一个人当天跳得更高是靠膝关节贡献增加。个体内机制与组间差异必须分开建模。",
+      "practice": "用单腿CMJ做个人技术诊断时，应积累同一运动员的重复试次并观察个体内斜率；不要把组均值回归关系直接写成该运动员的关节策略。髋、踝指标可作为候选解释量，但仍需确认本人的稳定关系。",
+      "evidence": "横断面重复试次生物力学研究；n=52男性大学运动员，每人12次最大努力单腿CMJ，采用层级线性模型。",
+      "confidence": "中",
+      "confidence_reason": "重复试次和多层模型适合研究个体内关系，但只覆盖男性大学运动员和单次测试。",
+      "source": {
+        "label": "Journal of Biomechanics / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43008670/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261205-pbm-youth-soccer",
+      "domain": "运动科学",
+      "title": "Acute Photobiomodulation Does Not Improve Performance but May Subtly Attenuate Performance Decline During Youth Soccer Small-Sided Games",
+      "short_title": "赛前光生物调节未提高青少年足球小场对抗表现",
+      "priority": "值得了解",
+      "one_liner": "16名青少年球员的双盲交叉试验中，总距离、速度区、心率和TRIMP均无改善；疲劳下降差异仅为探索性信号。",
+      "what": "16名15.5岁左右球员在光生物调节与安慰剂条件下各完成8组4分钟4对4小场比赛。总距离几乎相同（3012米对3002米，P=0.89，效应量0.04），各组距离、速度区、心率和TRIMP均无处理效应；首末组距离下降为9.83%对13.22%，效应量0.72，但未构成整体表现改善。",
+      "why": "研究在更接近训练现场的重复小场对抗中检验了常被宣传为增效手段的PBM。核心绩效与生理负荷均为阴性，不能用单个下降百分比替代主要结局。",
+      "practice": "不建议把赛前PBM列为维持小场对抗输出的常规投入。若团队仍试用，应预先定义主要结局并与安慰条件交叉比较，而不是依据主观恢复感或单个后验指标采购。",
+      "evidence": "随机、双盲、安慰剂对照交叉试验；n=16青少年足球运动员，急性实验。",
+      "confidence": "中",
+      "confidence_reason": "设计能控制个体差异且主要结局一致为阴性，但样本小，疲劳下降差异未显示为处理主效应。",
+      "source": {
+        "label": "Journal of Science in Sport and Exercise",
+        "url": "https://doi.org/10.1007/s42978-026-00407-6"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261205-cognitive-load-landing",
+      "domain": "运动科学",
+      "title": "How cognitive demands modify landing strategies: kinematic, coordination, and variability responses in female athletes exhibiting dynamic knee valgus",
+      "short_title": "认知负荷未稳定改变动态膝外翻女性的落地生物力学",
+      "priority": "值得了解",
+      "one_liner": "24名女性运动员在三种认知负荷下落地；多重比较校正后所有主效应均不显著，不能据此推断ACL风险上升。",
+      "what": "24名存在动态膝外翻的女性运动员在无、简单和复杂认知负荷下完成标准化跳落地，使用三维动作捕捉、测力台和表面肌电测量。若只看未校正结果，部分髋踝角度、关节力矩、协调变异和VMO激活出现差异；Benjamini–Hochberg校正后所有主效应均不显著（调整后P≥0.422）。",
+      "why": "双任务落地常被直接解释为“认知负荷导致危险动作”。这项结果表明，在大量指标同时检验时，未经校正的显著结果很容易制造过强叙事。",
+      "practice": "双任务测试可保留为专项评估情境，但不要仅凭一次实验中的个别角度或肌电变化判定伤病风险。先明确少数主要指标、控制多重比较，并检验重复性和与实际伤病或任务表现的联系。",
+      "evidence": "受控实验室重复测量研究；n=24女性运动员，三种认知负荷，三维运动学、动力学与sEMG。",
+      "confidence": "中",
+      "confidence_reason": "多模态测量和多重比较校正提高了阴性结论可信度，但样本较小且未观察真实损伤结局。",
+      "source": {
+        "label": "Journal of Orthopaedic Surgery and Research",
+        "url": "https://doi.org/10.1186/s13018-026-07434-7"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261205-cutting-verbal-cues",
+      "domain": "运动健康",
+      "title": "Immediate effect of verbal cues on ACL injury relevant Knee loading during 180° and 90° cutting maneuvers in female university soccer and basketball athletes",
+      "short_title": "个体化足部提示可即时降低切入时膝外展力矩",
+      "priority": "重点关注",
+      "one_liner": "34名女足与女篮运动员接受针对足着地或足进展角的即时提示后，多项90°/180°切入的峰值膝外展力矩下降。",
+      "what": "34名女性大学足球和篮球运动员完成预计划90°与180°切入，并根据动作表现接受足着地、足进展角或躯干倾斜提示。前足着地提示在两项目、两种切入中均降低峰值膝外展力矩，效应量0.76–1.16；中性足进展角提示只在足球运动员180°切入中有效，躯干倾斜提示没有显著效果。",
+      "why": "结果支持按运动员当前动作问题选择提示，而不是统一口令。它也显示，不同提示、项目与切入角度的响应并不等价。",
+      "practice": "在切入技术训练中，可用视频或测力信息先识别足着地与足进展问题，再给予一个针对性口令并立即复测。把力矩下降作为技术学习起点，后续还需检验提示撤除后的保持、非预计划任务和疲劳状态。",
+      "evidence": "前后即时生物力学实验；n=34女性大学足球和篮球运动员，地面反力与运动学同步采集。",
+      "confidence": "中",
+      "confidence_reason": "效应具体且跨两种切入任务出现，但没有对照组或保持测试，也未测量伤病发生。",
+      "source": {
+        "label": "Journal of Biomechanics / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42950569/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261205-fes-cycling-sci-case",
+      "domain": "运动健康",
+      "title": "Longitudinal adaptations to a 54-week periodized FES cycling protocol for Cybathlon 2024 in a person with complete spinal cord injury",
+      "short_title": "54周FES骑行个案展示完整脊髓损伤的长期适应轨迹",
+      "priority": "快讯",
+      "one_liner": "一名完全性T10–T12脊髓损伤者训练54周后，FES诱发膝伸力左右分别提高102%和74%，并完成Cybathlon比赛。",
+      "what": "一名完全性T10–T12、AIS A级脊髓损伤男性完成54周分期FES骑行、上肢体能、FES力量训练与营养方案。计时骑行从基线2000米2104秒降至Cybathlon资格赛1960米357秒；FES诱发膝伸饱和力左侧提高102%、右侧提高74%，体脂下降，肌肉量在多重校正后无显著变化。",
+      "why": "个案提供了少见的高密度长期记录，并把实验室训练推进到公开竞赛场景；价值主要在于阶段目标、监测频率和任务特异进阶的可追溯设计，而不是证明一套通用康复处方。",
+      "practice": "FES骑行项目可借鉴其分阶段逻辑：先建立稳定刺激与姿势，再进阶间歇和专项距离，最后用固定平台确认表现平台期。记录刺激参数、诱发力、左右差异和设备变化，避免把硬件升级造成的时间改善归因于训练。",
+      "evidence": "单一受试者54周纵向个案；完全性T10–T12（AIS A）脊髓损伤，训练平台、距离和刺激算法在研究期间有变化。",
+      "confidence": "低",
+      "confidence_reason": "长期密集数据和比赛结果真实，但仅1人且训练、营养、硬件与算法同时变化，无法分离各因素效果。",
+      "source": {
+        "label": "Journal of NeuroEngineering and Rehabilitation",
+        "url": "https://doi.org/10.1186/s12984-026-02234-w"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261205-qwen4-local-multimodal",
+      "domain": "AI",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "short_title": "Qwen4把1M上下文多模态模型推向开放本地部署",
+      "priority": "值得了解",
+      "one_liner": "Qwen4-35B-A3B开放Apache-2.0权重，约3.8B参数逐token激活，支持文本、图像、视频和1M上下文，并获得主流推理框架首日支持。",
+      "what": "Qwen团队与Hugging Face发布Qwen4-35B-A3B：约35B主参数、每个token激活约3.8B，另有约20.5B PLE参数，总计约56B；原生支持文本、图像和视频，1M上下文，Apache-2.0许可。Transformers、llama.cpp、vLLM、SGLang与MLX提供首日支持，并发布4/6/8位GGUF版本。",
+      "why": "它把长上下文、多模态、可调推理强度和本地工具调用放进中等激活规模的开放模型，降低了研究数据不出域和自托管工作流的集成门槛。",
+      "practice": "优先在自己的文档、多模态资料和工具调用任务上测试：记录显存、首token延迟、长上下文准确率与结构化输出失败率。模型卡基准可用于候选筛选，不能替代本地任务集。",
+      "evidence": "官方模型与部署公告；开放权重和许可可核验，性能基准主要由模型团队报告。",
+      "confidence": "中",
+      "confidence_reason": "发布规格与推理支持明确，但效果优势仍主要来自厂商基准，需独立任务验证。",
+      "source": {
+        "label": "Hugging Face / Qwen Team",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261205-ash-edge-vla",
+      "domain": "AI",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "short_title": "压缩VLA模型首次展示边缘机器人部署路径",
+      "priority": "值得了解",
+      "one_liner": "Ash把π0.5压缩至约1.5B参数，并在团队自测的模拟基准上超过原模型；Jetson Orin Nano可运行，但实机成功率尚未验证。",
+      "what": "Multiverse Computing把两个π0.5视觉—语言—动作模型压缩并蒸馏为Ash-Droid（1.51B）和Ash-Libero（1.46B），约为原模型42%和40%的参数量。团队自测中，Ash-Droid在MolmoSpaces为30.8%对原模型20.5%，并报告GPU延迟下降；8GB Jetson Orin Nano上原模型无法装入，Ash推理约221–230毫秒。",
+      "why": "VLA模型若能从数据中心下沉到边缘GPU，可减少机器人控制的网络依赖和延迟。真正的进展是模型尺寸与部署可行性，而不是把模拟榜单直接等同于实机可靠性。",
+      "practice": "把Ash视为边缘VLA候选基线：先在目标机器人上测内存、端到端控制频率和失败恢复，再比较原模型与压缩模型。许可对年营收超过2000万美元的组织有限制，商业评估需先核对条款。",
+      "evidence": "团队技术发布与开放模型；成功率来自公开模拟基准的团队自测，检查点按基准表现选择，尚无受控实机对比。",
+      "confidence": "中",
+      "confidence_reason": "尺寸、模型文件和硬件运行数据可核验，但性能与泛化结论缺少独立实机验证。",
+      "source": {
+        "label": "Hugging Face / Multiverse Computing",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "训练负荷机器学习项目应把验证设计前置：按运动员或时间切分、冻结预测时点、设置简单基线，再谈模型复杂度。当前证据最明确的行动不是换算法，而是消除泄漏并做前瞻试运行。",
+    "动作生物力学的解释必须回到个体内与任务特异层面。单腿跳研究显示组间相关不能直接解释个人波动；切入提示则显示只有针对实际动作问题的口令才可能即时改变负荷。",
+    "开放多模态与边缘机器人模型正在降低自托管门槛，但今天两项AI发布的性能优势都主要来自发布方测试。采购或集成前，把真实任务集、目标硬件和失败恢复纳入同一验收。"
+  ],
+  "trends_url": "data/trends/2026-12-05.json"
+}

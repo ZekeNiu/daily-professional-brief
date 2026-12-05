@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "observed_at": "2026-12-05T07:56:10+08:00",
+  "title": "每日专业资讯简报｜社媒热点｜2026-12-05",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 0,
+      "运动健康": 1,
+      "AI": 5
+    },
+    "signal": "今天最值得跟进的讨论是：AI评测与企业Agent都在从单次能力展示转向可治理的工作流——私有测试集、成本路由、权限边界和审批链开始成为同一套生产问题。"
+  },
+  "navigation": {
+    "prev": "2026-12-04",
+    "next": null
+  },
+  "section_notes": {
+    "运动健康": "本板块重点：臀腿放射痛的鉴别不应只在神经与肌肉之间二选一，关节与椎间盘来源的躯体牵涉痛需要进入临床推理。",
+    "AI": "本板块重点：本地浏览器工具、私有评测、权限审批和安全回归测试正在成为Agent落地的具体工程控制面。"
+  },
+  "items": [
+    {
+      "id": "s-20261205-pseudo-sciatica",
+      "domain": "运动健康",
+      "title": "Pseudo-sciatica: a pain in the butt that comes from spinal joints",
+      "short_title": "臀腿痛鉴别应加入脊柱关节与椎间盘牵涉痛",
+      "priority": "值得了解",
+      "one_liner": "PainScience梳理“假性坐骨神经痛”：臀腿钝痛可来自小关节、骶髂关节或椎间盘的躯体牵涉痛，并不必然表示神经受压。",
+      "what": "Paul Ingraham更新其腰痛资料，强调臀部和大腿后侧的放射痛除神经根、坐骨神经和肌肉解释外，还可能来自腰椎小关节、骶髂关节或椎间盘的躯体牵涉痛；典型描述更偏钝痛和酸痛，可与麻木、针刺、无力等神经症状区分。",
+      "why": "把所有向腿部扩散的疼痛都命名为坐骨神经痛，会过早锁定组织解释并影响检查与沟通。该讨论的价值在于扩大鉴别框架，而不是提供单一诊断测试。",
+      "practice": "问诊与检查时分别记录疼痛分布、感觉异常、肌力和反射等神经体征，以及脊柱动作与负荷反应；向患者解释“放射痛不等于神经损伤”，再依据完整临床图景决定是否需要进一步神经评估。",
+      "evidence": "疼痛科学教育文章与既有文献解读，不是新的诊断准确性研究。",
+      "confidence": "低",
+      "confidence_reason": "鉴别框架有临床价值，但原帖是专家教育性综述，未提供新的前瞻诊断数据。",
+      "source": {
+        "label": "PainScience / Paul Ingraham",
+        "url": "https://www.painscience.com/blog/pseudo-sciatica.html"
+      },
+      "limit": "",
+      "author": "Paul Ingraham",
+      "platform": "专业博客",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": "s-20261205-artificial-analysis-v5",
+      "domain": "AI",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "short_title": "Artificial Analysis v5提高私有测试集与真实工作流权重",
+      "priority": "重点关注",
+      "one_liner": "新版智能指数60%权重来自私有测试或隐藏答案，并用长程数据室到投委会材料等任务比较质量、成本和步骤数。",
+      "what": "Latent Space访谈Artificial Analysis团队，介绍Intelligence Index v5：60%权重来自私有测试集或隐藏答案，编码、科学、知识工作与通用能力等权重。AA-Briefcase等任务让Agent在数据室中运行数百步、生成投委会材料，并同时记录token成本、轮次与最终产物质量；团队还发布开源路由器Tokedex，可按质量门槛选择更低成本模型。",
+      "why": "公开榜单被训练集污染后，单一分数越来越难预测真实工作流。私有测试、长程任务和成本维度组合，更接近模型选型真正要回答的问题。",
+      "practice": "内部模型评测可借鉴三层结构：保留私有任务与隐藏答案，记录完整Agent轨迹和失败类型，再把质量门槛与单位任务成本连接到路由策略；不要用公开总分直接决定生产默认模型。",
+      "evidence": "2小时访谈与评测团队方法说明；新指数结构和开源路由器可核验，仍由评测机构自述。",
+      "confidence": "中",
+      "confidence_reason": "方法改动具体且工具公开，但评测任务与组织工作流的外部效度需各团队自行验证。",
+      "source": {
+        "label": "Latent Space",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt"
+      },
+      "limit": "",
+      "author": "Latent Space / Artificial Analysis",
+      "platform": "播客 / 通讯",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": "s-20261205-offlaneai",
+      "domain": "AI",
+      "title": "OfflaneAI — AI tools that run in browser via WebGPU with no uploads",
+      "short_title": "50个浏览器本地工具展示低敏感数据工作流",
+      "priority": "值得了解",
+      "one_liner": "OfflaneAI把转写、OCR、字幕、图像与PDF处理等50个工具放在浏览器本地运行，其中18个使用25–650MB神经网络模型。",
+      "what": "独立项目OfflaneAI提供50个浏览器工具，其中18个使用神经网络，涵盖语音转写、OCR、背景移除、超分、字幕和文本处理。模型首次运行下载约25–650MB，通过WebGPU或WebAssembly在设备端执行，文件不上传；作者同时明确小语言模型会在姓名、数字与细节上出错。",
+      "why": "它不是通用前沿模型竞争者，而是一个可直接观察的设计方向：把明确、窄范围的文件任务移到客户端，减少敏感数据外发和服务器成本。",
+      "practice": "可先把不需云端协作的转写、OCR、去背景和PDF处理放进本地试验清单；使用真实设备测首载大小、速度、内存和结果准确率。涉及姓名、数字或关键文档时保留人工核对。",
+      "evidence": "独立开发者公开产品与技术说明；工具可访问，隐私与性能描述主要来自项目方。",
+      "confidence": "中",
+      "confidence_reason": "本地运行架构与模型大小可直接核对，但尚无独立安全审计或系统性能评测。",
+      "source": {
+        "label": "OfflaneAI",
+        "url": "https://offlaneai.com/"
+      },
+      "limit": "",
+      "author": "OfflaneAI",
+      "platform": "Hacker News / 独立工具",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": "s-20261205-datasette-lite-advent",
+      "domain": "AI",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "short_title": "Datasette Lite把完整Python数据应用放进浏览器",
+      "priority": "值得了解",
+      "one_liner": "Simon Willison用新演示说明Datasette Lite如何借助Pyodide、Web Worker与Service Worker在浏览器内运行完整Datasette。",
+      "what": "Datasette Advent第4期演示Datasette Lite：浏览器下载Pyodide中的Python与Datasette，在独立Web Worker运行ASGI应用，再由Service Worker拦截页面请求并转发；可直接加载SQLite、CSV或JSON，并支持插件、表单、Cookie和文件下载。",
+      "why": "这为研究数据展示和一次性数据检查提供了无需部署服务器的路径，也说明成熟的服务端Python应用可以通过请求桥接迁移到浏览器，而不必重写整个界面。",
+      "practice": "对可公开或已脱敏的小型数据集，可用Datasette Lite快速制作可分享的交互检查页；涉及私有数据时确认远程资源和插件加载路径，并测试浏览器内存、首次加载和多标签页隔离。",
+      "evidence": "开源项目演示与技术说明；核心实现公开，本期为功能演示而非性能评测。",
+      "confidence": "中",
+      "confidence_reason": "架构和开源代码可核验，但大型数据、复杂插件和浏览器兼容性需按场景测试。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/4/datasette-lite"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "专业博客 / 视频",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": "s-20261205-doubao-ai-coworker",
+      "domain": "AI",
+      "title": "豆包工作AI同事来了：进通讯录、走审批，团队共用的Agent形态",
+      "short_title": "飞书企业Agent开始进入通讯录与审批链",
+      "priority": "值得了解",
+      "one_liner": "豆包工作AI同事于12月3日向飞书企业客户开放，可配置组织身份、跨群权限、文档与多维表格访问，并在审批后上线。",
+      "what": "量子位实测豆包工作AI同事：Agent可拥有工牌、部门和直属上级，加入企业通讯录，在群内接任务、跨群检索上下文、读写云文档和多维表格，并接入业务系统查数、填台账和走审批。创建后需由直属上级和部门负责人审批，跨群开放与群信息隔离可分别配置。",
+      "why": "企业Agent的关键变化不是聊天入口，而是进入组织身份、权限和审批系统。它把“能否完成任务”与“谁授权、可读什么、如何交付”放在同一产品表面。",
+      "practice": "试点时先选边界清晰的跨文档任务，给Agent单独身份和最小权限；建立创建审批、群级隔离、输出复核和撤权流程，并记录它跨群取数与业务系统写入的审计轨迹。",
+      "evidence": "中文科技媒体产品实测与厂商发布信息；功能流程有截图和操作描述，效率与质量数据主要为案例性展示。",
+      "confidence": "中",
+      "confidence_reason": "产品形态和权限流程具体，但实际收益与稳定性缺少独立规模化评估。",
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/514978.html"
+      },
+      "limit": "",
+      "author": "量子位",
+      "platform": "微信公众号 / 科技媒体",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": "s-20261205-claude-jailbreak-regression",
+      "domain": "AI",
+      "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "short_title": "已报告越狱漏洞再次成功，暴露安全回归测试缺口",
+      "priority": "快讯",
+      "one_liner": "安全研究者称此前向Anthropic披露并标记为已解决的Inception越狱提示，近期仍可逐字复现。",
+      "what": "IEEE Spectrum刊发安全研究者复测：其此前与CMU SEI CERT协作发现的Inception越狱曾向Anthropic披露并被标记为已解决，但近期对Claude使用相同提示仍成功绕过防护。文章还提到研究团队共发现7类跨模型越狱策略。",
+      "why": "单次修复状态不能等同于持续安全。模型、系统提示和安全层更新后，旧漏洞可能回归；生产Agent尤其需要把历史攻击样本保留为回归套件。",
+      "practice": "把已发现的越狱、提示注入和工具滥用样本版本化，每次更换模型或系统策略都自动重放；记录模型版本、完整上下文和工具权限，并将高风险失败纳入发布阻断条件。",
+      "evidence": "安全研究者在IEEE Spectrum的披露与复测报告；具体复现由作者报告，未见厂商同期技术说明。",
+      "confidence": "中",
+      "confidence_reason": "漏洞历史与复测描述具体，但缺少Anthropic对当前模型范围和修复状态的独立确认。",
+      "source": {
+        "label": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      },
+      "limit": "",
+      "author": "IEEE Spectrum / Alex Polyakov",
+      "platform": "专业科技媒体",
+      "published_date": "2026-12-04"
+    }
+  ],
+  "professional_judgment": [
+    "企业Agent进入生产的分水岭正在从“模型会不会做”转向“组织能不能管”。单独身份、最小权限、审批、群级隔离、审计和撤权应成为试点的默认配置。",
+    "模型评测需要同时回答质量、成本和过程可靠性。私有测试集与长程工作流能减少公开榜单污染，历史越狱样本则应进入每次模型升级的自动回归测试。",
+    "浏览器本地工具正在形成一条实用路线：窄任务、数据不出端、无需服务器。优先用于转写、OCR和数据浏览等可核验任务，并把首次下载、设备性能和关键字段准确率纳入验收。"
+  ],
+  "trends_url": "data/social/trends/2026-12-05.json"
+}

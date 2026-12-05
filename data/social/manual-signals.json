@@ -2038,5 +2038,77 @@
     "observed_at": "2026-12-04T07:49:16+08:00",
     "date_verified": true,
     "platform": "专业博客"
+  },
+  {
+    "id": "manual-painscience-20261204-pseudo-sciatica",
+    "title": "Pseudo-sciatica: a pain in the butt that comes from spinal joints (Member Post)",
+    "url": "https://www.painscience.com/blog/pseudo-sciatica.html",
+    "domain": "运动健康",
+    "source_author": "Paul Ingraham / PainScience",
+    "author_id": "pain-science",
+    "published_at": "2026-12-04T07:00:00+00:00",
+    "observed_at": "2026-12-05T07:56:10+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
+  },
+  {
+    "id": "manual-latentspace-20261204-artificial-analysis-v5",
+    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+    "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+    "domain": "AI",
+    "source_author": "Latent Space / Artificial Analysis",
+    "author_id": "latent-space",
+    "published_at": "2026-12-04T18:24:42+00:00",
+    "observed_at": "2026-12-05T07:56:10+08:00",
+    "date_verified": true,
+    "platform": "播客 / 通讯"
+  },
+  {
+    "id": "manual-offlaneai-20261204-browser-tools",
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "url": "https://offlaneai.com/",
+    "domain": "AI",
+    "source_author": "OfflaneAI",
+    "author_id": "offlane-ai",
+    "published_at": "2026-12-04T20:58:12+00:00",
+    "observed_at": "2026-12-05T07:56:10+08:00",
+    "date_verified": true,
+    "platform": "Hacker News / 独立工具"
+  },
+  {
+    "id": "manual-simon-20261204-datasette-lite-advent",
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-04T23:34:10+00:00",
+    "observed_at": "2026-12-05T07:56:10+08:00",
+    "date_verified": true,
+    "platform": "专业博客 / 视频"
+  },
+  {
+    "id": "manual-qbitai-20261204-doubao-coworker",
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "url": "https://www.qbitai.com/2026/12/514978.html",
+    "domain": "AI",
+    "source_author": "量子位",
+    "author_id": "qbitai",
+    "published_at": "2026-12-04T06:30:35+00:00",
+    "observed_at": "2026-12-05T07:56:10+08:00",
+    "date_verified": true,
+    "platform": "微信公众号 / 科技媒体"
+  },
+  {
+    "id": "manual-ieee-20261204-claude-jailbreak",
+    "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "domain": "AI",
+    "source_author": "IEEE Spectrum / Alex Polyakov",
+    "author_id": "ieee-spectrum",
+    "published_at": "2026-12-04T18:03:19+00:00",
+    "observed_at": "2026-12-05T07:56:10+08:00",
+    "date_verified": true,
+    "platform": "专业科技媒体"
   }
 ]
