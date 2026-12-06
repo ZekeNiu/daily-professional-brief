@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "title": "每日专业资讯简报｜社媒热点｜2026-12-06",
+  "observed_at": "2026-12-06T07:59:13+08:00",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 0,
+      "运动健康": 1,
+      "AI": 5
+    },
+    "signal": "今天的真实讨论主线是：前沿能力正在把工程问题从“模型能做什么”推向“如何验证、如何限制、何时必须迁移基础设施”。"
+  },
+  "navigation": {
+    "prev": "2026-12-05",
+    "next": null
+  },
+  "section_notes": {
+    "运动健康": "本板块重点：长新冠与ME/CFS康复首先要识别运动后不适，固定递增式训练可能与患者的耐受模式冲突。",
+    "AI": "本板块重点：讨论从排行榜分数转向验证器、内存成本、工具版本和安全迁移，生产价值越来越依赖可核验的控制面。"
+  },
+  "items": [
+    {
+      "id": "s-20261206-pais-long-covid-physio",
+      "domain": "运动健康",
+      "title": "The Role of Physiotherapy in Post-Acute Infection Syndromes (PAIS) and Long COVID",
+      "short_title": "长新冠康复先筛查运动后不适再定剂量",
+      "priority": "值得了解",
+      "one_liner": "Physiotutors强调长新冠与ME/CFS患者应先识别PEM，并用症状、心率或Borg量表调节活动，不能把一般去适应化方案直接套用。",
+      "what": "Physiotutors梳理感染后综合征的物理治疗，建议用DSQ-PEM识别运动后不适（PEM），并结合Bell Disability Scale、心率、Borg主观用力和个体身体信号评估耐受；对呼吸模式障碍、咳嗽和功能受限分别配置干预。",
+      "why": "PEM的特点是活动后症状延迟加重，固定递增负荷可能把康复误当成一般体能下降处理。把PEM放在入口筛查，可改变后续训练目标和剂量逻辑。",
+      "practice": "首次评估明确是否存在PEM、延迟时间与恢复时长；有PEM者采用能量管理和反应式剂量，记录24至72小时症状，不以每周固定递增为默认；无PEM且表现为去适应者再使用常规渐进训练。",
+      "evidence": "临床教育综述与既有指南/研究整合，不是新的随机试验。",
+      "confidence": "中",
+      "confidence_reason": "建议与现有PEM管理原则一致，文章给出可操作筛查与监测工具；具体处方效果未由本帖新数据验证。",
+      "source": {
+        "label": "Physiotutors",
+        "url": "https://www.physiotutors.com/physiotherapy-post-acute-infection-syndromes-long-covid/"
+      },
+      "limit": "",
+      "author": "Physiotutors",
+      "platform": "专业教育平台",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": "s-20261206-anthropic-pretraining-curve",
+      "domain": "AI",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "short_title": "Anthropic公开预训练曲线但反对用loss单独衡量能力",
+      "priority": "重点关注",
+      "one_liner": "Anthropic公开预训练loss曲线，并指出Claude 3.5、3.6、3.7 Sonnet的loss近似而能力指数分别为130、133、140，loss不足以单独决定能力节奏。",
+      "what": "Anthropic回应OpenAI关于前沿能力节奏的讨论，首次公开自家预训练loss曲线。文章比较两家曲线并指出，Claude 3.5、3.6和3.7 Sonnet的预训练loss近似，但Anthropic Economic Index能力分数分别为130、133和140；后训练、工具与系统设计仍会显著改变能力。",
+      "why": "训练loss容易测量且跨时间连续，但它无法完整表示部署能力或风险。把单一内部指标用作治理阈值，会漏掉后训练与系统层跃迁。",
+      "practice": "模型治理和内部评测应同时跟踪预训练趋势、后训练变化、工具使用和真实任务能力；任何暂停或升级阈值都应绑定多个可独立复核指标，而不是只看loss。",
+      "evidence": "Anthropic官方研究文章与内部曲线披露；具体曲线由实验室自报，跨实验室口径仍需统一。",
+      "confidence": "中",
+      "confidence_reason": "公开数据直接支持“loss不等于完整能力”的例子，但指标与模型细节由发布方掌握。",
+      "source": {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      },
+      "limit": "",
+      "author": "Anthropic",
+      "platform": "官方研究博客",
+      "published_date": "2026-12-05"
+    },
+    {
+      "id": "s-20261206-looped-ced",
+      "domain": "AI",
+      "title": "Looping Deeper Without Growing the KV Cache: Recurrent Depth for Causal Encoder-Decoders",
+      "short_title": "循环深度用跨轮KV共享控制推理内存",
+      "priority": "值得了解",
+      "one_liner": "Looped CED在DeepSeek-V4.1-Flash上把每token全局KV降至常规循环方案的1/36.8，并在4×GB200上容纳38个128K请求。",
+      "what": "研究提出在因果编码器—解码器中进行跨层与跨轮KV共享，使循环深度不再随轮数线性增加全局KV。作者报告该结构保留常规循环Transformer增益的86%至93%；在552B参数DeepSeek-V4.1-Flash循环8轮时，4×GB200节点可同时容纳38个128K请求，8K提示吞吐提高3.6倍。",
+      "why": "循环计算若让KV缓存按轮数增长，很快会把算法收益抵消在显存与并发上。该工作把“更多推理深度”转化为可以讨论的服务成本问题。",
+      "practice": "评估循环或测试时计算模型时，除准确率外必须同时记录每token KV、最大并发、上下文长度与吞吐；部署比较应在相同硬件和批量条件下完成。",
+      "evidence": "arXiv预印本与作者系统实验；含552B模型生产规模测试，尚未经过正式同行评审或独立复现。",
+      "confidence": "中",
+      "confidence_reason": "内存与吞吐指标具体且实验规模大，但核心性能仍来自作者报告。",
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/515552.html"
+      },
+      "limit": "",
+      "author": "DeepSeek等研究团队",
+      "platform": "量子位 / arXiv",
+      "published_date": "2026-12-05",
+      "references": [
+        {
+          "label": "中文讨论",
+          "url": "https://www.qbitai.com/2026/12/515552.html"
+        },
+        {
+          "label": "原始预印本",
+          "url": "https://arxiv.org/abs/2611.13378"
+        }
+      ]
+    },
+    {
+      "id": "s-20261206-openai-python-364",
+      "domain": "AI",
+      "title": "OpenAI Python SDK 3.64.0",
+      "short_title": "OpenAI Python SDK加入外部存储与成本分类字段",
+      "priority": "快讯",
+      "one_liner": "3.64.0新增自定义HTTPS外部存储、组织成本的模型/令牌分类与项目API密钥状态筛选，涉及字段类型变化的项目应先跑回归测试。",
+      "what": "OpenAI Python SDK 3.64.0于12月5日通过PyPI可信发布流程上线。对应变更加入自定义HTTPS外部存储支持、组织成本中的模型和令牌类别、项目API密钥状态筛选及Agent会话相关字段；其中自定义外部存储包含破坏性类型变更。",
+      "why": "这些字段把Agent数据持久化、成本归因和密钥治理拉进同一SDK版本；自动升级可能在类型检查或序列化处产生兼容问题。",
+      "practice": "升级前锁定3.64.0并在测试环境重放外部存储、成本报表和密钥筛选流程；依赖生成类型或自定义序列化的项目重点检查破坏性字段变化。",
+      "evidence": "官方PyPI发布与GitHub变更记录；包由GitHub Actions签名并经PyPI provenance验证。",
+      "confidence": "高",
+      "confidence_reason": "版本、发布时间和构建来源可由PyPI证明；功能范围来自官方仓库变更。",
+      "source": {
+        "label": "PyPI / openai 3.64.0",
+        "url": "https://pypi.org/project/openai/3.64.0/"
+      },
+      "limit": "",
+      "author": "OpenAI",
+      "platform": "PyPI / GitHub",
+      "published_date": "2026-12-05"
+    },
+    {
+      "id": "s-20261206-d20-bench",
+      "domain": "AI",
+      "title": "D20 Bench — Independent Analysis of AI Game Masters",
+      "short_title": "代码判分基准把角色扮演Agent拆成可验证任务",
+      "priority": "值得了解",
+      "one_liner": "D20 Bench不用LLM裁判，而以规则引擎检查叙事完成、战斗、法术、拒绝越权、时间和成本，适合作为垂直Agent评测设计样例。",
+      "what": "D20 Bench发布bench-v1，用真实5E规则引擎评估9个模型，覆盖故事完成、战斗与空间、法术、规则判断和“何时说不”。评测以代码判分而非LLM裁判，并公开按任务的质量、响应时间与成本视图。",
+      "why": "垂直Agent常被开放式观感评分主导。把可验证规则、流程完成和拒绝行为拆开，可以减少裁判模型偏差，也让质量—成本权衡更可审计。",
+      "practice": "设计专业Agent评测时，可模仿其结构：先把任务拆成可程序验证的状态转换，再单列开放式质量；同时报告失败类型、时延和单位任务成本。",
+      "evidence": "独立团队公开基准与网站结果；bench-v1日期为2026-12-03，社区于12月5日集中讨论，模型调用与评分需外部复现。",
+      "confidence": "低",
+      "confidence_reason": "方法透明度优于纯主观榜单，但结果来自单一团队、任务域窄且尚无独立复核。",
+      "source": {
+        "label": "D20 Bench",
+        "url": "https://d20bench.com/"
+      },
+      "limit": "",
+      "author": "D20 Bench",
+      "platform": "Hacker News / 独立基准",
+      "published_date": "2026-12-05"
+    },
+    {
+      "id": "s-20261206-simon-crypto-disclosure",
+      "domain": "AI",
+      "title": "A quote from Joint statement from OpenAI and Anthropic",
+      "short_title": "社区讨论聚焦未披露细节与迁移优先级",
+      "priority": "快讯",
+      "one_liner": "Simon Willison突出两家声明中的关键边界：弱点与Anthropic近期格密码研究无关，公开材料仍不足以定位受影响算法。",
+      "what": "Simon Willison转引联合声明并突出两个容易被标题遗漏的事实：相关弱点与Anthropic近期格密码论文无关，也不影响NIST已标准化的后量子算法。帖子没有补充攻击细节，而是把讨论拉回声明实际公开的范围。",
+      "why": "社交传播容易把“发现部分密码弱点”夸大为“AI已破解现代加密”。明确未披露内容与被排除的算法类别，有助于把行动放在迁移和资产盘点，而不是猜测攻击对象。",
+      "practice": "内部通报应直接引用联合声明和NIST标准，分别标注已知、未知与行动项；避免根据二手标题猜测具体算法，同时不因细节保密而推迟后量子迁移。",
+      "evidence": "专家引文与官方声明解读；本条只补充传播语境，技术事实以联合声明为准。",
+      "confidence": "高",
+      "confidence_reason": "引文与官方原文一致；没有新增未经证实的技术主张。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "专业博客",
+      "published_date": "2026-12-05",
+      "references": [
+        {
+          "label": "官方联合声明",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        }
+      ]
+    }
+  ],
+  "professional_judgment": [
+    "康复内容中最可执行的更新是：对长新冠和ME/CFS先识别PEM，再决定是否使用常规渐进训练；24至72小时的延迟反应应进入剂量记录。",
+    "AI能力指标不能只看训练loss或排行榜。今天的研究与社区信号共同指向多维评测：可验证状态、失败类型、时延、成本、内存和拒绝行为需要并列报告。",
+    "对高风险AI发现，保密细节与立即行动并不矛盾。密码系统负责人应依据官方已确认事实推进资产盘点和后量子迁移，同时把未知算法范围明确留空。"
+  ],
+  "trends_url": "data/social/trends/2026-12-06.json"
+}
