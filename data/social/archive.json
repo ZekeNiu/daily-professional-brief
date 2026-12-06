@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "社媒热点",
+    "summary_title": "社媒热点",
+    "signal": "今天的真实讨论主线是：前沿能力正在把工程问题从“模型能做什么”推向“如何验证、如何限制、何时必须迁移基础设施”。",
+    "total": 6,
+    "counts": {
+      "运动科学": 0,
+      "运动健康": 1,
+      "AI": 5
+    },
+    "highlights": [
+      "Physiotutors强调长新冠与ME/CFS患者应先识别PEM，并用症状、心率或Borg量表调节活动，不能把一般去适应化方案直接套用。",
+      "Anthropic公开预训练loss曲线，并指出Claude 3.5、3.6、3.7 Sonnet的loss近似而能力指数分别为130、133、140，loss不足以单独决定能力节奏。",
+      "Looped CED在DeepSeek-V4.1-Flash上把每token全局KV降至常规循环方案的1/36.8，并在4×GB200上容纳38个128K请求。"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "title": "社媒热点",
     "summary_title": "社媒热点",

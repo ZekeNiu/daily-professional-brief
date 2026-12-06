@@ -13487,6 +13487,20 @@
       "last_seen": "2026-12-04T07:49:16+08:00"
     },
     {
+      "id": "manual-physiotutors-20261203-pais-long-covid",
+      "title": "The Role of Physiotherapy in Post-Acute Infection Syndromes (PAIS) and Long COVID",
+      "url": "https://www.physiotutors.com/physiotherapy-post-acute-infection-syndromes-long-covid/",
+      "date": "2026-12-03",
+      "domain": "运动健康",
+      "topic_id": "health-other",
+      "sources": [
+        "Physiotutors"
+      ],
+      "platform": "专业教育平台",
+      "first_seen": "2026-12-06T07:59:13+08:00",
+      "last_seen": "2026-12-06T07:59:13+08:00"
+    },
+    {
       "id": "manual-simon-20261203-pqc-reaction",
       "title": "Matthew Prince on post-quantum migration urgency",
       "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
@@ -13543,6 +13557,20 @@
       "last_seen": "2026-12-05T07:56:10+08:00"
     },
     {
+      "id": "manual-anthropic-20261205-pretraining-curve",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "date": "2026-12-05",
+      "domain": "AI",
+      "topic_id": "ai-model",
+      "sources": [
+        "Anthropic"
+      ],
+      "platform": "官方研究博客",
+      "first_seen": "2026-12-06T07:59:13+08:00",
+      "last_seen": "2026-12-06T07:59:13+08:00"
+    },
+    {
       "id": "manual-ieee-20261204-claude-jailbreak",
       "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
@@ -13585,6 +13613,34 @@
       "last_seen": "2026-12-05T07:56:10+08:00"
     },
     {
+      "id": "manual-openai-python-20261205-v3640",
+      "title": "OpenAI Python SDK 3.64.0",
+      "url": "https://pypi.org/project/openai/3.64.0/",
+      "date": "2026-12-05",
+      "domain": "AI",
+      "topic_id": "ai-agent",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "PyPI / GitHub",
+      "first_seen": "2026-12-06T07:59:13+08:00",
+      "last_seen": "2026-12-06T07:59:13+08:00"
+    },
+    {
+      "id": "manual-qbitai-20261205-looped-ced",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "date": "2026-12-05",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "微信公众号 / 科技媒体",
+      "first_seen": "2026-12-06T07:59:13+08:00",
+      "last_seen": "2026-12-06T07:59:13+08:00"
+    },
+    {
       "id": "manual-simon-20261204-datasette-lite-advent",
       "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
@@ -13597,6 +13653,34 @@
       "platform": "专业博客 / 视频",
       "first_seen": "2026-12-05T07:56:10+08:00",
       "last_seen": "2026-12-05T07:56:10+08:00"
+    },
+    {
+      "id": "manual-d20bench-20261205-code-graded",
+      "title": "D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com/",
+      "date": "2026-12-06",
+      "domain": "AI",
+      "topic_id": "ai-eval",
+      "sources": [
+        "D20 Bench"
+      ],
+      "platform": "Hacker News / 独立基准",
+      "first_seen": "2026-12-06T07:59:13+08:00",
+      "last_seen": "2026-12-06T07:59:13+08:00"
+    },
+    {
+      "id": "manual-simon-20261205-crypto-statement",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "date": "2026-12-06",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "专业博客",
+      "first_seen": "2026-12-06T07:59:13+08:00",
+      "last_seen": "2026-12-06T07:59:13+08:00"
     }
   ]
 }
