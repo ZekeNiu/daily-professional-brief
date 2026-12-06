@@ -2111,4 +2111,77 @@
     "date_verified": true,
     "platform": "专业科技媒体"
   }
+  ,
+  {
+    "id": "manual-physiotutors-20261203-pais-long-covid",
+    "title": "The Role of Physiotherapy in Post-Acute Infection Syndromes (PAIS) and Long COVID",
+    "url": "https://www.physiotutors.com/physiotherapy-post-acute-infection-syndromes-long-covid/",
+    "domain": "运动健康",
+    "source_author": "Physiotutors",
+    "author_id": "physiotutors",
+    "published_at": "2026-12-03T09:00:00+00:00",
+    "observed_at": "2026-12-06T07:59:13+08:00",
+    "date_verified": true,
+    "platform": "专业教育平台"
+  },
+  {
+    "id": "manual-qbitai-20261205-looped-ced",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "url": "https://www.qbitai.com/2026/12/515552.html",
+    "domain": "AI",
+    "source_author": "量子位",
+    "author_id": "qbitai",
+    "published_at": "2026-12-05T09:22:59+00:00",
+    "observed_at": "2026-12-06T07:59:13+08:00",
+    "date_verified": true,
+    "platform": "微信公众号 / 科技媒体"
+  },
+  {
+    "id": "manual-d20bench-20261205-code-graded",
+    "title": "D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+    "url": "https://d20bench.com/",
+    "domain": "AI",
+    "source_author": "D20 Bench",
+    "author_id": "d20bench",
+    "published_at": "2026-12-05T21:38:56+00:00",
+    "observed_at": "2026-12-06T07:59:13+08:00",
+    "date_verified": true,
+    "platform": "Hacker News / 独立基准"
+  },
+  {
+    "id": "manual-simon-20261205-crypto-statement",
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-05T18:13:53+00:00",
+    "observed_at": "2026-12-06T07:59:13+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
+  },
+  {
+    "id": "manual-anthropic-20261205-pretraining-curve",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "domain": "AI",
+    "source_author": "Anthropic",
+    "author_id": "anthropic",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "observed_at": "2026-12-06T07:59:13+08:00",
+    "date_verified": true,
+    "platform": "官方研究博客"
+  },
+  {
+    "id": "manual-openai-python-20261205-v3640",
+    "title": "OpenAI Python SDK 3.64.0",
+    "url": "https://pypi.org/project/openai/3.64.0/",
+    "domain": "AI",
+    "source_author": "OpenAI",
+    "author_id": "openai-python",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "observed_at": "2026-12-06T07:59:13+08:00",
+    "date_verified": true,
+    "platform": "PyPI / GitHub"
+  }
 ]
