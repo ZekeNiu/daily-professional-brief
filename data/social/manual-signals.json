@@ -2244,4 +2244,77 @@
     "date_verified": true,
     "platform": "技术博客／Hacker News"
   }
+  ,
+  {
+    "id": "manual-gabbett-20261207-rehab-performance-gap",
+    "title": "Bridging the Rehab-to-Performance Gap: Why “Pain-Free” Doesn’t Mean “Match-Ready”",
+    "url": "https://gabbettperformance.com.au/bridging-the-rehab-to-performance-gap-why-pain-free-doesnt-mean-match-ready",
+    "domain": "运动科学",
+    "source_author": "Tim Gabbett / Gabbett Performance",
+    "author_id": "gabbett",
+    "published_at": "2026-12-07T11:41:43+00:00",
+    "observed_at": "2026-12-08T09:38:00+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
+  },
+  {
+    "id": "manual-jospt-20261207-telerehab-economics",
+    "title": "Ep 291: An economist and a physio walk into a bar..., with Drs Maame Esi Woode and Belinda Lawford",
+    "url": "https://feeds.resonaterecordings.com/media/jospt/01a22353-810e-708a-9274-5491e513bc08/01a2286f-892f-7052-a4be-d6466fc42c33/jospt-e291-an-economist-and-a-physio-walk-into-a-bar-with-drs-maame-esi-woode-an.mp3",
+    "domain": "运动健康",
+    "source_author": "JOSPT Insights",
+    "author_id": "jospt-insights",
+    "published_at": "2026-12-07T10:00:00+00:00",
+    "observed_at": "2026-12-08T09:38:00+08:00",
+    "date_verified": true,
+    "platform": "播客"
+  },
+  {
+    "id": "manual-simon-20261207-transcribe-2",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-07T21:46:56+00:00",
+    "observed_at": "2026-12-08T09:38:00+08:00",
+    "date_verified": true,
+    "platform": "技术博客"
+  },
+  {
+    "id": "manual-simon-20261207-llm-ui-smells",
+    "title": "LLM UI Smells & How to Avoid Them",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-07T05:33:18+00:00",
+    "observed_at": "2026-12-08T09:38:00+08:00",
+    "date_verified": true,
+    "platform": "技术博客"
+  },
+  {
+    "id": "manual-interconnects-20261207-rsi-human-factors",
+    "title": "RSI's human factors",
+    "url": "https://www.interconnects.ai/p/rsis-human-factors",
+    "domain": "AI",
+    "source_author": "Nathan Lambert / Interconnects",
+    "author_id": "nathan-lambert",
+    "published_at": "2026-12-07T22:01:39+00:00",
+    "observed_at": "2026-12-08T09:38:00+08:00",
+    "date_verified": true,
+    "platform": "通讯"
+  },
+  {
+    "id": "manual-latent-space-20261207-one-patient-factory",
+    "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+    "url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs",
+    "domain": "AI",
+    "source_author": "Latent Space",
+    "author_id": "latent-space",
+    "published_at": "2026-12-07T22:44:03+00:00",
+    "observed_at": "2026-12-08T09:38:00+08:00",
+    "date_verified": true,
+    "platform": "播客"
+  }
 ]

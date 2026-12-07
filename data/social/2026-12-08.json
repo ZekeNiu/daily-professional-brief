@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "observed_at": "2026-12-08T09:38:00+08:00",
+  "title": "每日专业资讯简报·社媒热点｜2026-12-08",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 1,
+      "AI": 4
+    },
+    "signal": "今天的讨论共同指向“系统瓶颈”：从重返竞技、远程康复到Agent工作流，真正决定效果的不是再加一个工具，而是把任务要求、交付条件和人工组织纳入同一套设计。"
+  },
+  "navigation": {
+    "prev": "2026-12-07",
+    "next": null
+  },
+  "trends_url": "data/social/trends/2026-12-08.json",
+  "section_notes": {
+    "运动科学": "本板块重点：重返训练的终点不是无痛，而是能在疲劳、速度和决策压力下重复完成比赛任务。",
+    "运动健康": "本板块重点：远程康复是否有效，取决于患者选择、临床流程、支付与技术支持，而不只是视频平台是否可用。",
+    "AI": "本板块重点：公开讨论正从单一模型能力转向Harness、界面、组织和真实生产流程这些更接近交付的约束。"
+  },
+  "items": [
+    {
+      "id": "s-20261208-gabbett-rehab-performance-gap",
+      "domain": "运动科学",
+      "title": "Bridging the Rehab-to-Performance Gap: Why “Pain-Free” Doesn’t Mean “Match-Ready”",
+      "short_title": "无痛不是重返竞技的终点",
+      "priority": "重点关注",
+      "one_liner": "Tim Gabbett强调，康复出院指标与比赛中的高速、疲劳和反应性任务之间存在负荷能力缺口。",
+      "what": "Gabbett Performance把重返竞技重新表述为“恢复比赛负荷能力”，而不是症状消失或单次力量测试通过。文章强调，运动员还需在重复高速动作、疲劳和决策压力下展示技术与体能稳定性。",
+      "why": "这把临床恢复与竞技表现连接到同一条负荷—能力连续线上，能解释为什么部分运动员无痛、基础测试正常，却在恢复完整训练后再次出现问题。",
+      "practice": "在重返竞技计划中，除疼痛和对称性外，加入周训练量、峰值强度、重复冲刺/跳跃、疲劳后技术及专项决策任务，并逐步逼近比赛暴露。",
+      "evidence": "实践者方法文章；基于负荷能力与重返表现框架，不是新的干预试验。",
+      "confidence": "中",
+      "confidence_reason": "框架与现有重返竞技原则一致，但文章本身不提供新的比较性效果数据。",
+      "source": {
+        "label": "Gabbett Performance",
+        "url": "https://gabbettperformance.com.au/bridging-the-rehab-to-performance-gap-why-pain-free-doesnt-mean-match-ready"
+      },
+      "limit": "",
+      "author": "Tim Gabbett / Gabbett Performance",
+      "platform": "专业博客",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": "s-20261208-jospt-telerehab-economics",
+      "domain": "运动健康",
+      "title": "Ep 291: An economist and a physio walk into a bar..., with Drs Maame Esi Woode and Belinda Lawford",
+      "short_title": "远程康复要同时过临床与经济两道关",
+      "priority": "值得了解",
+      "one_liner": "JOSPT把远程康复的焦点从“能不能做”推进到患者匹配、临床流程、支付与规模化成本。",
+      "what": "JOSPT Insights邀请卫生经济学与物理治疗研究者讨论远程康复的临床、政策与经济影响，核心问题包括谁最适合远程交付、哪些环节仍需线下、以及卫生系统如何避免把技术成本和操作负担转嫁给临床人员与患者。",
+      "why": "远程康复的试验效果只有在服务流程和支付机制可持续时才能扩展。单看平台功能或平均疗效，容易忽略数字可及性、人员时间和转诊路径。",
+      "practice": "部署前把人群分层、线下升级条件、设备与网络门槛、临床人员时间、患者成本和失访率列为同等验收指标。",
+      "evidence": "JOSPT专业播客访谈，21分钟；专家观点与实施讨论，不是新的临床试验。",
+      "confidence": "中",
+      "confidence_reason": "来源专业且讨论聚焦实施，但可访问材料主要为节目简介，未把观点量化为效果估计。",
+      "source": {
+        "label": "JOSPT Insights",
+        "url": "https://feeds.resonaterecordings.com/media/jospt/01a22353-810e-708a-9274-5491e513bc08/01a2286f-892f-7052-a4be-d6466fc42c33/jospt-e291-an-economist-and-a-physio-walk-into-a-bar-with-drs-maame-esi-woode-an.mp3"
+      },
+      "limit": "",
+      "author": "JOSPT / Maame Esi Woode / Belinda Lawford",
+      "platform": "播客",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": "s-20261208-simon-live-transcription",
+      "domain": "AI",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "short_title": "本地语音模型被快速改造成实时转写应用",
+      "priority": "重点关注",
+      "one_liner": "Simon Willison用停顿切片与滚动重算，把原本不支持流式输入的Apache 2.0语音模型改造成可本地实时转写的开源应用。",
+      "what": "Cohere发布Transcribe 2与Nano两个开放权重语音模型后，Simon Willison用编码Agent构建本地Web应用。应用在检测到短暂停顿时反复处理逐渐增长、最长20秒的音频片段，从而模拟实时转写，并支持同时比较两个模型。",
+      "why": "价值不只在模型，而在把模型限制转化为可用交互：滚动重算允许后续语境修正前面的词，同时保持数据本地处理。它也展示了编码Agent在原型验证中的高杠杆用法。",
+      "practice": "需要会议、访谈或训练现场本地转写时，可先复用该开源界面测试延迟、语言准确度、设备占用和隐私要求，再决定是否接入正式工作流。",
+      "evidence": "开发者公开项目与实测记录；模型4.32GB、Nano约933MB，应用代码公开；非独立基准测试。",
+      "confidence": "中",
+      "confidence_reason": "实现细节和代码可复查，但性能评价来自作者自己的设备与使用体验。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "技术博客",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": "s-20261208-llm-ui-smells",
+      "domain": "AI",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "short_title": "用可复用检查表清除AI界面模板味",
+      "priority": "值得了解",
+      "one_liner": "一份可直接交给编码Agent的检查表，集中识别全大写眉题、卡片套卡片、上下文泄漏文案等常见AI界面模式。",
+      "what": "Simon Willison推荐Taylor Finley整理的LLM界面反模式清单，包括全大写小标题、装饰性战术元素、卡片嵌套、无关的隐私说明和过度营销文案；该清单可直接作为Agent的审查提示。",
+      "why": "AI生成界面的问题往往不是不能用，而是默认模式高度同质、信息层级失真。把审美意见转成可检查的反模式，可让第二轮审查比“做得更专业”更可执行。",
+      "practice": "在UI生成完成后单独运行一次反模式审计，要求Agent逐项指出位置、影响与最小修改；保留真正服务层级和可用性的组件，不做机械删除。",
+      "evidence": "开发者经验与可复用审查清单；作者在自己的项目上试用，属于实践方法而非用户研究。",
+      "confidence": "中",
+      "confidence_reason": "反模式具体且可直接验证，但尚无系统用户测试证明清单会改善任务完成率。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells"
+      },
+      "limit": "",
+      "author": "Simon Willison / Taylor Finley",
+      "platform": "技术博客",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": "s-20261208-interconnects-rsi-human-factors",
+      "domain": "AI",
+      "title": "RSI's human factors",
+      "short_title": "AI进步预测不能忽略组织与竞争",
+      "priority": "值得了解",
+      "one_liner": "Nathan Lambert认为，前沿模型进展仍受组织结构、人才协作、竞争动机与安全协调约束，不能只按模型自改进速度外推。",
+      "what": "Lambert以多家前沿实验室的组织变化为例，提出递归自我改进讨论低估了人类团队：模型研发仍依赖人才组织、验证任务选择、管理稳定性和跨实验室竞争，Agent加入研发流程也可能出现token投入上升但质量边际收益递减。",
+      "why": "这为能力预测增加了一个常被忽略的中间层。即使模型能自动完成更多实验，组织是否能选择问题、验证结果并协调安全行动，仍决定改进能否持续。",
+      "practice": "评估AI研发自动化时，把人类审查容量、组织决策延迟、实验可验证性和跨团队协调纳入模型，不要仅用算力或Agent调用量预测产出。",
+      "evidence": "研究者评论文章；基于行业观察与组织案例，属于分析性观点。",
+      "confidence": "低",
+      "confidence_reason": "论点可解释近期行业现象，但缺少系统数据，具体公司归因主要来自作者判断。",
+      "source": {
+        "label": "Interconnects",
+        "url": "https://www.interconnects.ai/p/rsis-human-factors"
+      },
+      "limit": "",
+      "author": "Nathan Lambert",
+      "platform": "通讯",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": "s-20261208-latent-space-one-patient-factory",
+      "domain": "AI",
+      "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "short_title": "单患者细胞制造把机器人带进小批量生物生产",
+      "priority": "快讯",
+      "one_liner": "Multiply Labs展示面向单一患者批次的机器人细胞制造，讨论如何用视频示范学习降低复杂操作训练成本。",
+      "what": "Latent Space走访Multiply Labs，讨论机器人如何执行个体化细胞治疗中小批量、高一致性且需完整追溯的制造流程。节目提出用可穿戴相机记录科学家的自然操作，再以少量视频示范训练机器人，而不是依赖大量遥操作数据。",
+      "why": "这是Physical AI与生物制造结合的具体场景：产量不是规模化的同一产品，而是为单个患者重复执行受监管流程，因而可靠性、追溯和异常升级比单纯速度更重要。",
+      "practice": "评估此类自动化时，优先核对每一步的可验证器、批次追溯、人工接管、污染控制和监管证据；视频示范数量属于团队陈述，不能代替现场成功率。",
+      "evidence": "91分钟公司现场播客与创始人访谈；包含产品与方法陈述，未提供独立临床或生产验证。",
+      "confidence": "低",
+      "confidence_reason": "场景和系统设计信息具体，但关键性能与训练效率来自公司方叙述。",
+      "source": {
+        "label": "Latent Space",
+        "url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs"
+      },
+      "limit": "",
+      "author": "Latent Space / Fred Parietti",
+      "platform": "播客",
+      "published_date": "2026-12-07"
+    }
+  ],
+  "professional_judgment": [
+    "重返竞技流程应把“无痛”降为门槛而非终点。真正的终点是运动员在接近比赛的速度、疲劳和决策压力下，仍能重复完成专项任务并承受完整训练暴露。",
+    "远程康复的下一轮改进重点不是更多视频功能，而是人群匹配、支付、临床时间和线下升级路径；这些条件决定试验效果能否进入常规服务。",
+    "Agent工作流优化可分三层验收：模型是否能做、Harness是否让它高效做、组织是否能把结果验证并交付。今天的界面、转写和AI研发讨论分别对应这三层。"
+  ]
+}

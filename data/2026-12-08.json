@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-08",
+  "title": "每日专业资讯简报｜2026-12-08",
+  "summary": {
+    "total": 9,
+    "counts": {
+      "运动科学": 3,
+      "运动健康": 3,
+      "AI": 3
+    },
+    "signal": "最重要的进展是：一项持续6个月的随机试验显示，编码Agent能让研究者启动更多项目，却没有增加论文提交或提高研究质量，说明工具提速只有覆盖真实瓶颈时才会转化为专业产出。"
+  },
+  "navigation": {
+    "prev": "2026-12-07",
+    "next": null
+  },
+  "trends_url": "data/trends/2026-12-08.json",
+  "section_notes": {
+    "运动科学": "本板块重点：可穿戴识别、动作学习与赛前激活都显示，测量或短时成绩改善必须放回任务、样本和测试条件解释。",
+    "运动健康": "本板块重点：康复方案的增量价值要由组间结果和长期功能结局证明，增加训练形式或维护模块本身并不保证收益。",
+    "AI": "本板块重点：Agent价值正在从单模型能力转向工作流适配与资源调度，但应以完整任务、下游产出和独立评测作为验收指标。"
+  },
+  "items": [
+    {
+      "id": "j-20261208-anthropic-coding-agent-rct",
+      "domain": "AI",
+      "title": "Can coding agents accelerate social science?",
+      "short_title": "编码Agent启动更多项目，但未增加论文产出",
+      "priority": "重点关注",
+      "one_liner": "400名研究者获两个月Claude Code后，6个月内启动的实证项目增加14%，但论文提交/公开和自动评分质量均未改善。",
+      "what": "Anthropic与MIT研究者在960名尚未使用编码Agent的量化社会科学研究者中，随机给400人两个月Claude Max/Claude Code，560人为对照，并随访6个月。处理组更常把AI用于数据清洗、分析和稳健性检验，启动的实证项目增加14%；但论文提交或公开数量没有增加，自动评分的研究质量与对照组相当。",
+      "why": "这是持续使用编码Agent影响真实科研产出的首批预注册随机证据之一。结果把“更多使用、更多项目”与“更多完成成果”明确分开：编码环节变快，并不会自动消除数据获取、写作和研究设计等后续瓶颈。",
+      "practice": "评估AI科研工具时，应同时跟踪项目启动、可复现分析、投稿/发布和独立质量评价；团队若只在代码环节部署Agent，应预先识别数据、协作、写作和审批是否会成为新的限制步骤。",
+      "evidence": "预注册随机对照试验/技术报告；960名非使用者中400人干预、560人对照，另观察248名早期采用者；6个月随访。",
+      "confidence": "高",
+      "confidence_reason": "随机设计、预注册结局和较长随访支持因果判断；工具由Anthropic提供，研究质量部分依赖自动评分。",
+      "source": {
+        "label": "Anthropic Institute",
+        "url": "https://www.anthropic.com/research/social-science-rct"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-badminton-emg-imu",
+      "domain": "运动科学",
+      "title": "Multimodal sEMG–IMU sensing for badminton stroke recognition and upper-limb movement characterization in male players",
+      "short_title": "羽毛球动作识别中，陀螺仪已接近多模态上限",
+      "priority": "重点关注",
+      "one_liner": "12名男性运动员的跨受试者识别中，sEMG+IMU宏平均F1达98.23%，但相对仅用IMU增益仅1.18个百分点，且与陀螺仪方案无显著差异。",
+      "what": "研究同步记录腕部IMU与前臂、肱三头肌和三角肌后束sEMG，对7类羽毛球击球进行留一受试者交叉验证。完整多模态配置宏平均F1为98.231%，比IMU单独使用高1.182个百分点；但与加速度+陀螺仪或仅陀螺仪配置相比没有显著差异。",
+      "why": "结果既证明跨运动员动作识别可达到很高准确度，也给出一个重要的系统设计判断：加入肌电能解释激活时序，但未必为分类任务带来足以覆盖采集复杂度的增量。",
+      "practice": "若目标是自动标注击球类型，可先以腕部陀螺仪建立低负担基线；只有需要分析肌群激活时序或技术机制时再增加sEMG，并在自由对抗、不同握拍手和更大样本中重新验证。",
+      "evidence": "同行评议研究；12名右利手、至少5年系统训练的男性运动员，7类动作，1D-CNN与12折留一受试者验证。",
+      "confidence": "中",
+      "confidence_reason": "验证方式避免了同一受试者泄漏，但样本小、动作来自分块实验且均为男性右利手。",
+      "source": {
+        "label": "BMC Sports Science, Medicine and Rehabilitation",
+        "url": "https://link.springer.com/article/10.1186/s13102-026-02317-0"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-copd-post-rehab-maintenance",
+      "domain": "运动健康",
+      "title": "Post-pulmonary rehabilitation maintenance strategies in stable COPD: a systematic review of randomized trials with meta-analysis and structured synthesis",
+      "short_title": "COPD肺康复后的维护方案未显示稳定长期增益",
+      "priority": "重点关注",
+      "one_liner": "20项随机研究、1898人显示，结构化维护在12个月时对6分钟步行、呼吸困难、疲劳和生活质量的总体优势均不确定。",
+      "what": "系统综述纳入20项独立随机研究、1898名稳定期COPD患者。12个月6分钟步行距离的合并差为11.3米（95%CI −15.3至37.9），呼吸困难、疲劳和EQ-5D结果同样跨过无效线；部分研究出现活动量改善信号，但SGRQ总分没有一致优势。",
+      "why": "肺康复结束后的效果衰减是真实问题，但现有“维护项目”并未形成可靠的长期解决方案。76%的结局—时间点评估为高偏倚风险，说明方案设计和试验质量需要同时改进。",
+      "practice": "不要把完成维护课程本身当成有效；服务设计应明确监测步行能力、症状、活动量和再入院等长期结局，并用依从性与剂量数据解释未获益原因。",
+      "evidence": "系统综述与随机效应Meta分析；20项随机研究、1898人；主要证据确定性为低或极低。",
+      "confidence": "中",
+      "confidence_reason": "结论基于随机研究的系统汇总，但研究异质性大、偏倚风险高且合并估计不精确。",
+      "source": {
+        "label": "BMC Pulmonary Medicine",
+        "url": "https://link.springer.com/article/10.1186/s12890-026-05114-0"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-reversed-bicycle-learning",
+      "domain": "运动科学",
+      "title": "Learning a reversed bicycle disrupts balance control and induces interference with the normal bicycle",
+      "short_title": "反向转向学习会短暂干扰已掌握动作",
+      "priority": "值得了解",
+      "one_liner": "20人连续4天学习反向转向自行车后，部分人重组了转向—侧倾耦合，但正常骑行在重新测试时出现短暂干扰。",
+      "what": "20名参与者用3D动作捕捉完成4天反向转向自行车训练。训练初期预测性转向—侧倾耦合被破坏，部分参与者随后逐步建立反向耦合；正常自行车的首次重新学习测试表现较基线变差，之后又恢复。",
+      "why": "这提供了一个可观察的运动学习案例：新技能不是简单覆盖旧技能，而可能在共享控制变量上造成竞争。它对技术改造、对侧训练和设备改变后的迁移评估有直接启发。",
+      "practice": "引入方向规则相反或控制映射明显改变的技术训练时，应把原技能的短时保留测试纳入计划，并安排恢复性练习；不要只看新任务是否学会。",
+      "evidence": "实验性运动学习研究；20人、4天训练、3D动作捕捉与转向—侧倾交叉相关分析。",
+      "confidence": "中",
+      "confidence_reason": "机制测量细致且有重复测试，但任务特殊、样本小，迁移到专项技术训练仍需任务内验证。",
+      "source": {
+        "label": "Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-026-82603-6"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-patellofemoral-power-rct",
+      "domain": "运动健康",
+      "title": "Effectiveness of incorporating power exercises into strength training rehabilitation on lower extremity muscle volume and gait biomechanics in patellofemoral pain: an exploratory randomised controlled trial",
+      "short_title": "髌股疼痛康复加爆发力训练未带来组间增益",
+      "priority": "值得了解",
+      "one_liner": "13名女性的6周探索性随机试验中，力量训练加入爆发力练习未改善肌肉体积或步态生物力学的组间变化。",
+      "what": "13名髌股疼痛女性随机接受每周一次力量+两次爆发力训练，或每周三次力量训练，共6周。MRI肌肉体积、骨盆下降、膝屈曲角和膝伸展力矩的所有组间变化均无显著差异；两组步态膝屈曲均增加。",
+      "why": "该阴性结果直接限制了“爆发力训练必然提供额外结构或步态收益”的判断。组内髋肌体积增加不能替代组间效应，尤其在样本仅13人时。",
+      "practice": "可把爆发力练习作为回归高速任务的训练形式，但不要以本试验为依据宣称其优于常规力量康复；评估时应同时跟踪疼痛、功能、力量/功率和目标活动耐受。",
+      "evidence": "探索性随机对照试验；13名女性髌股疼痛患者，6周，MRI与三维步态分析。",
+      "confidence": "中",
+      "confidence_reason": "随机比较和客观测量增强可信度，但样本极小，估计区间较宽。",
+      "source": {
+        "label": "BMJ Open Sport & Exercise Medicine",
+        "url": "https://doi.org/10.1136/bmjsem-2026-003498"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-cardiac-rehab-guidelines-review",
+      "domain": "运动健康",
+      "title": "International guidelines on cardiac rehabilitation: a systematic review of indications, protocols, and barriers to implementation",
+      "short_title": "心脏康复指南高度一致，执行障碍仍在转诊与可及性",
+      "priority": "值得了解",
+      "one_liner": "16份国际指南一致支持早期启动、标准化运动测试及有氧—抗阻—柔韧综合处方，并普遍接受中心、居家和虚拟模式。",
+      "what": "综述比较了2013—2025年的16份心脏康复指南。适应证集中于缺血性心脏病、心衰、瓣膜病及CABG/PCI术后；核心组件包括早期启动、运动测试、生活方式与营养教育、心理支持及有氧、抗阻、柔韧训练。",
+      "why": "不同指南在“做什么”上已高度一致，真正的系统差距是低转诊率、资源不足、保险覆盖和患者认知。继续细化单个训练参数，不会自动解决服务可及性。",
+      "practice": "建设心脏康复路径时，优先设置自动转诊、标准化运动测试与多模式交付；虚拟或居家方案应保留风险分层、监测和升级到线下评估的通道。",
+      "evidence": "系统性指南综述；纳入16份临床指南/共识，叙述性综合，不是新干预试验。",
+      "confidence": "中",
+      "confidence_reason": "跨指南一致性较高，但综述限于英文和波斯文文件，且未以统一量表评价每项推荐强度。",
+      "source": {
+        "label": "The Egyptian Heart Journal",
+        "url": "https://link.springer.com/article/10.1186/s43044-026-00808-6"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-ramadan-cmj-conditioning",
+      "domain": "运动科学",
+      "title": "Countermovement jump performance following 60% and 80% intensity conditioning protocols in Muay Thai athletes during and after Ramadan: a comparative study",
+      "short_title": "斋月后跳跃更高，80%激活优于60%方案",
+      "priority": "值得了解",
+      "one_liner": "14名男性泰拳运动员的交叉试验中，斋月后CMJ更高，且80%估算1RM半蹲后表现优于60%，但没有无激活对照。",
+      "what": "14名国家级男性泰拳运动员在斋月最后10天和斋月后，分别完成60%与80%估算1RM的半蹲激活。跨方案平均，斋月后CMJ高度、估算平均功率和峰值功率均更高；跨时段平均，80%方案三项结果均优于60%方案。",
+      "why": "结果提示禁食期的测试状态会系统性影响爆发表现，也表明较高负荷激活可能更适合这类有经验运动员。但研究无法判断80%方案是否真正提高了基线表现。",
+      "practice": "斋月期间纵向比较跳跃数据时，应固定测试时段和进食状态；若试用较高负荷赛前激活，需以个体反应和恢复时间校准，并加入无激活基线。",
+      "evidence": "随机顺序重复测量交叉研究；14名男性泰拳运动员，4次测试；功率由跳高公式估算。",
+      "confidence": "中",
+      "confidence_reason": "交叉设计控制个体差异，但样本小、无无激活对照，且未直接测量功率。",
+      "source": {
+        "label": "BMC Sports Science, Medicine and Rehabilitation",
+        "url": "https://link.springer.com/article/10.1186/s13102-026-02292-6"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-github-copilot-fusion",
+      "domain": "AI",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "short_title": "Copilot Fusion用多模型编排换取成本—性能优势",
+      "priority": "值得了解",
+      "one_liner": "GitHub将Fusion全面开放；第三方Coding Agent Index中Max得分60/100、单任务4.13美元，领先17个Agent并低于前五名成本。",
+      "what": "Copilot Fusion按每轮任务在单模型、级联和多评论者修订流程间选择，并调整模型与推理强度。GitHub称Max在Artificial Analysis Coding Agent Index v2.1中以60分居17个Agent首位，单任务成本4.13美元；Terminal-Bench 4.1解决率为71.2%。",
+      "why": "这说明Agent竞争焦点正从“固定选哪一个模型”转向动态编排：大量简单步骤用低成本模型，关键步骤升级或并行审查。独立榜单减少了纯厂商自测问题，但仍只覆盖特定代码任务。",
+      "practice": "在真实代码库中分别用Standard、High、Max做相同任务，记录成功率、总成本、时间、回滚次数和人工审查量；不要只根据榜单把Max设为所有任务默认。",
+      "evidence": "官方产品发布，含第三方Artificial Analysis与Terminal-Bench结果；Fusion已面向所有Copilot方案开放。",
+      "confidence": "中",
+      "confidence_reason": "发布事实明确且关键榜单为外部评测，但性能数据集中于CLI和标准化编码任务。",
+      "source": {
+        "label": "GitHub Blog",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261208-harness-adapters",
+      "domain": "AI",
+      "title": "Harness Adapters for All, Now!",
+      "short_title": "LoRA开始专门适配Agent工具循环",
+      "priority": "快讯",
+      "one_liner": "Hugging Face公开六种Harness适配训练配方；Inkling 2 Mini的Pi适配器在一小时限制下通过率由56.2%升至70.8%。",
+      "what": "Hugging Face发布面向Pi、Hermes Agent、Codex CLI等六种Harness的LoRA适配器与训练配方。Inkling 2 Mini在Terminal-Bench 2.1的一小时测试中，至少一次成功率从56.2%升至70.8%；四小时时基座追平通过率，但适配器仍少用38%输出token和22%工具调用。",
+      "why": "同一模型在不同Harness中的差异不只来自模型能力，也来自提示、工具接口、压缩和循环实现。专门适配Harness可能以小规模权重更新换取效率，但时间上限会显著改变表面优势。",
+      "practice": "自建Agent若有稳定任务和可验证器，可在固定Harness内训练小型适配器；评估必须锁定时间、推理强度和环境，并分别报告通过率、token、工具调用与超时。",
+      "evidence": "官方技术报告与开放训练配方；多个基准和消融实验，尚非同行评议论文。",
+      "confidence": "中",
+      "confidence_reason": "配方、模型与评测设置可复查，但主要结果来自发布团队，且对时间限制和Harness实现敏感。",
+      "source": {
+        "label": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "科研Agent的验收标准需要后移。编码速度、工具调用和项目启动都只是中间指标；如果数据获取、写作和协作没有同步改造，局部提速不会自然变成更多高质量成果。",
+    "运动测量系统应先证明增量价值。羽毛球研究中，加入sEMG只比IMU提高约1.18个百分点，且不优于更简单的陀螺仪方案；传感器越多，越应明确新增信号到底服务分类、机制还是反馈。",
+    "康复中的“加一个模块”不是默认进步。髌股疼痛爆发力训练和COPD维护方案都没有显示稳定组间增益，实施前应先确定目标结局、最小有效剂量和失败后的调整规则。"
+  ]
+}
