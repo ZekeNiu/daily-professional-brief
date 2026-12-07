@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-07",
+  "title": "每日专业资讯简报｜2026-12-07",
+  "summary": {
+    "total": 8,
+    "counts": {
+      "运动科学": 2,
+      "运动健康": 4,
+      "AI": 2
+    },
+    "signal": "最重要的进展是：一项全国随机试验显示，教育、神经肌肉训练、心理技术与机器学习风险反馈叠加成无人监督平台后，仍未降低田径运动员的伤病风险，交付方式与依从性比功能堆叠更值得优先解决。"
+  },
+  "navigation": {
+    "prev": "2026-12-06",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：机制图谱和急性恢复技术都应回到其实际测量层级，细胞适应不能直接变成处方，疼痛下降也不等于跑步表现或伤病风险改善。",
+    "运动健康": "本板块重点：康复与预防的有效性取决于可持续执行和任务特异测量，复杂平台、单一生理信号或单个离散步态值都不足以替代这一过程。",
+    "AI": "本板块重点：Agent工程正在同时向更简单的控制框架和更大规模的训练基础设施推进，但性能主张必须与运行权限、安全隔离和独立复现一起评估。"
+  },
+  "items": [
+    {
+      "id": "j-20261207-tfeb-exercise-muscle-programs",
+      "domain": "运动科学",
+      "title": "Endurance exercise and TFEB activation partially converge on conserved cell type-specific programs of skeletal muscle adaptation",
+      "short_title": "耐力运动与TFEB只部分共享肌肉适应程序",
+      "priority": "值得了解",
+      "one_liner": "小鼠单核转录组显示，4周自主跑轮与肌纤维TFEB激活在脂质代谢、线粒体和细胞外基质等程序上部分汇合，但不同细胞类型仍保留明显差异。",
+      "what": "研究以性别分层的单核RNA测序比较小鼠4周自主跑轮与肌纤维特异TFEB过表达，并与MoTrPAC大鼠多组学及衰老数据集交叉验证。两种刺激在肌核与非肌核细胞中共同影响脂质代谢、线粒体、内皮和细胞外基质重塑，但并非同一套转录响应。",
+      "why": "这项工作把“耐力训练适应”拆到细胞类型层级，提示TFEB可能参与多个保守适应程序，同时也说明单一转录调节因子无法复制完整训练反应。它更适合作为机制与靶点图谱，而不是把TFEB激活等同于运动。",
+      "practice": "做训练适应或肌肉衰老研究时，可用该数据集筛选细胞类型特异的候选通路，并优先验证其与功能、蛋白表达和剂量反应的联系；现阶段不支持据此调整运动处方或使用所谓TFEB激活补充剂。",
+      "evidence": "小鼠机制研究；4周自主跑轮、肌纤维TFEB过表达与单核RNA测序，并与跨物种公开数据比较。",
+      "confidence": "中",
+      "confidence_reason": "细胞分辨率与跨数据集比较增强了机制可信度，但主要证据来自小鼠转录组，未直接测量人体训练效果。",
+      "source": {
+        "label": "npj Aging",
+        "url": "https://www.nature.com/articles/s41514-026-00583-3"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261207-lllt-running-fatigue",
+      "domain": "运动科学",
+      "title": "Effects of portable low-level laser therapy on running kinematics in recreational runners following a quadriceps-dominant fatiguing task: a randomized, sham-controlled crossover study",
+      "short_title": "便携低强度激光缓解疲劳后酸痛但未全面改变跑姿",
+      "priority": "重点关注",
+      "one_liner": "20名男性业余跑者的双盲交叉试验中，808纳米低强度激光使疲劳后酸痛下降1.12分，并改变少数跑步运动学指标，但多数时空参数与校正后的着地胫骨加速度无差异。",
+      "what": "20名年轻男性后足着地业余跑者在股四头肌主导的疲劳任务后，随机接受10分钟808纳米低强度激光或假治疗。激光相对假治疗使酸痛降低1.12/10分（95%CI −1.66至−0.58），步宽减少0.62厘米、躯干前倾减少1.70度；着地胫骨加速度经Holm校正后不显著，步频、步长及支撑/摆动时间也无差异。",
+      "why": "结果把产品可能有用的范围限定得很清楚：它可能影响短时主观酸痛和少数动作变量，但没有显示跑步性能、整体冲击负荷或恢复速度的改善。把这些结果概括成“促进恢复”会超过试验实际测量。",
+      "practice": "若团队试用便携激光，可把它定位为急性酸痛管理的可选辅助，并用同一运动员的酸痛、功能测试和下一次训练表现验证；不应仅凭本研究替代负荷调整、睡眠或营养恢复策略。",
+      "evidence": "随机、双盲、假治疗对照交叉试验；20名年轻男性业余跑者，观察单次疲劳后10分钟干预。",
+      "confidence": "中",
+      "confidence_reason": "交叉与假治疗设计适合检验急性效应，但样本小、仅男性且没有后续训练或伤病结局。",
+      "source": {
+        "label": "Lasers in Medical Science",
+        "url": "https://link.springer.com/article/10.1007/s10103-026-05121-x"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261207-ireductai-athletics-injury-rct",
+      "domain": "运动健康",
+      "title": "Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI)",
+      "short_title": "多模块无人监督平台未降低田径伤病",
+      "priority": "重点关注",
+      "one_liner": "全国随机试验中，教育、神经肌肉训练、心理技术和机器学习风险反馈组成的无人监督方案未降低田径运动员伤病风险，且依从性随时间下降。",
+      "what": "试验随机分配643名田径运动员接受20周多领域数字干预或常规实践；主要分析仅纳入243名具有基线及第6周伤病数据者，结局观察集中于最后14周。干预对首次伤病时间无显著改善（HR 1.58，95%CI 0.78–3.20；p=0.21），伤病发生率、负担和患病率也无组间差异，使用依从性持续下降。",
+      "why": "这是对“把更多模块与个体风险算法放进平台就能预防伤病”的直接检验。结果说明，功能丰富和个体化反馈并不会自动转化为训练行为、剂量完成和伤病减少；无人监督交付本身可能是主要瓶颈。",
+      "practice": "团队采购或开发伤病预防平台时，应先验证周度完成率、教练监督、动作质量和负荷整合，再评估风险评分；若这些过程指标无法持续，继续增加预测模型或教育内容不太可能改善伤病结局。",
+      "evidence": "全国随机对照试验；643人随机分配，243人进入主要分析；20周无人监督多领域干预。",
+      "confidence": "中",
+      "confidence_reason": "随机设计和真实世界结局有价值，但大量缺失随访、主要分析样本缩减与依从性下降影响效应估计。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://link.springer.com/article/10.1186/s40798-026-01146-2"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261207-low-back-pain-cognitive-workload",
+      "domain": "运动健康",
+      "title": "Subjective, behavioral, and physiological responses to cognitive workload in individuals with chronic non-specific low back pain and healthy controls",
+      "short_title": "慢性腰痛的主观认知负荷升高未同步反映在表现与生理信号",
+      "priority": "值得了解",
+      "one_liner": "慢性非特异性腰痛者在认知负荷上升时报告更高工作负荷，但任务表现、心率和敏感性分析后的面部肌电未显示稳健组间差异。",
+      "what": "研究让15名慢性非特异性腰痛者和15名健康对照完成认知负荷与打字要求组合的4种任务。腰痛组的主观工作负荷增幅更大，但行为表现没有组别相关差异；面部肌电的组别效应在敏感性分析后消失，心率也未提供稳健区分。",
+      "why": "疼痛人群可能在维持相似任务表现时付出更高的主观努力，而常用生理信号未必同步变化。只看输出或单一可穿戴信号，可能漏掉影响工作与康复耐受的负荷体验。",
+      "practice": "双任务康复或办公人体工学评估可并列记录主观工作负荷、错误率/速度和症状反应；不要用面部肌电或心率单独判定认知过载，也不要因表现尚未下降就忽略患者报告。",
+      "evidence": "实验室横断面任务研究；15名慢性非特异性腰痛者与15名健康对照，4种认知负荷×打字条件。",
+      "confidence": "中",
+      "confidence_reason": "主观与行为结果的分离较清楚，但样本小，生理指标的效应对分析方法敏感。",
+      "source": {
+        "label": "BMC Musculoskeletal Disorders",
+        "url": "https://link.springer.com/article/10.1186/s12891-026-10832-x"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261207-parkinson-motor-gait-asymmetry",
+      "domain": "运动健康",
+      "title": "Asymmetric motor impairment is positively correlated with gait asymmetry in people with Parkinson’s disease",
+      "short_title": "帕金森运动受损侧与步态不对称需要分侧评估",
+      "priority": "值得了解",
+      "one_liner": "21名帕金森病患者中，较重受损侧的运动评分与步长、步时变异及稳定裕度相关，连续波形分析还发现该侧摆动期踝背屈更少。",
+      "what": "21名帕金森病患者在12米步道完成三维动作捕捉。离散指标的多变量分析未发现显著侧差，但统计参数映射显示较重受损侧在摆动期踝背屈更少（p=0.017）；该侧MDS-UPDRS运动评分与步长变异（r=0.64）、步时（r=0.60）及矢状面、额状面稳定裕度（r=0.51、0.48）相关。",
+      "why": "离散峰值可能掩盖步态周期中特定阶段的差异，且把双侧数据合并会削弱与临床受损侧的对应。对不对称疾病，连续波形、变异性和分侧临床评分提供的是互补信息。",
+      "practice": "帕金森步态评估可明确标记较重受损侧，分别报告摆动期踝运动、步长/步时变异和稳定裕度；用于康复追踪时优先观察同一患者的分侧变化，而非只看总体平均速度。",
+      "evidence": "横断面步态实验；21名帕金森病患者，三维动作捕捉、离散分析与统计参数映射。",
+      "confidence": "中",
+      "confidence_reason": "分侧临床评分与多项步态指标方向一致，但样本小且相关分析不能确定因果或治疗反应。",
+      "source": {
+        "label": "Journal of NeuroEngineering and Rehabilitation",
+        "url": "https://link.springer.com/article/10.1186/s12984-026-02182-5"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261207-vibration-sarcopenia-meta-analysis",
+      "domain": "运动健康",
+      "title": "Effects of vibration training on muscle strength, muscle mass and physical function in sarcopenia: a systematic review and meta-analysis of randomized controlled trials",
+      "short_title": "振动训练改善部分力量与功能但未增加肌量",
+      "priority": "值得了解",
+      "one_liner": "7项随机试验的汇总显示，振动训练改善等长膝伸力量、起立行走和五次坐站，但对肌量、等速膝伸力量与总体步速没有明确效果。",
+      "what": "纳入7项随机对照试验的Meta分析显示，振动训练提高等长膝伸力量18.81（95%CI 13.07–24.55），TUG缩短1.32秒、五次坐站缩短1.16秒；总体步速差0.05米/秒未达统计学显著（p=0.06），肌量、等速膝伸和髂腰肌力量也无明确改善。",
+      "why": "结果提示振动训练的收益更集中在部分力量和任务功能，而不是肌肥大。它可作为不能充分进行传统负重训练时的补充，但不能用“抗肌少症”概括为全面改善肌量与功能。",
+      "practice": "对肌少症人群，可在安全评估后把振动训练用于补充膝伸等长力量与起立行走练习，并继续保留渐进抗阻、蛋白质与整体活动方案；若主要目标是增加肌量，应使用直接测量并另配有效负荷刺激。",
+      "evidence": "系统综述与Meta分析；7项随机对照试验，结局包括力量、肌量和身体功能。",
+      "confidence": "中",
+      "confidence_reason": "随机试验汇总支持部分功能结局，但研究数量少、方案异质，且多个关键结局为阴性。",
+      "source": {
+        "label": "BMC Geriatrics",
+        "url": "https://link.springer.com/article/10.1186/s12877-026-08603-3"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261207-microsoft-freehand-agent-harness",
+      "domain": "AI",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "short_title": "微软Freehand用极简Agent框架挑战复杂编排",
+      "priority": "重点关注",
+      "one_liner": "微软研究团队以约200词提示和单一bash工具构建Freehand，并在作者覆盖的11种设置中报告较第一方Agent框架平均高5.1分、成本低49%，但该框架默认没有沙箱与审批。",
+      "what": "Freehand让模型自行管理上下文，只提供约200词系统提示与一个bash工具。作者在5个基准、3个前沿模型系列和11种设置中报告其每项均取得最高分与最低成本；例如TerminalBench 4上GPT-6-astra为57.1分、3.12美元，对比Codex为54.6分、5.88美元。较弱模型并非总受益：GPT-6 Sol在Codex中34.9分，高于Freehand的29.2分。",
+      "why": "结果把Agent性能的一部分重新归因于模型自主性与框架开销，而不是更多编排层。但“少框架”同时意味着少安全控制：项目明确说明没有沙箱或审批，命令以用户权限执行。",
+      "practice": "可在隔离容器或一次性虚拟机中把Freehand作为同模型、同任务的基线，比较成功率、成本和时延；不要在含凭据或生产文件的主机直接运行，并保留命令审计与资源限制。",
+      "evidence": "预印本、开源实现与作者基准；5个基准、3个模型系列、11种设置，尚缺独立复现。",
+      "confidence": "中",
+      "confidence_reason": "跨基准结果一致且代码公开，但比较由作者完成，部分收益依赖高能力模型，安全控制也刻意最小化。",
+      "source": {
+        "label": "Microsoft Research / GitHub",
+        "url": "https://github.com/microsoft/FreeHand"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261207-minimax-forge-v2",
+      "domain": "AI",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+      "short_title": "MiniMax披露M4集群级Agent强化学习系统",
+      "priority": "快讯",
+      "one_liner": "MiniMax披露支撑M4的3万亿参数、百万上下文Agent强化学习系统，重点解决大规模rollout调度、训推解耦和专家权重热切换。",
+      "what": "技术报告介绍Forge V2.0在约1万张加速卡上训练3万亿参数、百万上下文模型的系统设计，包括预测式rollout调度、EPD解耦、AFlow、检查点和专家增量热切换；作者称3万亿参数专家增量切换可低于10秒，联合约束思考长度与交互轮次后，DeepSWE通过率提高且输出token约为原方案80%。",
+      "why": "Agent强化学习的瓶颈正在从单次推理扩展到长轨迹的调度、版本一致性和工具交互成本。报告提供了一个集群级工程样本，但性能和效率数字属于厂商自报。",
+      "practice": "构建长轨迹训练或评测系统时，可优先监控rollout尾延迟、模型版本切换、交互轮次和输出token，而不只看最终奖励；引用其吞吐或通过率数字时应保留厂商报告属性。",
+      "evidence": "厂商技术报告；3万亿参数、百万上下文、约1万张加速卡的系统与算法披露，未见独立复现。",
+      "confidence": "低",
+      "confidence_reason": "系统细节具体，但规模与收益均由MiniMax自行报告，外部尚无法完整验证。",
+      "source": {
+        "label": "MiniMax Research",
+        "url": "https://www.minimax.io/blog/forge-v2"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "伤病预防平台的首要验收指标应从“模块数和风险模型”改为“运动员实际完成了什么”。I-ReductAI的阴性结果说明，若周度依从性、动作质量与教练监督无法维持，算法反馈不会自动产生伤病收益。",
+    "恢复技术需要按结局分层解读。低强度激光可把短时酸痛降低约1分，但这不等于跑步表现、冲击负荷或下一次训练恢复改善；采购和应用时应预先定义要改变的结局。",
+    "Agent框架可以更简单，但部署边界必须更清楚。Freehand值得作为隔离环境中的效率基线，而不是直接复制到带凭据的工作站；系统越少替模型做决定，权限、审计和可回滚性越要显式补上。"
+  ],
+  "trends_url": "data/trends/2026-12-07.json"
+}

@@ -38,5 +38,17 @@
   "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
     "published_date": "2026-11-11",
     "basis": "原文页明确标注NOVEMBER 11, 2026；2026-11-29为Hacker News重新讨论日期。"
+  },
+  "https://vectoral.com/blog/llm-honeypot-network": {
+    "published_date": "2026-12-05",
+    "basis": "原文页明确标注Matt Lenhard、December 5, 2026；采集时间为Hacker News讨论时间，采用原文日期。"
+  },
+  "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
+    "published_date": "2026-12-02",
+    "basis": "Hatchery博客索引明确标注2 Dec 2026；采集时间为Hacker News重新讨论时间，采用原文日期。"
+  },
+  "https://simonwillison.net/2026/Dec/6/datasette-apps": {
+    "published_date": "2026-12-06",
+    "basis": "原文URL与页面日期明确为2026年12月6日；发布时间换算为上海时区跨日，仍采用作者标注的原文日期。"
   }
 }

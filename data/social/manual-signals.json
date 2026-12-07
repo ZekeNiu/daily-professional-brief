@@ -2183,5 +2183,65 @@
     "observed_at": "2026-12-06T07:59:13+08:00",
     "date_verified": true,
     "platform": "PyPI / GitHub"
+  },
+  {
+    "id": "manual-painscience-20261202-core-engagement",
+    "title": "There is no try: the value of conscious core engagement",
+    "url": "https://www.painscience.com/blog/conscious-core-engagement.html",
+    "domain": "运动健康",
+    "source_author": "Paul Ingraham",
+    "author_id": "painscience",
+    "published_at": "2026-12-02T07:00:00+00:00",
+    "observed_at": "2026-12-07T07:59:34+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
+  },
+  {
+    "id": "manual-latentspace-20261206-ai-systems-engineering",
+    "title": "The Case for AI Systems Engineering",
+    "url": "https://latent.space/p/aisys",
+    "domain": "AI",
+    "source_author": "swyx / Latent Space",
+    "author_id": "latent-space",
+    "published_at": "2026-12-06T00:00:00+00:00",
+    "observed_at": "2026-12-07T07:59:34+08:00",
+    "date_verified": true,
+    "platform": "专业通讯"
+  },
+  {
+    "id": "manual-simon-20261206-datasette-apps",
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette",
+    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-06T21:40:29+00:00",
+    "observed_at": "2026-12-07T07:59:34+08:00",
+    "date_verified": true,
+    "platform": "专业博客／视频"
+  },
+  {
+    "id": "manual-vectoral-20261205-llm-honeypot",
+    "title": "What we learned running an LLM Honeypot network",
+    "url": "https://vectoral.com/blog/llm-honeypot-network",
+    "domain": "AI",
+    "source_author": "Matt Lenhard / Vectoral",
+    "author_id": "vectoral",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "observed_at": "2026-12-07T07:59:34+08:00",
+    "date_verified": true,
+    "platform": "技术博客／Hacker News"
+  },
+  {
+    "id": "manual-hatchery-20261202-agent-memory",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "domain": "AI",
+    "source_author": "Arjun Kumar / Hatchery",
+    "author_id": "hatchery",
+    "published_at": "2026-12-02T17:14:00+00:00",
+    "observed_at": "2026-12-07T07:59:34+08:00",
+    "date_verified": true,
+    "platform": "技术博客／Hacker News"
   }
 ]

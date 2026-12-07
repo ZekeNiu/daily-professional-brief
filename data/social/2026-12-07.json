@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "observed_at": "2026-12-07T08:00:33+08:00",
+  "title": "每日专业资讯简报｜社媒热点｜2026-12-07",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 1,
+      "AI": 4
+    },
+    "signal": "今天的讨论共同指向一个工程判断：无论是女性运动证据、腰痛训练提示还是Agent记忆与安全，真正可用的系统都需要保留原始信息、暴露关键过程，并减少未经验证的中间假设。"
+  },
+  "navigation": {
+    "prev": "2026-12-06",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：女性高水平运动研究的总量已明显增长，但精英层级、残障、族裔报告和高质量月经研究仍是结构性缺口。",
+    "运动健康": "本板块重点：慢性腰痛训练中的主动核心收紧提示没有带来有意义的额外收益，动作目标应优先于持续口令。",
+    "AI": "本板块重点：Agent工程讨论正在从增加抽象层转向保存原始日志、识别真实瓶颈并保护暴露的推理与工具端点。"
+  },
+  "items": [
+    {
+      "id": "s-20261207-bjsm-female-athlete-evidence-map",
+      "domain": "运动科学",
+      "title": "What do we know about high-performing female athletes?",
+      "short_title": "女性高水平运动研究的规模增长掩盖关键缺口",
+      "priority": "重点关注",
+      "one_liner": "BJSM对大型证据地图的再梳理显示，女性高水平运动研究已覆盖3867篇文献，但世界级、残障、族裔信息和高质量月经研究仍明显不足。",
+      "what": "BJSM博客汇总一项女性高水平运动员证据地图：3867篇文献、3250项原始研究、超过136万名女性参与者，覆盖102个项目和74个国家；混合性别研究中男性参与者仍约为女性2.2倍，世界级运动员仅占13%，残障运动员4%，81%的研究未报告族裔。月经或激素避孕主题中，仅5%的研究达到最高方法学标准。",
+      "why": "研究数量上升并不等于证据可直接服务精英女性运动。最需要决策支持的人群和主题，仍可能被低质量测量或不完整样本描述掩盖。",
+      "practice": "设计女性运动员研究时，优先明确竞技等级、项目、族裔、残障状态和激素/周期测量方法；综述或制定实践建议时，不要把大量一般竞技样本自动外推到世界级运动员。",
+      "evidence": "BJSM博客对大型证据地图的作者解读；数据来自3867篇文献与3250项原始研究，不是新的干预试验。",
+      "confidence": "高",
+      "confidence_reason": "数量与缺口均来自系统化证据地图，博客提供原作者层面的结构化解释。",
+      "source": {
+        "label": "BJSM Blog",
+        "url": "https://blogs.bmj.com/bjsm/2026/11/30/what-do-we-know-about-high-performing-female-athletes"
+      },
+      "limit": "",
+      "author": "BJSM / Galan-Lopez等",
+      "platform": "专业博客",
+      "published_date": "2026-11-30"
+    },
+    {
+      "id": "s-20261207-painscience-core-engagement-pilates",
+      "domain": "运动健康",
+      "title": "There is no try: the value of conscious core engagement",
+      "short_title": "普拉提中刻意收紧核心未增加有意义收益",
+      "priority": "重点关注",
+      "one_liner": "对152名慢性非特异性腰痛者的试验解读显示，普拉提时反复提示主动核心收紧并未带来有临床意义的疼痛或功能优势。",
+      "what": "PainScience解读一项152人随机试验：慢性非特异性腰痛者接受每周2次、持续12周的监督普拉提，比较放松执行与刻意核心收紧。放松组功能障碍差异为−1.4/24（95%CI −2.6至−0.2），低于预设4分有意义阈值；疼痛差约0.6/10，置信区间跨越零。",
+      "why": "“保持核心收紧”是常见但很少单独验证的训练口令。这项结果表明，监督运动本身可以继续，额外的持续收紧提示没有提供值得保留的增量。",
+      "practice": "腰痛普拉提可优先关注动作完成、呼吸、症状反应和渐进负荷；若持续收紧让动作僵硬、增加焦虑或影响呼吸，可取消该口令，而不必把核心紧张感当作正确执行的必要条件。",
+      "evidence": "专业评论对随机试验的解读；152名慢性非特异性腰痛者，12周监督普拉提。",
+      "confidence": "中",
+      "confidence_reason": "原试验为随机设计且效应低于临床意义阈值；社媒条目依据公开评论与论文摘要，未核对完整个体数据。",
+      "source": {
+        "label": "PainScience",
+        "url": "https://www.painscience.com/blog/conscious-core-engagement.html"
+      },
+      "limit": "",
+      "author": "Paul Ingraham",
+      "platform": "专业博客",
+      "published_date": "2026-12-02",
+      "references": [
+        {
+          "label": "原始随机试验（PubMed）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41935896/"
+        }
+      ]
+    },
+    {
+      "id": "s-20261207-latent-space-ai-systems-engineering",
+      "domain": "AI",
+      "title": "The Case for AI Systems Engineering",
+      "short_title": "用四类瓶颈诊断AI系统而非只调提示词",
+      "priority": "值得了解",
+      "one_liner": "Latent Space提出以智能、效率、上下文和吞吐四类约束定位AI系统瓶颈，提醒团队先找限制环节，再决定是否换模型、加检索或扩基础设施。",
+      "what": "swyx将AI系统失败归为四类约束：模型能力不足的智能约束、成本或时延过高的效率约束、缺少必要信息的上下文约束，以及算力、速率或沙箱资源不足的吞吐约束，并借用约束理论和系统思维讨论干预顺序。",
+      "why": "许多团队默认用换模型或调提示词解决所有问题，实际失败可能来自信息流、评测反馈、并发或成本预算。先分类瓶颈可减少在低杠杆位置反复优化。",
+      "practice": "Agent项目复盘时，可对每类失败标注主要约束并记录证据：能力、单任务成本/时延、缺失上下文或并发资源；只有完成分类后再选择模型、检索、缓存、路由或基础设施方案。",
+      "evidence": "NeurIPS 2026主题演讲的实践者文章版；系统工程框架与案例，不是对照实验。",
+      "confidence": "中",
+      "confidence_reason": "框架可直接用于故障分类，概念与既有系统工程原则一致；四分法本身尚未经过正式比较验证。",
+      "source": {
+        "label": "Latent Space",
+        "url": "https://latent.space/p/aisys"
+      },
+      "limit": "",
+      "author": "swyx",
+      "platform": "通讯",
+      "published_date": "2026-12-06"
+    },
+    {
+      "id": "s-20261207-datasette-apps-agent",
+      "domain": "AI",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette",
+      "short_title": "Datasette把数据库分析Agent与沙箱化小应用连接起来",
+      "priority": "值得了解",
+      "one_liner": "Simon Willison展示Datasette Apps，让HTML与JavaScript小应用在受控查询接口上使用数据库数据，并可与Datasette Agent及图表组合成可检查的分析工作流。",
+      "what": "Datasette Apps允许在Datasette中运行自定义HTML与JavaScript界面，通过受控数据库查询访问数据；本次演示把它与Datasette Agent和图表能力组合，使Agent分析SQLite后可进一步生成面向任务的小型交互应用。",
+      "why": "相比让Agent直接生成不可追踪的报告，数据库、查询接口和前端应用分层后，数据来源与交互逻辑更容易检查，也更适合把一次性分析转成可复用工具。",
+      "practice": "研究或运动数据原型可先把只读SQLite数据放入Datasette，再让Agent生成查询和小界面；部署前限制可访问表、查询成本和网络权限，并保留SQL与生成代码供人工复核。",
+      "evidence": "开发者公开演示与产品实践记录；功能事实可核验，未提供正式性能或安全评测。",
+      "confidence": "中",
+      "confidence_reason": "功能与工作流由项目作者直接演示，但生产安全性和复杂数据规模表现尚未独立测试。",
+      "source": {
+        "label": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/6/datasette-apps"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "博客／视频",
+      "published_date": "2026-12-06"
+    },
+    {
+      "id": "s-20261207-vectoral-llm-honeypot",
+      "domain": "AI",
+      "title": "What we learned running an LLM Honeypot network",
+      "short_title": "暴露的LLM端点数小时内即被扫描",
+      "priority": "重点关注",
+      "one_liner": "Vectoral四周蜜罐记录42.7万次请求和1.13万个地址，仅约6%的地址真正调用模型，更多流量在探测版本、密钥、配置和MCP端点。",
+      "what": "团队以伪装成未鉴权LiteLLM、Ollama和vLLM服务器的蜜罐运行4周，记录426,832次请求、11,312个地址；首个恶意请求在5小时内出现。76.5%的请求是清单与侦察，7.5%搜寻.env、git配置或云凭据，约6%的地址调用模型；探测MCP/Agent工具端点的地址为2,161个，多于真正调用模型的630个。",
+      "why": "公开推理端点首先会被当作普通互联网服务攻击，其次才是模型服务。风险不只包括算力盗用，还包括密钥泄露、管理路由篡改和工具端点暴露。",
+      "practice": "Ollama、vLLM、LiteLLM和MCP服务不应无鉴权暴露公网；至少配置网络边界、强认证、管理路由隔离、模型文件完整性检查和异常清单/版本探测告警。",
+      "evidence": "厂商安全蜜罐观察；4周、426,832次请求、11,312个地址，数据集未在文章中完整公开。",
+      "confidence": "中",
+      "confidence_reason": "请求分类与规模由运营方直接报告，现象对暴露端点有明确警示价值；样本网络与分类方法未独立审计。",
+      "source": {
+        "label": "Vectoral",
+        "url": "https://vectoral.com/blog/llm-honeypot-network"
+      },
+      "limit": "",
+      "author": "Matt Lenhard / Vectoral",
+      "platform": "技术博客／Hacker News",
+      "published_date": "2026-12-05"
+    },
+    {
+      "id": "s-20261207-hatchery-agent-memory",
+      "domain": "AI",
+      "title": "The bitter lesson for agent memory",
+      "short_title": "原始事件日志加搜索挑战复杂Agent记忆管线",
+      "priority": "值得了解",
+      "one_liner": "Hatchery报告，让Agent用全文搜索和只读SQL查询不可变原始日志，在多项记忆基准上可匹配或超过专用记忆系统，但比较设置已出现公开争议。",
+      "what": "方案不在写入时抽取事实或压缩摘要，而是保存逐字事件日志，提供会话列表、FTS5全文搜索、窗口读取和只读SQL工具。作者在DolphinBench、LongMemEval、BEAM等基准上报告领先或相当结果，例如DolphinBench为85.7%、4.73美元；被比较系统的一位负责人随后指出其配置可能有误并计划重跑。",
+      "why": "记忆系统的核心取舍可能不是“存更多摘要”，而是何时压缩信息。把选择推迟到查询时能保留原始证据，但会增加推理时搜索、时延和成本，也要求更严格的日志访问控制。",
+      "practice": "开发长期记忆Agent时，可先以不可变事件日志、全文搜索和只读查询建立基线，再证明摘要、向量或知识图谱确有增量；评测应公开对比配置，并把敏感日志的授权、保留期和删除机制纳入设计。",
+      "evidence": "实践者技术文章与作者基准；覆盖多项公开记忆基准，代码公开，但关键横向比较尚无独立复现且存在配置争议。",
+      "confidence": "低",
+      "confidence_reason": "方向与结果具体，但数字由作者报告，且被比较系统已质疑至少一项设置。",
+      "source": {
+        "label": "Hatchery",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+      },
+      "limit": "",
+      "author": "Arjun Kumar",
+      "platform": "技术博客／Hacker News",
+      "published_date": "2026-12-02"
+    }
+  ],
+  "professional_judgment": [
+    "女性运动研究下一步不应只追求更多样本，而要优先补齐竞技等级、残障、族裔和激素测量质量；这些字段缺失时，大型证据库仍难以支持世界级运动实践。",
+    "慢性腰痛训练可以删除一个低价值复杂度：监督普拉提不需要把持续核心收紧作为默认口令。把注意力转向动作完成、呼吸、症状反应和渐进负荷更符合现有试验结果。",
+    "Agent系统可先用三条基线降低复杂度：原始事件日志可追溯、失败瓶颈可分类、推理与工具端点不暴露公网。增加记忆层或编排层之前，应先证明它们在同模型、同任务下带来可重复增量。"
+  ],
+  "trends_url": "data/social/trends/2026-12-07.json"
+}
