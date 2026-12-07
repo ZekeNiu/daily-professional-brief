@@ -13361,6 +13361,20 @@
       "last_seen": "2026-12-03T07:58:15+08:00"
     },
     {
+      "id": "manual-hatchery-20261202-agent-memory",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "date": "2026-12-02",
+      "domain": "AI",
+      "topic_id": "ai-agent",
+      "sources": [
+        "Arjun Kumar / Hatchery"
+      ],
+      "platform": "技术博客／Hacker News",
+      "first_seen": "2026-12-07T07:59:34+08:00",
+      "last_seen": "2026-12-07T07:59:34+08:00"
+    },
+    {
       "id": "manual-hawkin-20261202-pivot",
       "title": "Accelerate Isometric Workflow with the Hawkin Pivot",
       "url": "https://www.hawkindynamics.com/blog/accelerate-your-isometric-workflow-in-sport",
@@ -13401,6 +13415,20 @@
       "platform": "官方研究发布",
       "first_seen": "2026-12-03T07:58:15+08:00",
       "last_seen": "2026-12-03T07:58:15+08:00"
+    },
+    {
+      "id": "manual-painscience-20261202-core-engagement",
+      "title": "There is no try: the value of conscious core engagement",
+      "url": "https://www.painscience.com/blog/conscious-core-engagement.html",
+      "date": "2026-12-02",
+      "domain": "运动健康",
+      "topic_id": "health-other",
+      "sources": [
+        "Paul Ingraham"
+      ],
+      "platform": "专业博客",
+      "first_seen": "2026-12-07T07:59:34+08:00",
+      "last_seen": "2026-12-07T07:59:34+08:00"
     },
     {
       "id": "manual-vercel-20261202-mcp-gateway",
@@ -13655,6 +13683,20 @@
       "last_seen": "2026-12-05T07:56:10+08:00"
     },
     {
+      "id": "manual-vectoral-20261205-llm-honeypot",
+      "title": "What we learned running an LLM Honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "date": "2026-12-05",
+      "domain": "AI",
+      "topic_id": "ai-model",
+      "sources": [
+        "Matt Lenhard / Vectoral"
+      ],
+      "platform": "技术博客／Hacker News",
+      "first_seen": "2026-12-07T07:59:34+08:00",
+      "last_seen": "2026-12-07T07:59:34+08:00"
+    },
+    {
       "id": "manual-d20bench-20261205-code-graded",
       "title": "D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
       "url": "https://d20bench.com/",
@@ -13669,6 +13711,20 @@
       "last_seen": "2026-12-06T07:59:13+08:00"
     },
     {
+      "id": "manual-latentspace-20261206-ai-systems-engineering",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys",
+      "date": "2026-12-06",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "swyx / Latent Space"
+      ],
+      "platform": "专业通讯",
+      "first_seen": "2026-12-07T07:59:34+08:00",
+      "last_seen": "2026-12-07T07:59:34+08:00"
+    },
+    {
       "id": "manual-simon-20261205-crypto-statement",
       "title": "Quoting Joint statement from OpenAI and Anthropic",
       "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
@@ -13681,6 +13737,20 @@
       "platform": "专业博客",
       "first_seen": "2026-12-06T07:59:13+08:00",
       "last_seen": "2026-12-06T07:59:13+08:00"
+    },
+    {
+      "id": "manual-simon-20261206-datasette-apps",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "date": "2026-12-06",
+      "domain": "AI",
+      "topic_id": "ai-eval",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "专业博客／视频",
+      "first_seen": "2026-12-07T07:59:34+08:00",
+      "last_seen": "2026-12-07T07:59:34+08:00"
     }
   ]
 }
