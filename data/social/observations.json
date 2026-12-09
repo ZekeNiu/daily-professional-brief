@@ -13781,6 +13781,20 @@
       "last_seen": "2026-12-08T09:38:00+08:00"
     },
     {
+      "id": "manual-painscience-20261207-replication-evidence",
+      "title": "The only good evidence is replicated evidence",
+      "url": "https://www.painscience.com/blog/only-good-evidence-is-replicated-evidence.html",
+      "date": "2026-12-07",
+      "domain": "运动健康",
+      "topic_id": "health-other",
+      "sources": [
+        "Paul Ingraham / PainScience"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-09T07:52:26+08:00",
+      "last_seen": "2026-12-09T07:52:26+08:00"
+    },
+    {
       "id": "manual-simon-20261207-llm-ui-smells",
       "title": "LLM UI Smells & How to Avoid Them",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
@@ -13793,6 +13807,20 @@
       "platform": "技术博客",
       "first_seen": "2026-12-08T09:38:00+08:00",
       "last_seen": "2026-12-08T09:38:00+08:00"
+    },
+    {
+      "id": "manual-buchheit-20261208-match-running-metrics",
+      "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports",
+      "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports",
+      "date": "2026-12-08",
+      "domain": "运动科学",
+      "topic_id": "sport-other",
+      "sources": [
+        "Martin Buchheit"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-09T07:52:26+08:00",
+      "last_seen": "2026-12-09T07:52:26+08:00"
     },
     {
       "id": "manual-interconnects-20261207-rsi-human-factors",
@@ -13823,6 +13851,20 @@
       "last_seen": "2026-12-08T09:38:00+08:00"
     },
     {
+      "id": "manual-latentspace-20261208-time-travel",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel",
+      "date": "2026-12-08",
+      "domain": "AI",
+      "topic_id": "ai-model",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-09T07:52:26+08:00",
+      "last_seen": "2026-12-09T07:52:26+08:00"
+    },
+    {
       "id": "manual-simon-20261207-transcribe-2",
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
@@ -13835,6 +13877,48 @@
       "platform": "技术博客",
       "first_seen": "2026-12-08T09:38:00+08:00",
       "last_seen": "2026-12-08T09:38:00+08:00"
+    },
+    {
+      "id": "manual-github-20261208-gh-secure",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "date": "2026-12-09",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "GitHub"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-09T07:52:26+08:00",
+      "last_seen": "2026-12-09T07:52:26+08:00"
+    },
+    {
+      "id": "manual-mysportscience-20261208-influencer-misinformation",
+      "title": "78% of influencer nutrition messaging classified as misinformation",
+      "url": "https://www.mysportscience.com/post/78-of-influencer-nutrition-messaging-classified-as-misinformation",
+      "date": "2026-12-09",
+      "domain": "运动科学",
+      "topic_id": "sport-nutrition",
+      "sources": [
+        "Asker Jeukendrup"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-09T07:52:26+08:00",
+      "last_seen": "2026-12-09T07:52:26+08:00"
+    },
+    {
+      "id": "manual-simon-20261208-earshot",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "date": "2026-12-09",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-09T07:52:26+08:00",
+      "last_seen": "2026-12-09T07:52:26+08:00"
     }
   ]
 }
