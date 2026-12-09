@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-09",
+  "title": "每日专业资讯简报｜2026-12-09",
+  "summary": {
+    "total": 11,
+    "counts": {
+      "运动科学": 3,
+      "运动健康": 5,
+      "AI": 3
+    },
+    "signal": "最重要的进展是：修正ACL重建可以把客观膝关节松弛恢复到接近初次重建的水平，但恢复伤前运动水平者仍只有45%，说明组织稳定性恢复与竞技能力恢复必须分开验收。"
+  },
+  "navigation": {
+    "prev": "2026-12-08",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：训练方案与个体化建议都要用组间增量和重复测量证明，单次代谢变化或一个更复杂的负荷规则不能替代稳定收益。",
+    "运动健康": "本板块重点：康复指标改善不等于完整功能恢复；短期疼痛、形态或松弛度变化必须与长期功能和重返竞技结果分开解释。",
+    "AI": "本板块重点：本期高价值更新集中在证据检索、安全响应和可编辑视觉资产，价值来自把模型能力嵌入可核查的专业流程。"
+  },
+  "items": [
+    {
+      "id": "j-20261209-revision-acl-stability-rts",
+      "domain": "运动健康",
+      "title": "Knee joint stability and return to sport after revision anterior cruciate ligament reconstruction: A comparative cohort study",
+      "short_title": "修正ACL重建恢复稳定性，但伤前水平重返率仍低",
+      "priority": "重点关注",
+      "one_liner": "修正ACL重建后的前向松弛与初次重建接近，但恢复伤前运动水平者仅45%，低于初次重建的70%。",
+      "what": "研究比较40例初次ACL重建与40例修正ACL重建。修正组侧间前向松弛差由术前3.76 mm降至术后0.95 mm，与初次重建组的1.48 mm差异不显著；但恢复伤前运动水平者分别为45%与70%。修正组全身关节松弛比例更高（45%比22.5%），且与更大的术后松弛相关。",
+      "why": "结果把两个常被混为一谈的结局拆开：手术可以恢复机械稳定性，却未必恢复到原竞技水平。若只用松弛度或单项膝功能判定成功，会遗漏修正重建后的体能、心理和专项暴露缺口。",
+      "practice": "修正ACL重建的重返流程应分别设置机械稳定、力量与跳跃能力、心理准备、专项训练暴露和比赛表现门槛；对全身关节松弛者，应把客观松弛复测和动态控制纳入长期随访。",
+      "evidence": "比较性队列研究，80人；初次与修正ACL重建各40人，平均随访约18个月；证据等级III。",
+      "confidence": "中",
+      "confidence_reason": "客观关节测量与明确重返结局支持判断，但非随机设计、样本较小，组间人群与手术复杂度仍可能不同。",
+      "source": {
+        "label": "PubMed / KSSTA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147083/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-specter3-scientific-retrieval",
+      "domain": "AI",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "short_title": "SPECTER3把科学检索扩展到全文与专利",
+      "priority": "重点关注",
+      "one_liner": "Ai2开放270M至4B的科学检索模型；base在48个检索测试集的Recall@100为82.4%，高于SPECTER2的67.1%。",
+      "what": "Ai2发布四个SPECTER3嵌入模型、训练数据、代码与SPECTER-Bench。模型可处理最长32000 token的整篇论文，并覆盖论文、段落、专利先前技术和知识库链接等任务。SPECTER3-base在54个排序测试集的平均nDCG@10为0.828，SPECTER2为0.721；48个完整语料检索测试集的Recall@100分别为82.4%与67.1%。",
+      "why": "科研Agent的下限往往由检索决定，而不是由生成模型决定。SPECTER3同时提供长文档、压缩嵌入、专利检索和保留任务测试，使科研检索系统可以更接近真实证据任务评估。",
+      "practice": "构建论文库或科研Agent时，可把SPECTER3作为候选召回层，但应使用本领域查询建立独立测试集，比较召回率、排序质量、索引体积和延迟；不要把官方综合榜单直接当作本地语料效果。",
+      "evidence": "官方技术发布与开放模型；SPECTER-Bench含11个训练任务、28个开发集和54个测试集，包含训练外任务。",
+      "confidence": "中",
+      "confidence_reason": "模型、数据和评测代码可复查且包含保留任务，但主要性能结论来自发布团队，尚缺独立生产环境测试。",
+      "source": {
+        "label": "Ai2 / Hugging Face",
+        "url": "https://huggingface.co/blog/allenai/specter3"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-bfr-power-loss-basketball",
+      "domain": "运动科学",
+      "title": "Effects of Blood Flow Restriction Training with Power-Loss Monitoring Versus Alternative Squat-Training Strategies on Countermovement-Jump Performance in Collegiate Female Basketball Players: A Randomized Controlled Trial",
+      "short_title": "低负荷BFR加功率损失监控只在CMJ上显示有限优势",
+      "priority": "重点关注",
+      "one_liner": "40名女篮运动员训练8周后，BFR+10%功率损失停止比传统高负荷训练的CMJ高2.95 cm，但不优于单独BFR或单独功率损失监控。",
+      "what": "40名大学女篮运动员随机进入低负荷BFR+功率损失监控、固定次数BFR、高负荷功率损失监控或传统高负荷训练组，每周2次、共8周。BFR+功率损失组的调整后CMJ比传统组高2.95 cm（95%CI 0.06至5.83），但与另外两组无差异；多数次要指标也无稳定组间差异。",
+      "why": "结果不支持把BFR和速度/功率停止规则的组合描述为全面优于其他方案。它更像是CMJ这一单项上的可行替代，而非已经证明的最优训练结构。",
+      "practice": "在需要降低外部负荷的女篮训练阶段，可试用30%–40% 1RM、约70%估算个体动脉闭塞压并以10%功率损失停止；验收必须同时查看CMJ、专项移动、训练耐受和长期力量，而不能只看跳高。",
+      "evidence": "四组随机对照试验；40名大学女篮运动员，39人完成，8周、每周2次。",
+      "confidence": "中",
+      "confidence_reason": "随机设计和基线调整增强可信度，但每组约10人、主要优势仅见于一个比较和一个主要结局。",
+      "source": {
+        "label": "PubMed / Journal of Sports Science and Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43129750/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-postprandial-glucose-repeatability",
+      "domain": "运动科学",
+      "title": "Inter- and intra-individual variability of the acute glucose response to postprandial exercise in healthy adults: A replicate crossover trial",
+      "short_title": "餐后运动降糖反应并非所有指标都能稳定个体化",
+      "priority": "值得了解",
+      "one_liner": "重复交叉试验显示，餐后运动总体降低毛细血管血糖曲线，但多数个体差异重复相关仅r≤0.23，只有即时前后变化较稳定。",
+      "what": "12名健康成人分别重复完成两次餐后30分钟骑行和两次静息条件。运动降低了2小时毛细血管血糖净增量面积，但这一效应的个体差异在重复试验间相关很弱（r≤0.23）；只有运动前至运动后的即时毛细血管血糖变化显示较强重复性（r=0.66）。低血糖发生还会随毛细血管检测或CGM而改变。",
+      "why": "“有人对运动降糖反应更好”只有在同一人的反应可重复时才适合指导个体化。本研究表明，个体化结论高度依赖选用的结局和测量方法。",
+      "practice": "用CGM制定个体化餐后运动建议时，不应根据一次曲线下结论；至少重复相同餐食、时段和运动条件，并预先确定关注即时变化、2小时曲线还是低血糖风险。",
+      "evidence": "随机重复交叉试验；12人，每人完成2次运动和2次静息条件，结合CGM与毛细血管检测。",
+      "confidence": "中",
+      "confidence_reason": "重复交叉设计直接检验可重复性，但样本仅12人且以年轻健康成人为主。",
+      "source": {
+        "label": "PubMed / Experimental Physiology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126825/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-protein-breakfast-exercise",
+      "domain": "运动科学",
+      "title": "Replacing carbohydrate with added protein at breakfast increases fat oxidation at rest and during exercise whilst reducing appetite and energy intake",
+      "short_title": "高蛋白低碳早餐改变急性代谢与进食量",
+      "priority": "值得了解",
+      "one_liner": "20名成人中，高蛋白低碳早餐使45分钟骑行脂肪氧化增加2.92 g，并使当日累计能量摄入减少289 kcal。",
+      "what": "20名健康活跃成人以随机交叉方式比较等能量的高蛋白低碳早餐与高碳低蛋白早餐，2小时后骑行45分钟。高蛋白条件下运动脂肪氧化增加2.92 g，午餐摄入减少150 kcal，当日自报累计摄入减少289 kcal，同时饱腹感更高、餐后胰岛素更低。",
+      "why": "研究证明的是一次早餐对急性底物利用和食欲的影响，不是长期减脂或耐力表现优势。对体重管理和低强度训练日，它提供了可测试的营养结构，而不是固定处方。",
+      "practice": "若目标是控制食欲或提高低至中等强度训练中的脂肪氧化，可在非关键高强度训练日测试高蛋白早餐；关键训练和比赛日仍应根据糖原需求安排碳水。",
+      "evidence": "随机、平衡顺序交叉试验；20名健康活跃成人，单次早餐加45分钟约60% VO2peak骑行。",
+      "confidence": "中",
+      "confidence_reason": "交叉设计和多项生理指标一致，但观察期仅一天，全天摄入后半段依赖自报。",
+      "source": {
+        "label": "PubMed / Appetite",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139230/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-bfr-chronic-ankle-instability",
+      "domain": "运动健康",
+      "title": "Effects of blood flow restriction combined with exercise on functional performance and muscle morphology in recreational runners with chronic ankle instability: A randomized controlled trial",
+      "short_title": "BFR为慢性踝不稳带来短期功能增量",
+      "priority": "值得了解",
+      "one_liner": "4周、8次监督训练中，BFR组Y-Balance综合分比常规训练多改善2.64个百分点，并改善侧跳、胫前肌厚度和跳跃高度。",
+      "what": "34名慢性踝不稳休闲跑者随机接受相同综合练习，有或没有BFR，每周2次、共4周。完整病例分析显示，BFR组Y-Balance综合分的组间差为2.64个百分点（95%CI 0.55至4.74），侧跳时间、胫前肌厚度和最大触高也出现有利交互。",
+      "why": "该试验提供了BFR作为踝不稳综合训练附加项的短期增量证据，但主要结局差值较小，且肌厚变化不等于再损伤风险下降。",
+      "practice": "当跑者因疼痛或关节耐受不能使用较高负荷时，可把BFR作为4周辅助模块；应以动态平衡、侧跳质量、跑步耐受和复发记录共同决定是否保留。",
+      "evidence": "评估者盲法双组随机试验；34名休闲跑者，33人进入完整病例分析，8次监督训练。",
+      "confidence": "中",
+      "confidence_reason": "随机设计与主要结局组间差支持短期效果，但样本小，闭塞压由触诊估算，临床重要性和持续时间未确定。",
+      "source": {
+        "label": "PubMed / Physical Therapy in Sport",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138764/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-laser-running-fatigue",
+      "domain": "运动健康",
+      "title": "Effects of portable low-level laser therapy on running kinematics in recreational runners following a quadriceps-dominant fatiguing task: a randomized, sham-controlled crossover study",
+      "short_title": "低能量激光减轻急性酸痛，但跑姿变化意义有限",
+      "priority": "值得了解",
+      "one_liner": "20名男性跑者中，808 nm低能量激光比假治疗将股四头肌酸痛降低1.12分；主要冲击指标经多重校正后不显著。",
+      "what": "20名男性后跟着地跑者完成股四头肌疲劳任务后，随机交叉接受10分钟便携式808 nm低能量激光或假治疗。激光条件下酸痛评分低1.12分；步宽、躯干倾角和部分加速度指标也较低，但预设的初触地胫骨合加速度在Holm校正后不再显著。",
+      "why": "研究支持的是短时主观酸痛缓解，不足以证明降低跑步冲击或损伤风险。多个跑姿指标出现变化，但幅度和功能意义尚未建立。",
+      "practice": "可把便携式低能量激光视为急性舒适度工具，而不是恢复跑姿或降低损伤风险的核心方案；使用后仍应依据力量、跑量和症状反应安排负荷。",
+      "evidence": "随机、双盲、假治疗交叉试验；20名男性休闲跑者，疲劳后即时测试。",
+      "confidence": "中",
+      "confidence_reason": "交叉和假治疗控制较强，但样本小、仅观察即时效果，主要生物力学指标未通过多重校正。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139948/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-acl-cartilage-aci-outcomes",
+      "domain": "运动健康",
+      "title": "Lower 24-month patient-reported outcomes after anterior cruciate ligament reconstruction with autologous chondrocyte implantation versus isolated anterior cruciate ligament reconstruction: A propensity score-matched study of the German Arthroscopy Registry (DART) and German Cartilage Registry (KnorpelRegister DGOU)",
+      "short_title": "ACL合并高级别软骨缺损的两年结局明显较低",
+      "priority": "值得了解",
+      "one_liner": "倾向匹配后，ACL重建合并自体软骨细胞植入者24个月KOOS5比单纯ACL重建低16分。",
+      "what": "德国两个登记系统中，41例ACL重建合并高级别软骨缺损并接受自体软骨细胞植入者，与41例单纯ACL重建者1:1匹配。24个月KOOS5分别为65.6和81.6，配对差−16.0分；疼痛、运动/娱乐和生活质量达到最小临床重要差异的比例也更低。",
+      "why": "合并软骨病变者不能使用单纯ACL重建的恢复预期。较低结局反映的是更复杂的临床状态，研究无法把软骨病变、手术和康复差异的贡献完全拆开。",
+      "practice": "对ACL合并高级别软骨缺损者，应单独制定两年期恢复基线和重返目标，增加疼痛、负荷耐受、运动参与及生活质量随访，不以单纯ACL时间表作为比较标准。",
+      "evidence": "前瞻登记数据的回顾性倾向评分匹配研究；两组各41人，24个月随访，证据等级III。",
+      "confidence": "中",
+      "confidence_reason": "匹配和多变量调整后差异仍大，但两组临床病变本质不同，不能把差异归因于自体软骨细胞植入本身。",
+      "source": {
+        "label": "PubMed / KSSTA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147092/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-retired-athlete-msk-health",
+      "domain": "运动健康",
+      "title": "Musculoskeletal health in retired elite athletes: A systematic review",
+      "short_title": "退役精英运动员长期肌骨疾病负担突出",
+      "priority": "值得了解",
+      "one_liner": "37项研究约15400名独立退役运动员中，31.9%报告骨关节炎，38.2%至少接受过一次骨科相关手术。",
+      "what": "系统综述纳入37项研究、29070条参与者记录，去除重复队列后约15400名独立退役精英运动员，平均年龄约53.5岁、85%为男性。骨关节炎加权比例为31.9%，至少一次骨科相关手术为38.2%；膝与髋等下肢问题最常被报道。",
+      "why": "竞技生涯的健康成本不会在退役时结束。现有研究还经常无法区分退役前已有病变与退役后新发病变，说明长期监测体系本身存在缺口。",
+      "practice": "队伍健康档案应延伸到退役过渡期，至少保留重大损伤、手术、关节症状和活动能力记录，并建立退役后的肌骨筛查与运动支持转诊路径。",
+      "evidence": "系统综述；37项研究，约15400名独立退役精英运动员，覆盖12个项目；证据等级III。",
+      "confidence": "中",
+      "confidence_reason": "样本规模大且方向一致，但男性、美式足球和足球占比高，队列重复和结局定义异质。",
+      "source": {
+        "label": "PubMed / KSSTA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147120/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-openai-vulnerability-response",
+      "domain": "AI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "short_title": "AI安全能力开始覆盖漏洞影响分析与临时防护",
+      "priority": "值得了解",
+      "one_liner": "OpenAI披露用Codex分析Exchange与SharePoint二进制、区分漏洞利用条件，并在补丁前设计测试临时防护。",
+      "what": "OpenAI与Searchlight Cyber核查名为NemesIIS的.NET漏洞链，使用Codex分析Exchange与SharePoint二进制并在自有受控环境验证：测试中的Exchange可在未登录时远程执行代码，而SharePoint需要可编辑站点内容的账户。团队向Microsoft与CISA报告，并在正式更新前设计和测试临时防护。",
+      "why": "这是AI代码能力进入真实安全响应链的具体案例：价值不只在发现漏洞，还在跨产品定位影响范围、验证配置差异和缩短临时缓解时间。",
+      "practice": "负责Windows基础设施的团队应优先按Microsoft公告盘点受影响.NET Framework并应用更新；若引入Agent辅助安全分析，必须在隔离环境复现并由安全人员核验，不把模型结论直接作为生产处置依据。",
+      "evidence": "OpenAI官方安全事件说明，包含与外部研究团队、Microsoft和CISA的协调；不是独立对照评测。",
+      "confidence": "中",
+      "confidence_reason": "事件、影响差异和更新路径具体可核对，但Agent节省的时间与检出率未量化，能力陈述主要来自参与方。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/vulnerability-response-with-ai/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261209-nano-banana-3",
+      "domain": "AI",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "short_title": "Nano Banana 3把生成图推进到分层可编辑资产",
+      "priority": "快讯",
+      "one_liner": "Google新图像模型支持对象隔离、图层拆分、透明背景、可编辑SVG文字和最高8K放大，并接入Gemini API、Adobe与Figma。",
+      "what": "Google发布Nano Banana 3，新增按点击、涂画或提示隔离对象，把平面图拆为背景、对象和文字图层，输出透明背景或带可编辑文字和场景效果的SVG；还支持十六进制色值、字体控制、多轮主体一致性和最高8K放大。模型已在Gemini、Flow、API及Adobe、Figma等工具逐步开放。",
+      "why": "对报告、场馆方案和产品视觉制作，关键变化不是图像更漂亮，而是输出更接近可继续编辑的生产资产，减少改一个文字或颜色就重做整图的成本。",
+      "practice": "可优先用于效果图分层、透明器材素材、品牌色替换和多尺寸导出；验收时测试中文文字、局部编辑后未选区域稳定性、SVG可编辑性和连续多轮一致性。",
+      "evidence": "Google DeepMind官方模型发布与模型卡；功能已上线，效果主张主要来自厂商示例。",
+      "confidence": "中",
+      "confidence_reason": "功能范围、接入渠道和内容凭证机制明确，但尚缺独立的中文排版、复杂场景与专业设计工作流比较。",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "重返竞技必须把结构、功能和表现分层验收。修正ACL重建可以恢复接近正常的前向稳定性，却没有同步恢复伤前运动水平；机械指标达标后仍要完成力量、专项负荷、心理准备和比赛暴露的独立验证。",
+    "个体化建议的前提是反应可重复。餐后运动研究显示，同一个人一次CGM曲线的差异未必能在下一次复现；任何基于可穿戴数据的个体处方都应先做重复测试和测量方法一致性检查。",
+    "AI工具的专业价值正在从生成转向可核查的中间层：SPECTER3改善证据召回，Codex辅助漏洞影响分析，Nano Banana 3输出可编辑资产。团队应把召回率、验证路径和后续可编辑性纳入采购与部署标准。"
+  ],
+  "trends_url": "data/trends/2026-12-09.json"
+}

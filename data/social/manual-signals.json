@@ -2316,5 +2316,77 @@
     "observed_at": "2026-12-08T09:38:00+08:00",
     "date_verified": true,
     "platform": "播客"
+  },
+  {
+    "id": "manual-buchheit-20261208-match-running-metrics",
+    "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports",
+    "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports",
+    "domain": "运动科学",
+    "source_author": "Martin Buchheit",
+    "author_id": "martin-buchheit",
+    "published_at": "2026-12-08T08:50:29+00:00",
+    "observed_at": "2026-12-09T07:52:26+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-mysportscience-20261208-influencer-misinformation",
+    "title": "78% of influencer nutrition messaging classified as misinformation",
+    "url": "https://www.mysportscience.com/post/78-of-influencer-nutrition-messaging-classified-as-misinformation",
+    "domain": "运动科学",
+    "source_author": "Asker Jeukendrup",
+    "author_id": "asker-jeukendrup",
+    "published_at": "2026-12-08T22:05:30+00:00",
+    "observed_at": "2026-12-09T07:52:26+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-painscience-20261207-replication-evidence",
+    "title": "The only good evidence is replicated evidence",
+    "url": "https://www.painscience.com/blog/only-good-evidence-is-replicated-evidence.html",
+    "domain": "运动健康",
+    "source_author": "Paul Ingraham / PainScience",
+    "author_id": "painscience",
+    "published_at": "2026-12-07T07:00:00+00:00",
+    "observed_at": "2026-12-09T07:52:26+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-simon-20261208-earshot",
+    "title": "Earshot: speech to text that stays on your device",
+    "url": "https://simonwillison.net/2026/Dec/8/earshot",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-08T22:38:00+00:00",
+    "observed_at": "2026-12-09T07:52:26+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-latentspace-20261208-time-travel",
+    "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "url": "https://latent.space/p/time-travel",
+    "domain": "AI",
+    "source_author": "Latent Space",
+    "author_id": "latent-space",
+    "published_at": "2026-12-08T15:00:00+00:00",
+    "observed_at": "2026-12-09T07:52:26+08:00",
+    "date_verified": true,
+    "platform": "通讯"
+  },
+  {
+    "id": "manual-github-20261208-gh-secure",
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+    "domain": "AI",
+    "source_author": "GitHub",
+    "author_id": "github-ai",
+    "published_at": "2026-12-08T20:06:26+00:00",
+    "observed_at": "2026-12-09T07:52:26+08:00",
+    "date_verified": true,
+    "platform": "博客"
   }
 ]

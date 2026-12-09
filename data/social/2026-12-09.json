@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "title": "每日专业资讯简报·社媒热点｜2026-12-09",
+  "observed_at": "2026-12-09T07:52:26+08:00",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 2,
+      "运动健康": 1,
+      "AI": 3
+    },
+    "signal": "今天最值得保留的讨论是：比赛跑动、社媒营养内容和AI工具都在提醒同一件事——先确认指标是否真正对应目标，再谈数据更多、模型更强或工具更复杂。"
+  },
+  "navigation": {
+    "prev": "2026-12-08",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：比赛跑动不适合验证体能干预，营养内容也不能以传播强度替代证据质量。",
+    "运动健康": "本板块重点：康复治疗的阳性结论要看独立重复，单个好消息试验只适合作为线索。",
+    "AI": "本板块重点：浏览器端本地模型、历史网页检索和仓库安全自动配置，都体现了工具价值来自对具体工作流摩擦的消除。"
+  },
+  "items": [
+    {
+      "id": "s-20261209-buchheit-match-running-validity",
+      "domain": "运动科学",
+      "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports",
+      "short_title": "不要用比赛跑动距离验证体能干预",
+      "priority": "重点关注",
+      "one_liner": "Buchheit等指出，比赛跑动主要由战术、位置和比赛环境决定，20%–40%的比赛间变异足以淹没多数训练效果。",
+      "what": "Martin Buchheit介绍其与Daniel Bok等人的IJSPP评论：球员在比赛中按战术需要跑，而不是按最大能力跑；高强度跑和冲刺距离的比赛间变异约20%–40%，冲刺距离可接近70%，位置混合还会制造体能与跑动的表面相关。",
+      "why": "如果目标能力并不稳定决定比赛跑动，用跑动变化判断力量、咖啡因或体能训练是否有效，效度在统计分析之前就已经不足。",
+      "practice": "验证干预时直接测目标能力：速度用40 m或分段冲刺，有氧能力用VO2max、Yo-Yo IR或30-15 IFT；比赛跑动保留给负荷监控和战术分析，并先核对测试变异是否小于预期效果。",
+      "evidence": "研究者对同行评议邀请评论的公开解读；整合既有相关性、位置分层与比赛间变异证据，不是新干预试验。",
+      "confidence": "中",
+      "confidence_reason": "论证与测量效度原则一致，且给出具体变异范围；文章属于方法评论，未提供新的前瞻性验证。",
+      "source": {
+        "label": "Martin Buchheit",
+        "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports"
+      },
+      "limit": "",
+      "author": "Martin Buchheit / Daniel Bok / Pavle Mikulić / Carl Foster",
+      "platform": "专业博客",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": "s-20261209-influencer-nutrition-misinformation",
+      "domain": "运动科学",
+      "title": "78% of influencer nutrition messaging classified as misinformation",
+      "short_title": "大体量营养网红内容中，78.5%被评为低质量",
+      "priority": "重点关注",
+      "one_liner": "对100名大型营养网红的1000条帖文评估中，78.5%被归为低质量，只有24人拥有可核验的营养资质。",
+      "what": "Asker Jeukendrup解读一项对Instagram和TikTok营养内容的研究：研究从100名粉丝超过10万的英语网红中随机抽取1000条帖文，由营养师按证据一致性、是否促进有用理解和是否传播错误信息评分。785条被归为低质量，168条为高质量；只有24名网红拥有可核验的营养资质。",
+      "why": "问题不只是个别错误，而是恐惧、绝对化规则、道德化饮食和选择性证据更容易被平台排序放大。运动员接触量越大，不代表信息越可靠。",
+      "practice": "营养建议进入队伍流程前，至少核对作者资质、是否给出剂量与适用人群、引用是否来自人体研究和系统证据；出现“所有人都应”“永远不要”或以恐惧替代条件说明时，应暂停采用。",
+      "evidence": "研究者科普文章，详细解读100名网红、1000条帖文的内容分析；原研究抽样以英美大型账号为主。",
+      "confidence": "中",
+      "confidence_reason": "抽样和评分流程具体且有双评者，但低质量阈值与样本选择会影响比例，不能代表全部平台内容。",
+      "source": {
+        "label": "MySportScience",
+        "url": "https://www.mysportscience.com/post/78-of-influencer-nutrition-messaging-classified-as-misinformation"
+      },
+      "limit": "",
+      "author": "Asker Jeukendrup / MySportScience",
+      "platform": "专业博客",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": "s-20261209-replicated-evidence-pain",
+      "domain": "运动健康",
+      "title": "The only good evidence is replicated evidence",
+      "short_title": "康复治疗的单个阳性试验不是“已证实”",
+      "priority": "值得了解",
+      "one_liner": "PainScience提醒，疼痛和物理治疗中大量方案只由一两项小型试验支持，独立重复才开始构成稳定疗效证据。",
+      "what": "Paul Ingraham讨论疼痛与物理治疗领域常见的证据误用：一个看似阳性的临床试验容易被产品或服务营销放大，而设计缺陷、选择性分析和未见偏倚只有通过不同团队重复测试才更可能暴露。",
+      "why": "康复实践经常面对小样本、替代结局和一次性阳性结果。把“有一项研究”写成“已证实”，会把研究线索过早升级为常规处方。",
+      "practice": "采用新疗法前，先查是否有独立团队重复、系统综述中的方向是否一致、结局是否与患者功能相关；只有单项试验时，可作为可监测的小范围试用依据，而不是替换现有核心康复。",
+      "evidence": "疼痛科学评论文章；方法学观点与实践提醒，不是新的临床研究。",
+      "confidence": "中",
+      "confidence_reason": "独立重复是稳定因果证据的核心原则，但文章没有针对某一具体治疗量化重复成功率。",
+      "source": {
+        "label": "PainScience",
+        "url": "https://www.painscience.com/blog/only-good-evidence-is-replicated-evidence.html"
+      },
+      "limit": "",
+      "author": "Paul Ingraham",
+      "platform": "专业博客",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": "s-20261209-earshot-browser-transcription",
+      "domain": "AI",
+      "title": "Earshot: speech to text that stays on your device",
+      "short_title": "290 MB语音模型已可在手机浏览器本地实时转写",
+      "priority": "重点关注",
+      "one_liner": "开发者将933 MB的Transcribe 2 Nano转为4-bit ONNX约290 MB，并在iPhone Mobile Safari中实现浏览器端实时转写。",
+      "what": "Simon Willison跟进其前一天的本地转写原型：Robert Wittams借助编码Agent把Cohere Transcribe 2 Nano移植为ONNX并量化到4 bit，体积由约933 MB降至约290 MB；公开演示可在iPhone的Mobile Safari中加载并进行实时转写。",
+      "why": "浏览器端运行把“本地隐私”从桌面应用推进到无需安装的移动工作流。模型量化、WebAssembly/ONNX和浏览器缓存的组合，比单纯发布一个更小模型更接近可用产品。",
+      "practice": "可用于访谈、训练现场记录和内部会议的低门槛原型；正式采用前测试中文准确率、首屏加载、连续录音发热、离线缓存和不同手机内存占用。",
+      "evidence": "开发者公开项目与设备实测；模型、量化版本和Hugging Face演示可复查，非系统基准。",
+      "confidence": "中",
+      "confidence_reason": "运行路径和设备实例明确，但只证明可运行，未提供多语言准确率、延迟和长时稳定性比较。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/8/earshot"
+      },
+      "limit": "",
+      "author": "Simon Willison / Robert Wittams",
+      "platform": "技术博客",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": "s-20261209-historical-web-agent-training",
+      "domain": "AI",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "short_title": "历史网页检索正成为Agent训练与评测基础设施",
+      "priority": "值得了解",
+      "one_liner": "Parallel、Perplexity、Exa和Epochal均推出按历史日期截断的网页检索，用真实后来结果训练和评分预测Agent。",
+      "what": "Latent Space梳理四类“时间旅行”网页检索：Agent只能看到某一历史截止日之前的网页，再对当时问题作答，随后用真实发生结果评分。文章列出Parallel Lookback、Perplexity Time Machine、Exa Snapshot和Epochal Time Portal，并指出其主要用途是预测Agent后训练和防止模型偷看未来答案。",
+      "why": "真实网页搜索会泄漏答案，使预测与研究Agent的训练出现奖励作弊。时间截断检索把开放互联网转化为可复现、可验证的历史环境。",
+      "practice": "评测会联网的研究或决策Agent时，应保存查询日期、网页快照和可见信息边界；需要预测能力时，优先使用历史截断语料，而不是在今天的网络上重放旧问题。",
+      "evidence": "行业分析文章，比较四家公司公开产品与案例；部分性能和索引规模来自厂商陈述。",
+      "confidence": "中",
+      "confidence_reason": "产品和方法路径可核对，但不同服务的历史覆盖、检索偏差和独立评测仍不完整。",
+      "source": {
+        "label": "Latent Space",
+        "url": "https://latent.space/p/time-travel"
+      },
+      "limit": "",
+      "author": "Richard MacManus / Latent Space",
+      "platform": "通讯",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": "s-20261209-gh-secure",
+      "domain": "AI",
+      "title": "Secure your repository in two minutes with gh secure",
+      "short_title": "gh secure一键补齐公共仓库五项基础安全设置",
+      "priority": "快讯",
+      "one_liner": "GitHub Security Lab开放免费CLI扩展，可一次配置分支保护、私密漏洞报告、密钥扫描、Dependabot和CodeQL。",
+      "what": "GitHub发布gh secure扩展，管理员可用两条命令检查并配置公共仓库的五项基础保护：分支保护、私密漏洞报告、带推送保护的密钥扫描、Dependabot提醒/安全更新和CodeQL代码扫描。工具支持--dry-run预览，不修改源代码，也不会自动合并修复。",
+      "why": "许多小型项目的安全缺口不是缺少高级检测，而是基础开关分散、默认未启用。把设置审计与启用变成可重复命令，降低了维护者的操作成本。",
+      "practice": "公共仓库可先运行gh secure --yes --dry-run审查拟变更，再按现有ruleset和协作方式启用；随后仍需安排告警分派、依赖更新测试和密钥轮换责任。",
+      "evidence": "GitHub Security Lab官方工具发布；功能与配置范围明确，尚非漏洞减少效果研究。",
+      "confidence": "高",
+      "confidence_reason": "工具开源、命令和设置范围可直接验证；判断仅限配置能力，不推断其自动消除安全风险。",
+      "source": {
+        "label": "GitHub Blog",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure"
+      },
+      "limit": "",
+      "author": "GitHub Security Lab",
+      "platform": "官方博客",
+      "published_date": "2026-12-08"
+    }
+  ],
+  "professional_judgment": [
+    "比赛数据不天然就是干预结局。若战术和情境比目标体能更能决定指标，增加样本或复杂统计也无法修复效度问题；干预验收应回到直接测量的能力。",
+    "专业内容筛选需要把传播强度与证据质量彻底分开。营养网红研究中的恐惧和绝对化表达，与康复领域放大单个阳性试验，本质上都在省略剂量、人群和重复验证。",
+    "今天三个AI工具分别消除本地运行、历史评测和安全配置的具体摩擦。判断是否值得部署时，应直接测首屏加载、时间截断是否真实、配置是否与现有规则冲突，而不是只看产品功能列表。"
+  ],
+  "trends_url": "data/social/trends/2026-12-09.json"
+}
