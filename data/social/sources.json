@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-01T11:48:00.122646+00:00",
+  "checked_at": "2026-12-09T07:40:57.513112+00:00",
   "total": 88,
-  "feeds_connected": 47,
+  "feeds_connected": 52,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -20,7 +20,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://martin-buchheit.net/feed/",
-      "recent_items": 0
+      "recent_items": 2
     },
     {
       "id": "asker-jeukendrup",
@@ -43,7 +43,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://www.mysportscience.com/blog-feed.xml",
-      "recent_items": 0
+      "recent_items": 1
     },
     {
       "id": "yann-le-meur",
@@ -246,8 +246,8 @@
           "url": "https://twitter.com/erikMeira"
         }
       ],
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://thesciencept.com/feed/",
       "recent_items": 0
     },
     {
@@ -383,7 +383,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://eugeneyan.com/rss/",
-      "recent_items": 1
+      "recent_items": 0
     },
     {
       "id": "chip-huyen",
@@ -492,7 +492,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://simplifaster.com/feed/",
-      "recent_items": 2
+      "recent_items": 0
     },
     {
       "id": "complementary-training",
@@ -557,7 +557,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://gabbettperformance.com.au/feed/",
-      "recent_items": 2
+      "recent_items": 3
     },
     {
       "id": "hrv4training",
@@ -713,7 +713,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blogs.bmj.com/bjsm/feed/",
-      "recent_items": 4
+      "recent_items": 3
     },
     {
       "id": "jospt-insights",
@@ -778,7 +778,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.barbellmedicine.com/feed/",
-      "recent_items": 2
+      "recent_items": 0
     },
     {
       "id": "painscience",
@@ -791,7 +791,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.painscience.com/rss.xml",
-      "recent_items": 0
+      "recent_items": 4
     },
     {
       "id": "clinical-edge",
@@ -854,8 +854,8 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "homepage_only",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://www.sportsinjurybulletin.com/feed/",
       "recent_items": 0
     },
     {
@@ -882,7 +882,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://latent.space/feed",
-      "recent_items": 17
+      "recent_items": 20
     },
     {
       "id": "nathan-lambert",
@@ -895,7 +895,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.interconnects.ai/feed",
-      "recent_items": 1
+      "recent_items": 3
     },
     {
       "id": "the-gradient",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 28
+      "recent_items": 20
     },
     {
       "id": "anthropic",
@@ -958,9 +958,9 @@
       "kind": "官方团队",
       "platform": "公开发布",
       "language": "en",
-      "status": "homepage_only",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "recent_items": 3
     },
     {
       "id": "google-ai",
@@ -986,7 +986,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.microsoft.com/en-us/research/feed/",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "github-ai",
@@ -998,8 +998,8 @@
       "platform": "博客",
       "language": "en",
       "status": "feed_ok",
-      "feed_url": "https://github.blog/ai-and-ml/feed/",
-      "recent_items": 2
+      "feed_url": "https://blog.github.com/feed/",
+      "recent_items": 6
     },
     {
       "id": "langchain",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 13
+      "recent_items": 17
     },
     {
       "id": "bair",
@@ -1051,7 +1051,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
-      "recent_items": 0
+      "recent_items": 4
     },
     {
       "id": "tim-dettmers",
@@ -1088,9 +1088,9 @@
       "kind": "专业作者",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://importai.substack.com/feed",
+      "recent_items": 2
     },
     {
       "id": "the-sequence",
@@ -1101,9 +1101,9 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://thesequence.substack.com/feed",
+      "recent_items": 8
     },
     {
       "id": "allenai",
@@ -1127,7 +1127,7 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
+      "status": "homepage_only",
       "feed_url": null,
       "recent_items": 0
     },
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 4
+      "recent_items": 6
     },
     {
       "id": "reddit-ml",
