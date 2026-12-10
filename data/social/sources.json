@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-09T07:40:57.513112+00:00",
+  "checked_at": "2026-12-10T11:16:58.872763+00:00",
   "total": 88,
-  "feeds_connected": 52,
+  "feeds_connected": 50,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -492,7 +492,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://simplifaster.com/feed/",
-      "recent_items": 0
+      "recent_items": 2
     },
     {
       "id": "complementary-training",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 20
+      "recent_items": 23
     },
     {
       "id": "anthropic",
@@ -973,7 +973,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "recent_items": 8
+      "recent_items": 10
     },
     {
       "id": "microsoft-research",
@@ -999,7 +999,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.github.com/feed/",
-      "recent_items": 6
+      "recent_items": 8
     },
     {
       "id": "langchain",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 17
+      "recent_items": 19
     },
     {
       "id": "bair",
@@ -1088,9 +1088,9 @@
       "kind": "专业作者",
       "platform": "通讯",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://importai.substack.com/feed",
-      "recent_items": 2
+      "status": "unavailable",
+      "feed_url": null,
+      "recent_items": 0
     },
     {
       "id": "the-sequence",
@@ -1101,9 +1101,9 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://thesequence.substack.com/feed",
-      "recent_items": 8
+      "status": "unavailable",
+      "feed_url": null,
+      "recent_items": 0
     },
     {
       "id": "allenai",
@@ -1127,7 +1127,7 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "homepage_only",
+      "status": "unavailable",
       "feed_url": null,
       "recent_items": 0
     },
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 6
+      "recent_items": 2
     },
     {
       "id": "reddit-ml",
