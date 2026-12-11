@@ -15438,13 +15438,13 @@
       "url": "https://simplifaster.com/articles/motorized-flywheel-training-for-lower-extremity-rehab-and-return-to-play",
       "date": "2026-12-09",
       "domain": "运动科学",
-      "topic_id": "sport-load",
+      "topic_id": "sport-other",
       "sources": [
         "SimpliFaster"
       ],
       "platform": "博客",
       "first_seen": "2026-12-10T11:16:58.872763+00:00",
-      "last_seen": "2026-12-10T11:16:58.872763+00:00"
+      "last_seen": "2026-12-11T07:52:14+08:00"
     },
     {
       "id": "d07834eb3d56",
@@ -15668,7 +15668,7 @@
       ],
       "platform": "博客",
       "first_seen": "2026-12-10T11:16:58.872763+00:00",
-      "last_seen": "2026-12-10T11:16:58.872763+00:00"
+      "last_seen": "2026-12-11T07:52:14+08:00"
     },
     {
       "id": "56186020d9f4",
@@ -15718,13 +15718,13 @@
       "url": "https://www.scienceforsport.com/acl-injury-prevention-the-missing-piece",
       "date": "2026-12-10",
       "domain": "运动科学",
-      "topic_id": "sport-speed",
+      "topic_id": "sport-other",
       "sources": [
         "Science for Sport"
       ],
       "platform": "博客",
       "first_seen": "2026-12-10T11:16:58.872763+00:00",
-      "last_seen": "2026-12-10T11:16:58.872763+00:00"
+      "last_seen": "2026-12-11T07:52:14+08:00"
     },
     {
       "id": "756199f9b643",
@@ -15896,7 +15896,7 @@
     },
     {
       "id": "f85627619834",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps",
       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
       "date": "2026-12-10",
       "domain": "AI",
@@ -15906,7 +15906,49 @@
       ],
       "platform": "博客",
       "first_seen": "2026-12-10T11:16:58.872763+00:00",
-      "last_seen": "2026-12-10T11:16:58.872763+00:00"
+      "last_seen": "2026-12-11T07:52:14+08:00"
+    },
+    {
+      "id": "manual-github-20261210-security-incident",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "date": "2026-12-11",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "GitHub Security"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-11T07:52:14+08:00",
+      "last_seen": "2026-12-11T07:52:14+08:00"
+    },
+    {
+      "id": "manual-huggingface-20261210-nemotron-data",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "date": "2026-12-11",
+      "domain": "AI",
+      "topic_id": "ai-eval",
+      "sources": [
+        "Hugging Face / NVIDIA"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-11T07:52:14+08:00",
+      "last_seen": "2026-12-11T07:52:14+08:00"
+    },
+    {
+      "id": "manual-simon-20261210-sqlite-migrations",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "date": "2026-12-11",
+      "domain": "AI",
+      "topic_id": "ai-eval",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-11T07:52:14+08:00",
+      "last_seen": "2026-12-11T07:52:14+08:00"
     }
   ]
 }
