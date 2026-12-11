@@ -166,6 +166,10 @@ def sync(root):
         write(out / 'archive.json', archive)
 
 
+    from editor_efficiency import build_editor_inputs
+    build_editor_inputs(root)
+
+
 if __name__ == '__main__':
     root = Path(__file__).resolve().parents[1]
     sync(root)
