@@ -109,7 +109,7 @@ def link(url, label):
     return '<a style="color:#17624a" href="' + esc(url) + '">' + esc(label) + '</a>'
 
 
-def render_email(root, date, site_links=True):
+def render_email(root, date, site_links=True, analysis=None):
     """Render the exact two dated JSONs; no second editorial generation."""
     base = 'https://zekeniu.github.io/daily-professional-brief/'
     page = base + 'briefs/' + date + '/'
@@ -135,6 +135,12 @@ def render_email(root, date, site_links=True):
                       item.get('one_liner'), item.get('practice'), item.get('evidence'))
             parts.append('<tr style="border-bottom:1px solid #e1e7e3">'+''.join('<td style="vertical-align:top">'+esc(v)+'</td>' for v in values)+'</tr>')
         parts.append('</tbody></table>')
+        if channel == 'social' and analysis:
+            topics = analysis.get('channels', {}).get(channel, {}).get('topics', [])
+            if topics:
+                parts.append('<h3 style="color:#23664e">近期讨论脉络</h3>')
+                for t in topics:
+                    parts.append('<p><b>'+esc(t['label'])+'：</b>'+esc(t['summary'])+'（'+esc(t['confidence'])+'）</p>')
         for domain in DOMAINS:
             items = [i for i in edition['items'] if i['domain'] == domain]
             if not items:

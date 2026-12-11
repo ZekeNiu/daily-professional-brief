@@ -118,13 +118,15 @@ def prepare(root,date):
     for channel,part in full_data['channels'].items():
         for domain,name in [('运动科学','sport'),('运动健康','health'),('AI','ai'),('全球重要事件','global')]:
             write(out/(date+'-'+channel+'-'+name+'.json'),[x for x in part['records'] if x['domain']==domain])
+    decisions=read(out/(date+'-decisions.json'))
+    analysis=read(root/'data/topic-analysis'/(date+'.json'))
+    if decisions:
+        analysis=materialize(root,date,result,decisions)
+        write(out/(date+'-analysis.json'),analysis)
     for site_links,suffix in [(True,'-email.html'),(False,'-email-no-site.html')]:
         path=out/(date+suffix)
         path.parent.mkdir(parents=True,exist_ok=True)
-        path.write_text(render_email(root,date,site_links),encoding='utf-8')
-    decisions=read(out/(date+'-decisions.json'))
-    if decisions:
-        write(out/(date+'-analysis.json'),materialize(root,date,result,decisions))
+        path.write_text(render_email(root,date,site_links,analysis),encoding='utf-8')
     return result
 
 
