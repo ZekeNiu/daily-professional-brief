@@ -2388,5 +2388,89 @@
     "observed_at": "2026-12-09T07:52:26+08:00",
     "date_verified": true,
     "platform": "博客"
+  },
+  {
+    "id": "manual-scienceforsport-20261209-acl-prevention",
+    "title": "ACL Injury Prevention: The Missing Piece",
+    "url": "https://www.scienceforsport.com/acl-injury-prevention-the-missing-piece",
+    "domain": "运动科学",
+    "source_author": "Science for Sport",
+    "author_id": "science-for-sport",
+    "published_at": "2026-12-09T17:00:00+00:00",
+    "observed_at": "2026-12-11T07:52:14+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-simplifaster-20261209-flywheel-rehab",
+    "title": "Motorized Flywheel Training for Lower Extremity Rehab and Return to Play",
+    "url": "https://simplifaster.com/articles/motorized-flywheel-training-for-lower-extremity-rehab-and-return-to-play",
+    "domain": "运动科学",
+    "source_author": "SimpliFaster",
+    "author_id": "simplifaster",
+    "published_at": "2026-12-09T15:46:36+00:00",
+    "observed_at": "2026-12-11T07:52:14+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-simplifaster-20261209-force-velocity",
+    "title": "Força x Velocidade: Qual é a diferença?",
+    "url": "https://simplifaster.com/articles/forca-x-velocidade-qual-e-a-diferenca",
+    "domain": "运动科学",
+    "source_author": "SimpliFaster",
+    "author_id": "simplifaster",
+    "published_at": "2026-12-09T18:00:00+00:00",
+    "observed_at": "2026-12-11T07:52:14+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-simon-20261210-sqlite-migrations",
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-10T23:29:13+00:00",
+    "observed_at": "2026-12-11T07:52:14+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-huggingface-20261210-nemotron-data",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "domain": "AI",
+    "source_author": "Hugging Face / NVIDIA",
+    "author_id": "huggingface",
+    "published_at": "2026-12-10T19:15:09+00:00",
+    "observed_at": "2026-12-11T07:52:14+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-github-20261210-security-incident",
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+    "domain": "AI",
+    "source_author": "GitHub Security",
+    "author_id": "github-ai",
+    "published_at": "2026-12-10T22:01:44+00:00",
+    "observed_at": "2026-12-11T07:52:14+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-simon-20261209-local-llms-datasette",
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+    "domain": "AI",
+    "source_author": "Simon Willison",
+    "author_id": "simon-willison",
+    "published_at": "2026-12-09T23:56:27+00:00",
+    "observed_at": "2026-12-11T07:52:14+08:00",
+    "date_verified": true,
+    "platform": "博客"
   }
 ]

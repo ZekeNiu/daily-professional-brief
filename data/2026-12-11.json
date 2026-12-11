@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-11",
+  "title": "每日专业资讯简报｜2026-12-11",
+  "summary": {
+    "total": 11,
+    "counts": {
+      "运动科学": 5,
+      "运动健康": 3,
+      "AI": 3
+    },
+    "signal": "最重要的进展是：145个可穿戴智能护齿中62%在两赛季内失效，造成27%的运动员—训练/比赛场次缺失数据；设备数据质量首先取决于耐用性、佩戴依从与动态耦合，而不只是算法精度。"
+  },
+  "navigation": {
+    "prev": "2026-12-09",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：测量和训练处方都要比较实际增量；设备耐用性、动态耦合、疲劳窗口和组间差异比单纯增加传感器或复杂规则更重要。",
+    "运动健康": "本板块重点：附加技术若不改善患者结局或再撕裂率，就不应仅凭流程更快升级为标准方案；儿童测试也应采用年龄适配的协议与解释。",
+    "AI": "本板块重点：AI的专业价值继续向可验证科研任务、开放训练数据和跨工具调用迁移，部署判断应区分厂商基准、开放资产与实际工作流效果。"
+  },
+  "items": [
+    {
+      "id": "j-20261211-mouthguard-durability",
+      "domain": "运动科学",
+      "title": "Instrumented mouthguard data quality across repeated use and structural damage in youth American football",
+      "short_title": "智能护齿的主要问题是失效与缺数",
+      "priority": "重点关注",
+      "one_liner": "145个智能护齿中62%失效，设备故障、替换延迟和未佩戴使27%的监测场次缺失。",
+      "what": "研究跟踪58名8–12岁美式橄榄球运动员、145个Prevent Biometrics智能护齿，跨两个赛季评估厂商数据质量。62%的护齿最终失效，故障、替换延迟和未佩戴共同造成27%的运动员—场次没有运动学数据；仍能工作的设备中，累计使用次数或可见损伤并未稳定解释质量下降。",
+      "why": "现场可穿戴设备的最大误差源可能发生在数据生成之前：设备失效、佩戴保持、牙列变化和传感器—颅骨动态耦合。只报告算法精度会低估真实项目的数据损失。",
+      "practice": "头部冲击监测方案应同时记录设备使用次数、故障、替换时延、未佩戴原因与清洗后保留率；采购评估加入整季有效数据率和替换服务时效，而不是只看实验室精度。",
+      "evidence": "前瞻性现场设备研究；58名青少年、145个护齿，跨两个赛季。",
+      "confidence": "中",
+      "confidence_reason": "真实场景样本和明确缺失率支持结论，但仅评估单一品牌及青少年美式橄榄球。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163115/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-bfr-vs-heavy",
+      "domain": "运动科学",
+      "title": "Effects of Low-Load Blood-Flow Restriction and High-Load Resistance Training on Neuromuscular Function and Muscle Geometry",
+      "short_title": "BFR形态适应接近重负荷，力量增益略低",
+      "priority": "重点关注",
+      "one_liner": "8周训练后两组肌肉—肌腱形态变化大体相近，但重负荷在膝伸扭矩和腿伸1RM上分别领先6.7%和11%。",
+      "what": "37名未训练中年人随机完成8周低负荷BFR（20%–35% 1RM）或重负荷训练（70%–85% 1RM），随后两组再进行2周重负荷。重负荷组膝伸扭矩优势6.7%、腿伸1RM优势11%；静息肌肉与肌腱形态变化总体相近，几何变化与力量增益相关仅弱（r≤0.45）。",
+      "why": "结果支持BFR在不能承受高机械负荷时维持形态适应的用途，同时直接说明它不能自动复制重负荷的最大力量收益。",
+      "practice": "康复早中期可用BFR积累肌肉刺激；当组织耐受允许，应逐步加入高意图、高力输出和更高机械负荷，以补足神经与力量适应。",
+      "evidence": "随机对照试验；37名未训练中年人，8周干预加2周统一重负荷。",
+      "confidence": "中",
+      "confidence_reason": "随机设计和多模态超声支持判断，但样本较小，动态收缩指标不确定性较高。",
+      "source": {
+        "label": "PubMed / MSSE",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118079/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-highspeed-markerless",
+      "domain": "运动科学",
+      "title": "Video-Based Accurate Kinematics Estimation from High-Speed Human Motion",
+      "short_title": "高速无标记动作捕捉在冲撞任务中达到良好一致性",
+      "priority": "值得了解",
+      "one_liner": "多机位高速视频系统在擒抱位移波形上与VICON的平均CORA得分为0.91±0.08。",
+      "what": "研究在拳击、擒抱等高速动作中评估多机位与单目3D无标记捕捉，并以VICON为参照。擒抱位移波形平均CORA为0.91±0.08，达到生物力学模型验证的良好区间。",
+      "why": "高速冲撞和专项动作正是普通视频姿态估计最容易失真的场景；该结果说明经过专门设计的高速系统可用于现场重建，但不能把一般手机视频模型等同于此性能。",
+      "practice": "若用于专项动作与损伤机制分析，应优先验证目标动作下的位置、速度和波形一致性，并保留同步标定与参照系统抽检。",
+      "evidence": "方法验证研究；多项高速运动任务，与VICON比较。",
+      "confidence": "中",
+      "confidence_reason": "有实验室参照和波形指标，但摘要未给出全部关节误差与样本规模。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159744/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-pape-upperbody",
+      "domain": "运动科学",
+      "title": "Acute Post-Activation Performance Enhancement (PAPE) Effects of A Ballistic Medicine Ball Throw Versus Maximal Strength Activation on Upper Body Push Power",
+      "short_title": "重负荷卧推未产生PAPE，5分钟时反而短暂下降",
+      "priority": "值得了解",
+      "one_liner": "两组90% 1RM卧推后5分钟峰值功率下降约3.9%，药球投掷也未优于对照。",
+      "what": "28名训练男性完成重负荷卧推、弹道药球投掷和主动对照的随机交叉试验。重负荷卧推后5分钟峰值功率下降67 W、峰值速度下降0.071 m/s；药球投掷既未高于基线，也未优于对照，10分钟时组间差异消失。",
+      "why": "重负荷方案与药球方案之间的差异来自重负荷后的疲劳，而不是药球产生了增强效应；这避免把相对比较误写成真实PAPE。",
+      "practice": "上肢爆发赛前热身不要默认加入两组90% 1RM卧推；若使用PAPE，应个体化验证恢复时间，并以相对基线和对照的真实提升为准。",
+      "evidence": "随机受试者内交叉试验；28名训练男性，5与10分钟复测。",
+      "confidence": "中",
+      "confidence_reason": "设计和多重校正较清楚，但仅反映单次急性方案。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43129752/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-squat-prescription",
+      "domain": "运动科学",
+      "title": "Mechanical Output and Post-exercise Jump Responses to Percentage-Based, Repetitions-in-Reserve, and Velocity-Based Back-Squat Training in Trained Sprinters: A Randomized Crossover Study",
+      "short_title": "VBT减少训练量，但未改变即时机械输出与跳跃反应",
+      "priority": "值得了解",
+      "one_liner": "18名短跑运动员中，VBT完成次数和容量更低，但与百分比和RIR方案的机械输出及训练后跳跃反应无显著差异。",
+      "what": "18名男性100 m短跑运动员以随机顺序完成百分比、RIR和VBT深蹲，均从80% 1RM开始、最多5组×5次。VBT平均完成24.06次，另两种为25次，容量较低；相对峰值力、正向冲量、CMJ/SJ高度及mRSI均无显著方案差异。",
+      "why": "VBT的实际增量在本任务中主要是减少不必要重复，而不是立即提高输出或减轻跳跃疲劳。",
+      "practice": "可把速度阈值用于控制训练量和停止点，但若目标是更高的组内输出或更小的急性疲劳，应在本队运动员中直接验证，而不是由标签推断。",
+      "evidence": "随机交叉试验；18名训练短跑运动员，三种处方。",
+      "confidence": "中",
+      "confidence_reason": "交叉设计降低个体差异，但样本小且仅观察单次训练后反应。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43129773/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-rotator-cuff-coblation",
+      "domain": "运动健康",
+      "title": "Comparison of patient outcomes and re-tear rates in rotator cuff repair with mechanical alone versus mechanical plus coblation débridement: a prospective randomized controlled trial",
+      "short_title": "肩袖修复加Coblation更快，但结局和再撕裂率未改善",
+      "priority": "值得了解",
+      "one_liner": "92人随机试验中，Coblation缩短清创步骤，却未改善12个月功能或33%的总体再撕裂率。",
+      "what": "92名全层肩袖撕裂患者随机接受机械清创或机械加Coblation清创，术后康复统一。12个月两组Western Ontario Rotator Cuff评分均改善但组间无差异；总体33%出现MRI再撕裂，组间亦无差异。Coblation清创更快，但总手术时间相当。",
+      "why": "流程效率提升并不等于组织愈合或患者结局改善；术前Patte分级和Goutallier脂肪浸润反而与更差肌腱完整性相关。",
+      "practice": "不能仅凭清创更快把Coblation解释为疗效升级；术前组织状态应进入预后沟通和康复负荷计划。",
+      "evidence": "单盲随机对照试验；92人，12个月MRI与患者报告结局。",
+      "confidence": "中",
+      "confidence_reason": "随机设计和影像结局较强，但单中心/单术式背景限制外部适用性。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163919/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-pediatric-exercise-testing",
+      "domain": "运动健康",
+      "title": "Pediatric exercise testing: Practical recommendations for indications, protocols, and interpretation (A narrative review)",
+      "short_title": "儿童运动测试不能直接套用成人阈值",
+      "priority": "值得了解",
+      "one_liner": "综述提出年龄适配的协议、血压与恢复参考，并明确多个常用阈值仍来自成人而非儿童验证。",
+      "what": "叙述性综述整合1994–2026年证据，覆盖实验室设置、人员资质、终止标准、年龄适配协议、ECG和CPET解释。作者特别指出成人来源的最大心率公式和0.8变时性指数阈值并未得到充分儿童验证。",
+      "why": "儿童体能与心肺测试若直接套用成人阈值，可能把发育差异误判为异常或达标。",
+      "practice": "青少年运动员测试应采用年龄、性别和发育阶段适配的参考值；高风险个体由具备儿科运动测试能力的团队执行，并提前定义终止标准。",
+      "evidence": "结构化叙述性综述；结合指南与权威教材。",
+      "confidence": "中",
+      "confidence_reason": "覆盖面和实践框架较完整，但不是系统评价，部分阈值仍缺前瞻验证。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163901/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-tre-concurrent",
+      "domain": "运动健康",
+      "title": "Effects of time-restricted eating and concurrent training on body composition and dietary intake in young adults with obesity: A four-arm randomized controlled trial",
+      "short_title": "限时进食未在同期训练之外增加减脂收益",
+      "priority": "值得了解",
+      "one_liner": "68名肥胖青年中，并行训练与并行训练加限时进食均减脂，但加入8小时进食窗未带来额外优势。",
+      "what": "68名18–25岁肥胖青年随机进入对照、8小时限时进食、每周3次并行训练或两者结合，持续8周。训练组和组合组脂肪量及腰臀比优于对照；限时进食单独无优势，加入训练也未进一步改善主要结局，且限时进食组蛋白摄入下降34.3%。",
+      "why": "限时进食的主要作用是改变进食时段和能量摄入，并未自动增加训练减脂效果；蛋白摄入下降可能反而影响训练支持。",
+      "practice": "若采用限时进食，应先确保总蛋白和训练前后营养，不应把缩短进食窗作为并行训练之外的必然增益。",
+      "evidence": "评估者盲法四臂随机试验；68名肥胖青年，8周。",
+      "confidence": "中",
+      "confidence_reason": "随机多臂设计支持比较，但周期短且摄入依赖自报。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43157181/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-cryo-analysis",
+      "domain": "AI",
+      "title": "Reconstructing molecular structures with AI",
+      "short_title": "GPT‑6.2 Astra完成端到端冷冻电镜分析",
+      "priority": "重点关注",
+      "one_liner": "CryoAnalysisBench的100项任务中，Astra可从原始电影重建密度图并建立原子模型，多项标准样本分辨率距专家结果0.1 Å以内。",
+      "what": "OpenAI与Ligo Biosciences发布CryoAnalysisBench，含100项地图重建、原子建模、局部分辨率改进和端到端任务。GPT‑6.2 Astra在隔离容器中可自行编写处理代码；三个标准样本的校正半图分辨率距数据库结果0.1 Å以内，超过80%的复合物主链与沉积结构高度接近（Cα lDDT≥0.85）。",
+      "why": "这不是通用问答分数，而是带原始数据、中间决策、代码执行和专家结构对照的科研工作流评测，显示Agent开始覆盖高成本分析链。",
+      "practice": "科研团队可先把Agent用于可独立复核的重建、参数搜索和中间结果检查；部署时保留容器、代码、轨迹和专家结构对照，尤其复核早期粒子选择与对称性决策。",
+      "evidence": "厂商与合作方发布的基准/预印本；100项任务，隔离容器评测。",
+      "confidence": "中",
+      "confidence_reason": "任务和量化结果具体，但数据与结论来自开发方，独立复现尚有限。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-nemotron-open-data",
+      "domain": "AI",
+      "title": "The Open Data Behind Nemotron Models",
+      "short_title": "Nemotron公开72个训练数据集及训练阶段映射",
+      "priority": "值得了解",
+      "one_liner": "NVIDIA披露Nemotron 3/3.5系列关联的72个公开数据集，并将预训练、SFT和RL数据映射到具体模型。",
+      "what": "NVIDIA与Hugging Face汇总Nemotron 3和3.5的数据开放情况：7个模型对应72个公开数据集；3 Ultra约20万亿token，其中Nemotron-CC占9.1万亿；其7个公开RL混合包含约33.8万条提示。数据卡标注生成模型、训练阶段和所服务模型。",
+      "why": "开放权重无法回答模型为何形成某种能力；训练数据与配方映射使复现、审计和二次训练更接近可执行。",
+      "practice": "评估开放模型时，把训练数据可访问性、许可证、合成数据生成器、过滤规则和模型—数据映射列为独立采购指标。",
+      "evidence": "NVIDIA/Hugging Face官方技术文章与数据卡汇总；包含外部开放度评价。",
+      "confidence": "中",
+      "confidence_reason": "公开资产可直接检查，但数据仅是完整训练混合的一部分。",
+      "source": {
+        "label": "Hugging Face / NVIDIA",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261211-google-ultra-agents",
+      "domain": "AI",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "short_title": "Gemini 4开始通过个人订阅接入第三方编码Agent",
+      "priority": "快讯",
+      "one_liner": "Google开放30天试点，Ultra个人订阅可在Amp、OpenCode、Pi等7类第三方工具调用Gemini 4，并提供独立月度额度。",
+      "what": "Google宣布至2027年1月9日的试点：个人Ultra订阅可在Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode和Pi中使用Gemini 4 Neon、Carbon、Hydrogen及3.5 Flash-Lite；额度与Antigravity、Gemini应用和AI Studio分开。",
+      "why": "模型访问正从单一厂商IDE转向可替换Harness，团队可在相同工作流中比较模型；同时权限范围明确为推理调用，不包含Gmail、Drive或API密钥访问。",
+      "practice": "个人试验可用统一仓库任务比较模型在成本、完成率和回滚率上的差异；商业代码或组织账号仍应走正式API与权限管理。",
+      "evidence": "Google官方产品公告；限时试点，实际效果未由独立测试验证。",
+      "confidence": "高",
+      "confidence_reason": "发布范围、模型、权限和结束日期均由官方明确；性能效果不在本条判断内。",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "可穿戴项目的质量控制应从“设备准不准”扩展为整季有效数据率。智能护齿研究中62%的设备失效和27%的场次缺失，足以改变暴露估计；今后的设备评估必须把耐用性、佩戴依从、替换服务和动态耦合一起验收。",
+    "训练处方的标签不等于增量效果。VBT主要减少训练量，BFR主要在低机械负荷下保留形态刺激，PAPE方案甚至可能先产生疲劳；每种工具都应绑定明确目标结局和组内验证。",
+    "科研Agent已经能进入高专业门槛任务，但可靠部署的关键仍是可审查的中间结果。冷冻电镜案例最值得借鉴的不是单一分数，而是隔离容器、代码轨迹、专家结构对照和对早期错误决策的复核。"
+  ],
+  "trends_url": "data/trends/2026-12-11.json"
+}

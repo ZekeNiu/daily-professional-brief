@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "title": "社媒热点",
+  "observed_at": "2026-12-11T07:52:14+08:00",
+  "summary": {
+    "total": 7,
+    "counts": {
+      "运动科学": 3,
+      "运动健康": 0,
+      "AI": 4
+    },
+    "signal": "今天最值得保留的讨论是：从ACL预防、飞轮康复到本地数据工具和仓库安全，真正能落地的内容都在把抽象原则转成可检查的任务、配置和记录。"
+  },
+  "navigation": {
+    "prev": "2026-12-09",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：预防、康复和力量—速度解释都应落到具体任务与阶段，不把单一练习或图形当成完整方案。",
+    "运动健康": "",
+    "AI": "本板块重点：本地数据应用、开放训练数据和安全事件复盘都强调可检查性；工具价值来自可追踪的配置、迁移与权限，而不是演示速度。"
+  },
+  "items": [
+    {
+      "id": "s-20261211-acl-prevention-missing-piece",
+      "domain": "运动科学",
+      "title": "ACL Injury Prevention: The Missing Piece",
+      "short_title": "ACL预防需要把动作质量嵌入真实决策任务",
+      "priority": "重点关注",
+      "one_liner": "Science for Sport把ACL预防缺口指向反应、视觉和疲劳条件下的动作控制，而不只是预设跳落练习。",
+      "what": "文章讨论传统神经肌肉训练与比赛环境之间的转移缺口：比赛中的减速和变向常发生在反应、视觉搜索和时间压力下，动作质量需要在这些条件下重新验证。",
+      "why": "无干扰的预设动作达标并不保证比赛情境中的控制保持，尤其当注意资源被专项任务占用时。",
+      "practice": "在基础力量与技术稳定后，逐步加入方向线索、球任务、对手和疲劳条件，并记录任务成功率与膝/髋控制，而不是只增加动作复杂度。",
+      "evidence": "专业教育文章与证据解读；不是新随机试验。",
+      "confidence": "低",
+      "confidence_reason": "方向与生态效度原则一致，但文章本身未提供新的干预比较。",
+      "source": {
+        "label": "Science for Sport",
+        "url": "https://www.scienceforsport.com/acl-injury-prevention-the-missing-piece"
+      },
+      "limit": "",
+      "author": "Science for Sport",
+      "platform": "专业网站",
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": "s-20261211-flywheel-rehab",
+      "domain": "运动科学",
+      "title": "Motorized Flywheel Training for Lower Extremity Rehab and Return to Play",
+      "short_title": "电动飞轮用于康复—表现阶段的离心负荷递进",
+      "priority": "值得了解",
+      "one_liner": "文章把飞轮定位为重返运动阶段的可调离心刺激工具，重点是阶段化负荷而不是器械本身。",
+      "what": "SimpliFaster讨论电动飞轮在下肢康复和重返表现中的应用，包括惯性、离心超负荷、动作速度和阶段进阶的组织方式。",
+      "why": "飞轮可在有限外部负重下提供高离心需求，但不同阶段需要不同动作选择和暴露，不能把高离心刺激直接等同于康复优势。",
+      "practice": "先从稳定、可控的双侧任务建立耐受，再进入单侧、制动和专项方向；同时跟踪疼痛反应、次日症状、输出和动作质量。",
+      "evidence": "行业实践文章；基于方法与案例，不是独立设备验证。",
+      "confidence": "低",
+      "confidence_reason": "提供具体编排思路，但缺少同方案的前瞻比较数据。",
+      "source": {
+        "label": "SimpliFaster",
+        "url": "https://simplifaster.com/articles/motorized-flywheel-training-for-lower-extremity-rehab-and-return-to-play"
+      },
+      "limit": "",
+      "author": "SimpliFaster",
+      "platform": "专业网站",
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": "s-20261211-force-velocity-explainer",
+      "domain": "运动科学",
+      "title": "Força x Velocidade: Qual é a diferença?",
+      "short_title": "力量—速度图应服务于训练问题而非替代测试",
+      "priority": "快讯",
+      "one_liner": "文章重新区分力、速度、功率及其曲线含义，强调读图前先明确动作与负荷条件。",
+      "what": "SimpliFaster以实践语言解释力量—速度关系及不同负荷下的输出变化，提醒同一运动员在不同动作和测试协议下会得到不同曲线。",
+      "why": "力量—速度分析最常见的问题不是计算，而是把不同动作、设备或负荷条件下的结果当成同一能力。",
+      "practice": "建立档案时固定动作、设备、采样与负荷范围；训练调整优先依据可重复的分段输出，而不是只看一个“缺力量/缺速度”标签。",
+      "evidence": "专业解释文章；方法教育内容。",
+      "confidence": "低",
+      "confidence_reason": "符合测量原理，但未提供新的验证数据。",
+      "source": {
+        "label": "SimpliFaster",
+        "url": "https://simplifaster.com/articles/forca-x-velocidade-qual-e-a-diferenca"
+      },
+      "limit": "",
+      "author": "SimpliFaster",
+      "platform": "专业网站",
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": "s-20261211-sqlite-migrations",
+      "domain": "AI",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database",
+      "short_title": "sqlite-utils把数据库变更变成可重复迁移",
+      "priority": "重点关注",
+      "one_liner": "Simon Willison展示用迁移记录管理SQLite结构变化，使Agent生成的数据应用可以重放、检查和回滚。",
+      "what": "文章介绍sqlite-utils迁移机制，用有序迁移记录重复应用表结构与数据变更，并配合命令行工具维护SQLite项目。",
+      "why": "Agent快速生成数据库应用时，最容易丢失的是结构变更历史；可重放迁移让原型具备协作、审查和部署基础。",
+      "practice": "把每次字段、索引和约束变化写成迁移并纳入版本控制；在自动化报告或运动员数据库中，禁止直接手改生产库结构。",
+      "evidence": "开源工具作者的技术演示与可运行实现。",
+      "confidence": "高",
+      "confidence_reason": "功能可直接复现，判断限于工作流价值。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "技术博客",
+      "published_date": "2026-12-10"
+    },
+    {
+      "id": "s-20261211-nemotron-data",
+      "domain": "AI",
+      "title": "The Open Data Behind Nemotron Models",
+      "short_title": "Nemotron把公开数据映射到具体训练阶段",
+      "priority": "值得了解",
+      "one_liner": "72个公开数据集被映射到预训练、SFT和RL阶段，开放模型比较开始从权重扩展到数据谱系。",
+      "what": "NVIDIA与Hugging Face梳理Nemotron 3/3.5系列的公开训练数据、合成数据生成与过滤流程，并标注各数据集服务的模型和训练阶段。",
+      "why": "数据谱系决定模型能力、偏差和可复现性，是开放权重之外真正影响二次训练的基础资产。",
+      "practice": "选择开源基座时记录数据许可、生成模型、过滤规则和训练阶段；需要领域微调时优先复用已公开且可追踪的数据配方。",
+      "evidence": "官方技术文章与公开数据卡。",
+      "confidence": "中",
+      "confidence_reason": "资产可核查，但公开数据不是完整训练混合。",
+      "source": {
+        "label": "Hugging Face / NVIDIA",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+      },
+      "limit": "",
+      "author": "NVIDIA / Hugging Face",
+      "platform": "技术博客",
+      "published_date": "2026-12-10"
+    },
+    {
+      "id": "s-20261211-github-incident-update",
+      "domain": "AI",
+      "title": "Update on the May 2026 GitHub security incident",
+      "short_title": "GitHub复盘安全事件与后续控制",
+      "priority": "值得了解",
+      "one_liner": "GitHub公开更新五月安全事件，提醒Agent开发链的凭据、仓库权限和审计记录必须作为默认控制。",
+      "what": "GitHub发布安全事件后续说明，聚焦调查、影响范围与改进措施。该内容对使用自动化编码Agent的团队更重要，因为Agent通常持有仓库、CI和云端凭据。",
+      "why": "编码Agent扩大了凭据使用面；没有最小权限、短期令牌和可追踪审计时，自动化会放大一次配置错误的影响。",
+      "practice": "检查机器人令牌范围、分支保护、secret scanning、push protection和CI审计；将长期个人令牌替换为短期、任务限定的凭据。",
+      "evidence": "GitHub官方安全事件更新；本条报道发布事实与控制启发。",
+      "confidence": "高",
+      "confidence_reason": "事件更新来自平台官方；具体组织风险仍需按自身权限结构检查。",
+      "source": {
+        "label": "GitHub",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident"
+      },
+      "limit": "",
+      "author": "GitHub Security",
+      "platform": "官方博客",
+      "published_date": "2026-12-10"
+    },
+    {
+      "id": "s-20261211-local-llm-datasette",
+      "domain": "AI",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps",
+      "short_title": "Datasette把本地模型接入数据分析应用",
+      "priority": "值得了解",
+      "one_liner": "本地Qwen可在Datasette内分析SQLite数据并生成定制应用，把隐私、查询和界面放在同一可审查流程。",
+      "what": "Simon Willison演示通过本地llama-server把Qwen接入Datasette，直接面向SQLite数据执行分析并构建自定义应用。",
+      "why": "对运动员数据和内部测试库，本地模型减少上传暴露，并让查询、SQL、生成页面和数据源保持可追踪。",
+      "practice": "可先在脱敏测试库中验证SQL正确率、权限和性能，再用于报告草稿或探索分析；所有写操作默认关闭或进入审查队列。",
+      "evidence": "开源作者技术演示；可运行工具链。",
+      "confidence": "中",
+      "confidence_reason": "实现可复现，但模型分析准确率取决于任务与本地硬件。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "技术博客",
+      "published_date": "2026-12-09"
+    }
+  ],
+  "professional_judgment": [
+    "社媒实践内容的共同价值是把抽象原则落到可检查对象：ACL预防看反应任务，飞轮看阶段负荷，数据库看迁移记录，Agent安全看令牌和审计。",
+    "对运动科学内容，文章或案例只能作为方案线索；是否进入正式处方仍应回到人群、阶段、剂量与可重复结果。",
+    "对AI工具，优先保留本地运行、版本控制、迁移、权限和数据谱系这些能降低复核成本的能力。"
+  ],
+  "trends_url": "data/social/trends/2026-12-11.json"
+}
