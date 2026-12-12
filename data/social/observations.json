@@ -16301,6 +16301,20 @@
       "last_seen": "2026-12-11T12:01:48.244346+00:00"
     },
     {
+      "id": "manual-bjsm-20261211-hijab-sport",
+      "title": "Wearing the Hijab in sport – the what and the why: Understanding more about the Hijab to maximise sporting participation for all",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/11/wearing-the-hijab-in-sport-the-what-and-the-why-understanding-more-about-the-hijab-to-maximise-sporting-participation-for-all",
+      "date": "2026-12-11",
+      "domain": "运动健康",
+      "topic_id": "health-other",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-12T22:06:00+08:00",
+      "last_seen": "2026-12-12T22:06:00+08:00"
+    },
+    {
       "id": "manual-github-20261210-security-incident",
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
@@ -16329,6 +16343,34 @@
       "last_seen": "2026-12-11T07:52:14+08:00"
     },
     {
+      "id": "manual-huggingface-20261211-swarms",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11",
+      "domain": "AI",
+      "topic_id": "ai-other",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-12T22:06:00+08:00",
+      "last_seen": "2026-12-12T22:06:00+08:00"
+    },
+    {
+      "id": "manual-openai-20261211-mozilla-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11",
+      "domain": "AI",
+      "topic_id": "ai-model",
+      "sources": [
+        "OpenAI / Mozilla"
+      ],
+      "platform": "客户案例",
+      "first_seen": "2026-12-12T22:06:00+08:00",
+      "last_seen": "2026-12-12T22:06:00+08:00"
+    },
+    {
       "id": "manual-simon-20261210-sqlite-migrations",
       "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database",
       "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
@@ -16341,6 +16383,34 @@
       "platform": "博客",
       "first_seen": "2026-12-11T07:52:14+08:00",
       "last_seen": "2026-12-11T07:52:14+08:00"
+    },
+    {
+      "id": "manual-artificialanalysis-20261211-gpt63",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "date": "2026-12-12",
+      "domain": "AI",
+      "topic_id": "ai-model",
+      "sources": [
+        "Artificial Analysis"
+      ],
+      "platform": "独立评测",
+      "first_seen": "2026-12-12T22:06:00+08:00",
+      "last_seen": "2026-12-12T22:06:00+08:00"
+    },
+    {
+      "id": "manual-openai-20261211-gpt63",
+      "title": "Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-12",
+      "domain": "AI",
+      "topic_id": "ai-model",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-12T22:06:00+08:00",
+      "last_seen": "2026-12-12T22:06:00+08:00"
     }
   ]
 }
