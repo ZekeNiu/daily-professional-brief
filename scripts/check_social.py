@@ -73,3 +73,22 @@ for folder in ['data', 'data/social']:
         assert len(row['summary_refs']) >= 2
         assert row['summary'] and row['confidence_reason']
 print('PASS: current AI topic provenance, input freshness and source-linked summaries')
+
+# New publications must use the bounded incremental workflow, without retroactive
+# changes to historical files. Independently check the reported review dimensions.
+for folder, channel in [('data','journal'),('data/social','social')]:
+    pointer=json.loads((root/folder/'latest.json').read_text())
+    date=pointer['latest']
+    if date < '2026-12-13':
+        continue
+    analysis=json.loads((root/'data/topic-analysis'/f'{date}.json').read_text())
+    review=analysis.get('review',{})
+    assert review.get('method')=='persistent-delta-v3', 'Missing persistent delta review; run prepare workflow'
+    stat=review.get('channels',{}).get(channel,{})
+    part=analysis['channels'][channel]
+    n=sum(len(t['item_ids']) for t in part['topics'])+len(part['unassigned_ids'])
+    assert stat.get('input_records')==n and isinstance(stat.get('delta_records'),int) and 0<=stat['delta_records']<=n
+    assert stat.get('mode') in ('incremental','recovery')
+    if stat['mode']=='incremental':
+        assert 0<=stat['new']<=6 and 0<=stat['revised']<=18 and stat['new']<=stat['revised']
+print('PASS: incremental review provenance for new editions')

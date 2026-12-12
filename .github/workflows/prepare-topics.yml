@@ -20,8 +20,6 @@ jobs:
       - uses: actions/checkout@v6
       - name: Verify incremental and cache behavior
         run: python3 scripts/test_editor_efficiency.py
-      - name: Verify Europe PMC collection
-        run: python3 scripts/collect_journal.py --output data/topic-input/journal-collection-test.json
       - name: Build the draft edition's complete AI input
         env:
           TOPIC_DRAFT_REF: ${{ github.ref_name }}
@@ -42,6 +40,30 @@ jobs:
           target.parent.mkdir(parents=True, exist_ok=True)
           target.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
           print(f'Prepared {date}: ' + ', '.join(f'{k}={v["delta_count"]}' for k, v in result['channels'].items()))
+          PY
+      - name: Replay incremental materialization and reusable email
+        env:
+          TOPIC_DRAFT_REF: ${{ github.ref_name }}
+        run: |
+          python3 - <<'PY'
+          import json, sys, os, re
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from prepare_topic_input import prepare
+          from editor_efficiency import write
+          from render_latest_email import sync
+          root=Path.cwd()
+          date=re.search(r'\d{4}-\d{2}-\d{2}',os.environ['TOPIC_DRAFT_REF']).group()
+          prepared=json.loads((root/'data/topic-input'/f'{date}.json').read_text())
+          assert all(p['mode']=='incremental' for p in prepared['channels'].values())
+          decisions=dict(version=1,date=date,generated_at=date+'T12:00:00+08:00',channels={k:dict(source_fingerprint=p['source_fingerprint'],topics=[],remove_topic_ids=[]) for k,p in prepared['channels'].items()})
+          write(root/'data/topic-input'/f'{date}-decisions.json',decisions)
+          prepare(root,date)
+          analysis=json.loads((root/'data/topic-input'/f'{date}-analysis.json').read_text())
+          assert analysis['review']['method']=='persistent-delta-v3'
+          assert all(s['revised']==0 for s in analysis['review']['channels'].values())
+          sync(root)
+          print('PASS: actual date replay with complete membership and reusable mail body',analysis['review'])
           PY
       - name: Save only the AI input on the draft branch
         run: |

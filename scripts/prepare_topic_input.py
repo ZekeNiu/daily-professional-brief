@@ -63,7 +63,7 @@ def materialize(root, date, prepared, decisions, baselines):
     if dt.datetime.fromisoformat(generated.replace('Z','+00:00')).tzinfo is None:
         raise ValueError('Timezone required')
     analysis = dict(version=1,date=date,generated_at=generated,generated_by='ChatGPT',channels={},
-                    review={'last_full_date':prepared['last_full_date'],'method':'persistent-delta-v3'})
+                    review={'last_full_date':prepared['last_full_date'],'method':'persistent-delta-v3','channels':{}})
     for channel, folder in CHANNELS:
         part=prepared['channels'][channel]
         decision=decisions['channels'][channel]
@@ -91,6 +91,7 @@ def materialize(root, date, prepared, decisions, baselines):
             raise ValueError('At most two genuinely new or revived topics per domain per daily increment; retain existing valid topics')
         if part['mode'] == 'incremental' and len(replacements)>18:
             raise ValueError('Daily trend revision budget exceeded (18 per channel)')
+        analysis['review']['channels'][channel]=dict(mode=part['mode'],input_records=part['total_records'],delta_records=part['delta_count'],inherited=len(baselines[channel]),revised=len(replacements),new=sum(new_by_domain.values()),removed=len(drop))
         topics=list(retained.values())
         assigned=[i for t in topics for i in t['item_ids']]
         if len(assigned)!=len(set(assigned)) or not set(assigned)<=ids:

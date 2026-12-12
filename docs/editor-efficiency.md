@@ -20,3 +20,6 @@
 4. 写入同一草稿 data/topic-input/DATE-decisions.json，{"version":1,"date":"DATE","generated_at":"真实含时区时间","channels":{"journal":{"source_fingerprint":"复制","topics":[],"remove_topic_ids":[]},"social":{"source_fingerprint":"复制","topics":[],"remove_topic_ids":[]}}}。topics元素仍采用原id/domain/label/summary/confidence/confidence_reason/item_ids/summary_refs结构；增量只给新增/完整替换及删除，迁移需同时调整旧组。必须定向读取涉及的旧组、成员和引用，不凭标题编造事实。不要生成全量未归组ID。第二次Prepare生成DATE-analysis.json和两种邮件HTML；程序计算未归组，并调用原生产验证器。失败只修具体原因一次，不转为人工全量拼装。
 5. 用工具代码直接读取生成的analysis，连同当日两栏、核查元数据、review-state一次提交最新main，保留并发修改。不能复制草稿数据目录或手工改写latest/archive/trends。检查Pages成功及两栏日期、指纹、链接；只输出状态，不打印全量文件。真实编辑截止时间不得晚于实际运行时刻。
 6. 用草稿 DATE-email.html（网站发布成功）或 DATE-email-no-site.html（失败）直接通过工具代码传入Gmail，主题日期检查幂等。邮件从同一数据渲染，不再创作。草稿缺失时只重建邮件，不重跑资讯任务。ChatGPT仅推送主要结论、条数、链接及真实异常，避免再输出完整简报。报告本次各阶段候选数、核验数、检索轮次、delta数、继承/修订组数、重试次数和邮件/发布状态（能确认才报告）。
+
+## 邮件断点恢复
+Pages 校验后同时生成 data/social/editor/email-latest.json 和两版 email-latest.html / email-latest-no-site.html。若日期匹配，可直接读取对应正文发送，不必恢复草稿或重新生成简报。必须按实际部署状态选版本。历史日期只定向渲染对应双栏。
