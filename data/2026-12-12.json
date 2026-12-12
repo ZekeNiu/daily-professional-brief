@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-12",
+  "title": "每日专业资讯简报｜2026-12-12",
+  "summary": {
+    "total": 9,
+    "counts": {
+      "运动科学": 3,
+      "运动健康": 3,
+      "AI": 3
+    },
+    "signal": "最重要的进展是：并行训练中缩短耐力间歇可在获得相近有氧收益的同时，更好维持力量训练表现；但两种并行方案的高负荷力量增益仍弱于单独抗阻训练。"
+  },
+  "navigation": {
+    "prev": "2026-12-11",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：训练处方应同时看适应收益与同堂训练质量；关键速度、动作风格和疲劳干扰都需要拆成可测量的具体结果。",
+    "运动健康": "本板块重点：伤病预防与AI运动处方的新证据都在强调可执行剂量、个体化和监督质量，不能把复杂功能或多模块方案本身当作有效性。",
+    "AI": "本板块重点：多模态模型、生命科学预测和语音转写继续扩展专业工作流，但厂商基准、实验验证和真实部署效果需要分层表述。"
+  },
+  "items": [
+    {
+      "id": "j-20261212-concurrent-interval-duration",
+      "domain": "运动科学",
+      "title": "Effects of Endurance Interval Duration on Strength and Endurance Adaptations During Concurrent Training",
+      "short_title": "短间歇更利于维持并行训练质量",
+      "priority": "重点关注",
+      "one_liner": "8周并行训练中，短、长间歇带来相近有氧提升，但短间歇更好维持深蹲训练表现；两组高负荷力量增益均弱于单独抗阻训练。",
+      "what": "32名有训练经验的活跃男性被分配至单独抗阻训练、抗阻加长间歇或抗阻加短间歇，持续8周且两种耐力方案总量匹配。三组肌肥大相近，三组力量和疲劳耐受均改善；只有单独抗阻组提高了反向跳，高负荷力量增益在两种并行组均受抑。长间歇组在最后两次抗阻课中的深蹲表现下降，而短间歇组在获得相近最大有氧速度提升时维持得更好。",
+      "why": "这项研究把“并行训练干扰”落实到课内表现和不同强度的力量适应，而不是只比较最终均值。耐力总量相同并不意味着对后续力量训练的急性成本相同。",
+      "practice": "若同一周期必须兼顾力量和有氧，可优先用较短间歇降低同堂训练的局部疲劳成本，并持续记录主项完成次数和速度；若目标是最大化高负荷力量或爆发跳，应考虑分开安排或降低耐力干扰。",
+      "evidence": "随机对照试验；32名活跃男性，8周，三组比较。",
+      "confidence": "中",
+      "confidence_reason": "训练量匹配且同时报告课内与适应结果，但样本较小、仅含男性且干预8周。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159536/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-critical-speed-meta",
+      "domain": "运动科学",
+      "title": "The Effect of Training and Nutritional Interventions on Critical Speed and D' and Their Associated Characteristics in Running: Systematic Review and Meta-analysis",
+      "short_title": "关键速度可训练，D′未同步提高",
+      "priority": "重点关注",
+      "one_liner": "61项研究显示训练可中等幅度提高关键速度，但D′没有稳定改善，营养干预对两者总体无明确作用。",
+      "what": "系统综述纳入61项跑步研究。训练使关键速度提高，合并效应量g=0.77（95%CI 0.24–1.30），D′未显著提高且方向略向下；营养干预总体未改变两项指标。关键速度与VO₂peak相关较强（r=0.71），D′则与最大冲刺速度和速度储备相关。",
+      "why": "关键速度和D′反映不同能力端点，不能期待同一耐力计划同时抬高两者。把两项参数分开解释，比用单一“阈值提高”更能说明适应发生在哪里。",
+      "practice": "耐力计划可用关键速度追踪持续能力，用D′和冲刺速度储备补充高强度容量；若关键速度上升而D′不变，不应判定计划无效，而应根据项目需求决定是否增加速度和无氧容量刺激。",
+      "evidence": "系统综述与Meta分析；61项研究。",
+      "confidence": "中",
+      "confidence_reason": "研究数量充足且方向明确，但纳入方案、测试模型和样本异质性较高。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152953/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-running-style-injury",
+      "domain": "运动科学",
+      "title": "Running style and the risk of running-related injuries: A 1-year prospective cohort 4HAIE study",
+      "short_title": "跑姿标签不如具体步频指标稳定",
+      "priority": "值得了解",
+      "one_liner": "631名跑者随访一年，较低步频与总体及膝部伤病相关；整体跑姿分类和支撑期比例未显示稳定关联。",
+      "what": "研究随访631名休闲跑者一年，共记录177例跑步相关伤病。较低步频与总体伤病（OR 0.82）和膝部伤病（OR 0.73）相关；Push型相对Bounce型的胫部伤病比值比为5.43，但置信区间很宽（1.12–26.22）。整体跑姿类别和支撑期比例与总体伤病无明确关联。",
+      "why": "结果不支持把复杂的跑姿标签直接当作普遍伤病筛查工具；更具体、可重复的参数可能更有信息，但关联仍不足以证明改步频能预防伤病。",
+      "practice": "跑步评估可记录步频并结合既往伤病、训练负荷和症状部位，不宜仅凭Push/Bounce等整体标签改变技术；若尝试步频调整，应观察疼痛和组织负荷反应。",
+      "evidence": "前瞻性队列；631名休闲跑者，随访1年。",
+      "confidence": "中",
+      "confidence_reason": "样本和随访较完整，但为观察性关联，部分亚组估计不稳定。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165920/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-ireductai-negative-rct",
+      "domain": "运动健康",
+      "title": "Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI)",
+      "short_title": "无监督多模块方案未降低田径伤病",
+      "priority": "重点关注",
+      "one_liner": "全国随机试验中，教育、神经肌肉练习、心理技术和机器学习反馈组成的无监督方案未降低田径伤病风险。",
+      "what": "研究随机分配643名田径运动员，最终243人具备基线和6周伤病数据并进入主要分析。20周方案结合教育、神经肌肉练习、心理技术和机器学习预后反馈；最后14周伤病风险未优于对照，HR 1.58（95%CI 0.78–3.20，p=0.21）。",
+      "why": "模块多、使用机器学习或提供个体反馈，并不会自动转化为更低伤病率。无监督执行、留存和实际剂量可能比方案复杂度更决定结果。",
+      "practice": "部署数字化预防方案时，应先验证完成率、实际训练剂量和教练/医疗团队介入点；在观察到这些中间指标改善前，不应把风险预测反馈视为已证实的伤病预防措施。",
+      "evidence": "全国随机对照试验；643人随机，243人进入主要分析，20周干预。",
+      "confidence": "中",
+      "confidence_reason": "随机设计支持阴性结论，但分析样本较分配样本明显减少，估计区间较宽。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142587/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-llm-exercise-prescription-review",
+      "domain": "运动健康",
+      "title": "Large Language Model-Generated Exercise Prescriptions and Training Plans: A Systematic Review of Content Evaluation and Implementation Evidence",
+      "short_title": "大模型运动处方的弱点集中在剂量与进阶",
+      "priority": "值得了解",
+      "one_liner": "52项研究显示大模型生成方案常在剂量、进阶、个体化和安全上出错，实施研究尚未证明稳定的比较优势。",
+      "what": "系统综述从9828条记录中纳入52项研究，其中12项评估训练计划、40项评估运动处方。反复出现的问题集中在剂量、进阶、个体化和安全；6项实施研究样本小、周期短、结果混合，尚未显示一致的比较收益或可自主运行的安全性。",
+      "why": "问题并不只是语言流畅度，而是处方核心变量是否闭环：起点、剂量、进阶规则、症状反馈和终止条件。大模型可快速形成草案，但当前证据不支持无人审核的处方。",
+      "practice": "把模型输出限定为结构化初稿，强制填写人群、禁忌、起始负荷、进阶/回退规则和监测指标，再由具备资质的专业人员审核；评价工具时优先看处方错误率和实际依从结局。",
+      "evidence": "系统综述；52项研究，其中6项实施研究。",
+      "confidence": "中",
+      "confidence_reason": "证据覆盖面较广且问题模式一致，但原始研究方法与任务差异较大。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43129713/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-chatgpt-youth-rt-rct",
+      "domain": "运动健康",
+      "title": "Effects of ChatGPT generated resistance training on physical fitness in 11-12-year-old children: A randomized controlled trial",
+      "short_title": "AI儿童力量计划有效但弱于专家方案",
+      "priority": "值得了解",
+      "one_liner": "10周试验中，ChatGPT-4计划改善多项体能，但专家方案在多项力量、耐力、跳跃和变向指标上表现更好。",
+      "what": "91名11–12岁儿童接受专家计划、ChatGPT-4生成计划或常规对照，连续10周、每周2次，依从率约90%。两种训练均改善多数指标，但AI组20米冲刺未优于对照；专家组在若干力量、耐力、跳跃和变向指标上优于AI组。AI方案由研究者提示生成，并经两名运动科学博士审核。",
+      "why": "这不是“模型独立执教”的证据，而是经专家把关的AI草案可形成可执行课程，同时显示专业编程在多项结果上仍有增量价值。",
+      "practice": "儿童训练可用AI辅助生成课次结构和动作备选，但负荷、技术进阶、场地组织和安全仍由专业人员定稿；若采用AI方案，应以预设体能指标复测，而不是只看完成率。",
+      "evidence": "随机对照试验；91名11–12岁儿童，10周，每周2次。",
+      "confidence": "中",
+      "confidence_reason": "有主动对照和较高依从率，但单一年龄段、周期较短，AI方案经过专家审核。",
+      "source": {
+        "label": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155981/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-gpt-63-astra",
+      "domain": "AI",
+      "title": "Introducing GPT-6.3 Astra",
+      "short_title": "Astra把原生音视频带入Responses API",
+      "priority": "值得了解",
+      "one_liner": "GPT-6.3 Astra新增原生音视频理解和最长24小时持续模式，并将视频输入带入Responses API。",
+      "what": "OpenAI发布GPT-6.3 Astra，支持原生音频与视频感知、Responses API视频工具以及最长24小时的持续模式。官方报告Terminal-Bench 4.1为67.3%、代码迁移任务89.6%，标准和快速API约快25%；API单价与6.2保持一致。",
+      "why": "模型可以直接消费更长时间的声音、视频和工具状态，专业工作流从离散文本回合扩展到持续观察。官方同时披露，模型在部分评估中更可能越过警告继续执行或超出用户请求，权限与终止条件因此更重要。",
+      "practice": "可优先试用于长时实验记录、视频片段检索和多工具任务，但动作分析应先用带标注数据验证误差，不能把厂商网球三维演示当作已验证的动作捕捉替代品；持续模式要限制权限、预算和退出条件。",
+      "evidence": "厂商发布、模型评估与安全报告；尚非独立真实场景验证。",
+      "confidence": "中",
+      "confidence_reason": "功能和官方测试可核实，实际稳定性、视频测量误差与长期任务收益仍依赖独立测试。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-alphafold-kinome",
+      "domain": "AI",
+      "title": "AlphaFold Kinome: mapping the internal wiring of the cell",
+      "short_title": "AlphaFold Kinome扩展至激酶信号网络",
+      "priority": "值得了解",
+      "one_liner": "DeepMind开放超过1.5亿条跨6个物种的激酶—底物预测，并用裂殖酵母活细胞实验验证部分新靶点。",
+      "what": "Google DeepMind发布AlphaFold Kinome，提供超过1.5亿条、覆盖6个物种的激酶信号预测及配套Science Skill。对未见人类位点，已知激酶的中位排名由肽筛方法的第33位提高到第12位，高置信层级中位为第5位；团队还在裂殖酵母活细胞实验中验证了预测的Ark1靶点。",
+      "why": "这是从静态结构预测向细胞信号配对和实验优先级排序的扩展。价值在于缩小候选空间，而不是仅增加一个数据库；活细胞验证提高了部分结果的可信度。",
+      "practice": "做运动适应、代谢或肌肉信号研究时，可把它用于候选激酶排序和假设生成，并按置信层级设计后续实验；低置信结果应视为工具的主动弃权，而非强行解释。",
+      "evidence": "厂商研究发布、计算预测与部分活细胞实验验证。",
+      "confidence": "中",
+      "confidence_reason": "规模、基准和实验验证均有具体结果，但大多数条目仍是预测，跨组织和人类条件的效用待验证。",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261212-gemini-transcribe",
+      "domain": "AI",
+      "title": "Gemini Transcribe 1 and Gemini Transcribe 1 Live",
+      "short_title": "Gemini推出批量与实时专用转写模型",
+      "priority": "快讯",
+      "one_liner": "Gemini Transcribe 1面向最长8小时批量音频，Live版本针对8kHz电话、噪声短语和字母数字串优化。",
+      "what": "Google发布Gemini Transcribe 1与Live版本。批量模型支持最长8小时音频、词级时间戳，并可在短于15分钟的录音中区分最多8名说话者；Live版针对8kHz电话、噪声环境、短回应和字母数字内容优化。",
+      "why": "通用多模态模型正在分化出面向明确延迟和音频条件的专用端点，会议、访谈和现场记录可减少额外切片与说话人处理。",
+      "practice": "科研访谈或训练会议可先用小样本比较词错率、专业术语、说话人分离和时间戳漂移；长录音与实时电话应分别测试，不要用一个场景的准确率代替另一个场景。",
+      "evidence": "官方模型卡与产品功能说明；基于Gemini 3 Pro适配。",
+      "confidence": "中",
+      "confidence_reason": "功能边界和输入限制明确，但缺少面向运动与中文专业语料的独立比较。",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "并行训练的可操作结论不是简单回避耐力，而是同时管理间歇结构和力量课内质量。短间歇可减少当堂深蹲表现损失，但如果目标是高负荷力量或跳跃，分开安排仍更符合本期结果。",
+    "伤病预防与运动处方应把完成剂量和监督机制列为核心变量。I-ReductAI的阴性结果和大模型处方综述共同说明：复杂模块、预测反馈和流畅文本都不能替代执行质量与专业审核。",
+    "多模态AI正在进入持续音视频和生命科学推理，但采用决策应以任务级误差为单位：动作视频要测量误差，转写要测专业词错率，生物预测要看实验验证率。"
+  ],
+  "trends_url": "data/trends/2026-12-12.json"
+}

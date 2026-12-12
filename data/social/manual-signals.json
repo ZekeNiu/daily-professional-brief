@@ -2472,5 +2472,65 @@
     "observed_at": "2026-12-11T07:52:14+08:00",
     "date_verified": true,
     "platform": "博客"
+  },
+  {
+    "id": "manual-bjsm-20261211-hijab-sport",
+    "title": "Wearing the Hijab in sport – the what and the why: Understanding more about the Hijab to maximise sporting participation for all",
+    "url": "https://blogs.bmj.com/bjsm/2026/12/11/wearing-the-hijab-in-sport-the-what-and-the-why-understanding-more-about-the-hijab-to-maximise-sporting-participation-for-all",
+    "domain": "运动健康",
+    "source_author": "BJSM Blog",
+    "author_id": "bjsm-blog",
+    "published_at": "2026-12-11T13:22:59+00:00",
+    "observed_at": "2026-12-12T22:06:00+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-artificialanalysis-20261211-gpt63",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "domain": "AI",
+    "source_author": "Artificial Analysis",
+    "author_id": "artificial-analysis",
+    "published_at": "2026-12-11T21:12:51+00:00",
+    "observed_at": "2026-12-12T22:06:00+08:00",
+    "date_verified": true,
+    "platform": "独立评测"
+  },
+  {
+    "id": "manual-openai-20261211-gpt63",
+    "title": "Introducing GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "domain": "AI",
+    "source_author": "OpenAI",
+    "author_id": "openai",
+    "published_at": "2026-12-11T19:00:00+00:00",
+    "observed_at": "2026-12-12T22:06:00+08:00",
+    "date_verified": true,
+    "platform": "公开发布"
+  },
+  {
+    "id": "manual-huggingface-20261211-swarms",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "domain": "AI",
+    "source_author": "Hugging Face",
+    "author_id": "huggingface",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "observed_at": "2026-12-12T22:06:00+08:00",
+    "date_verified": true,
+    "platform": "博客"
+  },
+  {
+    "id": "manual-openai-20261211-mozilla-security",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "domain": "AI",
+    "source_author": "OpenAI / Mozilla",
+    "author_id": "openai",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "observed_at": "2026-12-12T22:06:00+08:00",
+    "date_verified": true,
+    "platform": "客户案例"
   }
 ]
