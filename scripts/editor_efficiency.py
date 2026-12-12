@@ -2,6 +2,7 @@
 from __future__ import annotations
 import datetime as dt
 import html
+import hashlib
 import json
 import re
 from urllib.parse import urlsplit
@@ -31,6 +32,21 @@ def identities(url, extra=''):
     dois = [m.rstrip('.,;。').removesuffix('/full').removesuffix('/abstract').lower() for m in DOI.findall(text)]
     return sorted(set(['doi:' + m for m in dois] + ['pmid:' + m for m in PMID.findall(text)] +
                       ['arxiv:' + m for m in ARXIV.findall(text)]))
+
+
+def candidate_version(item):
+    values=[canonical(item.get('url','')),item.get('title'),item.get('published_at'),item.get('date_kind'),sorted(item.get('dois',[]))]
+    return hashlib.sha256(json.dumps(values,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()[:20]
+
+
+def reviewed_state(item, ledger, anchor):
+    entry=ledger.get(canonical(item.get('url','')), {})
+    if entry.get('version') != candidate_version(item) or entry.get('status') not in ('not_selected','defer','reported'):
+        return False
+    try:
+        return dt.date.fromisoformat(entry['reviewed_on']) <= anchor < dt.date.fromisoformat(entry['revisit_on'])
+    except (KeyError,ValueError,TypeError):
+        return False
 
 
 def build_editor_inputs(root):
@@ -69,14 +85,17 @@ def build_editor_inputs(root):
     fields = ['id','title','url','published_at','date_kind','date_verified','source_author','observed_authors','platform','language','dois','previous_briefs']
     all_candidates = collection.get('candidates', [])
     checks = read(root / 'data/social/publication-checks.json', {}) or {}
+    ledger = read(out / 'review-state.json', {}) or {}
+    queue_stats={}
     for domain, name in [('运动科学','sport'),('运动健康','health'),('AI','ai')]:
-        new, prior, excluded = [], [], []
+        new, prior, excluded, reviewed = [], [], [], []
         for item in all_candidates:
             if item.get('domain') != domain:
                 continue
             url = item.get('url', '')
             checked = checks.get(url) or checks.get(canonical(url)) or {}
             row = {k: item[k] for k in fields if k in item}
+            row['review_version']=candidate_version(item)
             dates_seen = set(item.get('previous_briefs', [])) | by_url.get(canonical(url), set())
             ids = identities(url, ' '.join(item.get('dois', [])))
             for ident in ids:
@@ -89,14 +108,34 @@ def build_editor_inputs(root):
                 excluded.append({'id': row.get('id'), 'title': row.get('title'), 'url': url, 'basis': checked.get('basis')})
             elif dates_seen:
                 prior.append(row)
+            elif reviewed_state(item,ledger,anchor):
+                reviewed.append(row)
             else:
                 new.append(row)
-        write(out / (name + '.json'), dict(version=1, as_of=collection.get('as_of'), domain=domain,
-             new_candidates=new, previously_reported=prior, excluded=excluded))
+        # Keep complete candidates accessible, but the normal input is a short title queue.
+        # Round-robin by author avoids a prolific feed consuming the whole review budget.
+        groups={}
+        for item in sorted(new,key=lambda x:x.get('published_at',''),reverse=True):
+            groups.setdefault(item.get('source_author',''),[]).append(item)
+        ordered=[]
+        while groups:
+            for author in list(groups):
+                ordered.append(groups[author].pop(0))
+                if not groups[author]:
+                    del groups[author]
+        budget=24 if name=='ai' else 18
+        brief=lambda x: {k:x[k] for k in ('id','title','url','published_at','date_verified','source_author','review_version') if k in x}
+        write(out / (name + '-queue.json'),dict(version=2,as_of=collection.get('as_of'),domain=domain,
+             queue=[brief(x) for x in ordered[:budget]], deferred_count=max(0,len(ordered)-budget),
+             previously_reviewed_count=len(reviewed),previously_reported_count=len(prior)))
+        write(out / (name + '-deferred.json'),[brief(x) for x in ordered[budget:]])
+        queue_stats[name]=dict(queue=min(budget,len(ordered)),deferred=max(0,len(ordered)-budget),reviewed=len(reviewed),reported=len(prior))
+        write(out / (name + '.json'), dict(version=2, as_of=collection.get('as_of'), domain=domain,
+             new_candidates=new, previously_reported=prior, excluded=excluded, previously_reviewed=reviewed))
     write(out / 'status.json', dict(version=1, as_of=collection.get('as_of'), summary=collection.get('summary', {}),
         authors=[{k:a[k] for k in ('id','name','domain','status','feed_url','recent_item_ids') if k in a}
                  for a in collection.get('authors', [])], history_start=start, history_end=anchor.isoformat(),
-        candidate_count=len(all_candidates), history_count=len(records)))
+        candidate_count=len(all_candidates), history_count=len(records),queues=queue_stats))
 
 
 def esc(v):
@@ -139,7 +178,7 @@ def render_email(root, date, site_links=True, analysis=None):
             topics = analysis.get('channels', {}).get(channel, {}).get('topics', [])
             if topics:
                 parts.append('<h3 style="color:#23664e">近期讨论脉络</h3>')
-                for t in topics:
+                for t in sorted(topics,key=lambda t:len(t.get('item_ids',[])),reverse=True)[:9]:
                     parts.append('<p><b>'+esc(t['label'])+'：</b>'+esc(t['summary'])+'（'+esc(t['confidence'])+'）</p>')
         for domain in DOMAINS:
             items = [i for i in edition['items'] if i['domain'] == domain]
