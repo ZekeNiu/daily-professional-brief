@@ -18,6 +18,10 @@ jobs:
     timeout-minutes: 4
     steps:
       - uses: actions/checkout@v6
+      - name: Verify incremental and cache behavior
+        run: python3 scripts/test_editor_efficiency.py
+      - name: Verify Europe PMC collection
+        run: python3 scripts/collect_journal.py --output data/topic-input/journal-collection-test.json
       - name: Build the draft edition's complete AI input
         env:
           TOPIC_DRAFT_REF: ${{ github.ref_name }}
@@ -37,7 +41,7 @@ jobs:
           target = Path('data/topic-input') / f'{date}.json'
           target.parent.mkdir(parents=True, exist_ok=True)
           target.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
-          print(f'Prepared {date}: ' + ', '.join(f'{k}={len(v["records"])}' for k, v in result['channels'].items()))
+          print(f'Prepared {date}: ' + ', '.join(f'{k}={v["delta_count"]}' for k, v in result['channels'].items()))
           PY
       - name: Save only the AI input on the draft branch
         run: |

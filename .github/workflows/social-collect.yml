@@ -25,6 +25,9 @@ jobs:
           if [ -f scripts/build_social.py ]; then
             python3 scripts/build_social.py
           fi
+      - name: Collect research metadata (Europe PMC)
+        if: always()
+        run: python3 scripts/collect_journal.py --output data/social/editor/journal-collection.json
       - name: Keep the collected source snapshot
         run: |
           git add data/social/
