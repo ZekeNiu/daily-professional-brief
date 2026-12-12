@@ -1,0 +1,120 @@
+{
+  "version": 3,
+  "date": "2026-12-12",
+  "channels": {
+    "journal": {
+      "start": "2026-11-13",
+      "end": "2026-12-12",
+      "source_fingerprint": "abdfe2079238055f81f99a95c047323959fd3b5e7d2b32a7b0290b92b31ba1e0",
+      "mode": "incremental",
+      "total_records": 260,
+      "delta_count": 9,
+      "historical_unassigned_count": 231,
+      "records": [],
+      "previous_topics": [
+        {
+          "id": "j-sport-measurement-construct-validity",
+          "domain": "运动科学",
+          "label": "现场测量的有效数据率",
+          "member_count": 3,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-sport-pape-individual-timing",
+          "domain": "运动科学",
+          "label": "急性激活窗口的个体校准",
+          "member_count": 2,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-sport-resistance-load-rules",
+          "domain": "运动科学",
+          "label": "力量训练工具的目标分工",
+          "member_count": 4,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-health-rehab-add-on-increment",
+          "domain": "运动健康",
+          "label": "附加技术的患者结局增量",
+          "member_count": 3,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-ai-scientific-retrieval-workflow",
+          "domain": "AI",
+          "label": "科研Agent进入可验证任务",
+          "member_count": 3,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-ai-agent-harness-systems",
+          "domain": "AI",
+          "label": "模型与Harness解耦调用",
+          "member_count": 3,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-ai-open-training-provenance",
+          "domain": "AI",
+          "label": "开放模型的数据谱系",
+          "member_count": 2,
+          "latest_date": "2026-12-11"
+        }
+      ],
+      "affected_topics": [],
+      "historical_columns": [
+        "id",
+        "domain",
+        "title"
+      ]
+    },
+    "social": {
+      "start": "2026-11-29",
+      "end": "2026-12-12",
+      "source_fingerprint": "21c992f9258443f96427970414f0999da2f576d22d1f60060146612e1352e35a",
+      "mode": "incremental",
+      "total_records": 269,
+      "delta_count": 33,
+      "historical_unassigned_count": 223,
+      "records": [],
+      "previous_topics": [
+        {
+          "id": "s-sport-fatigue-recovery-continuum",
+          "domain": "运动科学",
+          "label": "从康复到比赛负荷能力",
+          "member_count": 3,
+          "latest_date": "2026-12-10"
+        },
+        {
+          "id": "s-ai-local-browser-data-tools",
+          "domain": "AI",
+          "label": "本地数据应用可审查化",
+          "member_count": 4,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "s-ai-security-workflow",
+          "domain": "AI",
+          "label": "AI开发安全走向默认配置",
+          "member_count": 3,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "s-ai-open-model-provenance",
+          "domain": "AI",
+          "label": "开放模型的数据与配方透明度",
+          "member_count": 3,
+          "latest_date": "2026-12-11"
+        }
+      ],
+      "affected_topics": [],
+      "historical_columns": [
+        "id",
+        "domain",
+        "title"
+      ]
+    }
+  },
+  "last_full_date": null
+}
