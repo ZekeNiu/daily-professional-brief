@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "title": "每日专业资讯简报｜社媒热点｜2026-12-13",
+  "observed_at": "2026-12-13T08:00:35+08:00",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 1,
+      "AI": 4
+    },
+    "signal": "本期讨论的共同增量不是“更多工具”，而是把训练建模、康复不确定性、模型生态和Agent数据查询拆成可检查的具体工作流。"
+  },
+  "navigation": {
+    "prev": "2026-12-12",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：奥运备战模型必须围绕项目约束和可赢条件构建，不能只追逐单一功率指标。",
+    "运动健康": "本板块重点：临床人员自身受伤案例凸显了诊断不确定性下沟通、负荷试验和共同决策的价值。",
+    "AI": "本板块重点：模型迭代正在形成跨区域相互借鉴、工具编排和高风险基础设施优化三条并行实践线。"
+  },
+  "items": [
+    {
+      "id": "s-20261213-olympic-performance-model",
+      "domain": "运动科学",
+      "title": "Reverse-Engineering Olympic Performance: What It Takes to Win",
+      "short_title": "从夺牌条件反推训练系统",
+      "priority": "值得了解",
+      "one_liner": "美国场地自行车教练以空气动力学、临界功率和个体画像反推团体追逐备战，强调瓦特/CdA比瓦特/公斤更贴近项目问题。",
+      "what": "Training Science Podcast采访美国场地自行车男子耐力教练Jono Hailstone，讨论如何用比赛模型、空气动力学、临界功率和运动员画像规划LA 2028团体追逐，并把选材、训练和团队协作连接到同一性能模型。",
+      "why": "项目表现由约束共同决定。对场地自行车，绝对功率若没有结合阻力面积和编队角色，可能优化了容易测的指标，却没有优化比赛速度。",
+      "practice": "为项目建立一页式“获胜模型”：目标成绩、关键约束、可训练变量、测量误差和角色差异；每个测试必须能映射到模型中的一个决策，不能映射的指标降低采集优先级。",
+      "evidence": "专业播客访谈；68分钟，基于教练实践与项目建模经验，不是比较试验。",
+      "confidence": "中",
+      "confidence_reason": "节目说明和主题可核验，实践框架有明确用途，但具体效果属于专家经验。",
+      "source": {
+        "label": "Training Science Podcast",
+        "url": "https://www.buzzsprout.com/1917060/episodes/20256018-reverse-engineering-olympic-performance-what-it-takes-to-win-with-jono-hailstone-and-prof-paul-laursen"
+      },
+      "limit": "",
+      "author": "Paul Laursen、Martin Buchheit、Jono Hailstone",
+      "platform": "播客",
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": "s-20261213-clinician-pain-uncertainty",
+      "domain": "运动健康",
+      "title": "Managing Your Own Pain and Injury as a Clinician",
+      "short_title": "临床人员也会经历诊断不确定性",
+      "priority": "快讯",
+      "one_liner": "E3 Rehab以临床人员自身小腿症状为案例，讨论没有清晰诊断时如何解释不确定性并与患者沟通。",
+      "what": "E3 Rehab Podcast第282期由Chris Hughen与Payne Harrison回顾后者的小腿症状、诊断不清的康复过程，以及临床人员如何向患者谈自己的疼痛和伤病经历。节目时长54分钟。",
+      "why": "康复实践常要求在结构诊断尚未确定时继续管理症状和负荷。案例的价值在于呈现这种不确定性如何影响语言、预期和选择，而不是提供通用处方。",
+      "practice": "遇到诊断不确定的运动症状时，明确区分已排除的危险因素、当前可测试的功能、可接受负荷反应和复查触发点；把不确定性说清楚，比用未经证实的结构标签填空更有利于共同决策。",
+      "evidence": "专业播客案例访谈；个人康复经历与临床讨论，非研究证据。",
+      "confidence": "中",
+      "confidence_reason": "节目主题与发布日期由官方节目页核验；具体经验不代表一般疗效。",
+      "source": {
+        "label": "E3 Rehab Podcast",
+        "url": "https://e3rehab.libsyn.com/website/282-managing-your-own-pain-and-injury-as-a-clinician-w-payne-harrison"
+      },
+      "limit": "",
+      "author": "Chris Hughen、Payne Harrison",
+      "platform": "播客",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": "s-20261213-us-china-llm-crosspollination",
+      "domain": "AI",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "short_title": "中美模型路线正在交叉借鉴",
+      "priority": "值得了解",
+      "one_liner": "Sebastian Raschka梳理中美模型在架构、训练方法和开放实现上的相互借鉴，提醒模型竞争不是两条隔离技术路线。",
+      "what": "Raschka发布长文，按近期模型与论文梳理美国和中国团队如何吸收彼此的架构、训练技巧与开放实现。文章把多个模型演进放在同一技术谱系中，而不是只比较单次榜单。",
+      "why": "判断模型路线时，国别标签无法替代技术来源和复现条件。开放论文、权重和工程实现会快速跨团队扩散，使所谓独占优势常转化为下一轮共同基线。",
+      "practice": "做模型选型或研究综述时，记录关键方法的最早来源、开放程度、后续复现和实际部署成本；不要把模型品牌直接当作技术家族。",
+      "evidence": "研究者技术评论与文献梳理；文章观点，需回到其引用论文核验单项主张。",
+      "confidence": "中",
+      "confidence_reason": "作者具备模型实现与评述背景，讨论框架有价值；跨模型因果归属仍属于编辑性综合。",
+      "source": {
+        "label": "Ahead of AI",
+        "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+      },
+      "limit": "",
+      "author": "Sebastian Raschka",
+      "platform": "博客",
+      "published_date": "2026-12-12"
+    },
+    {
+      "id": "s-20261213-datasette-agent-graphql",
+      "domain": "AI",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent",
+      "short_title": "Datasette Agent开始组装GraphQL查询",
+      "priority": "值得了解",
+      "one_liner": "Simon Willison为Datasette增加GraphQL支持，并展示Agent如何组合查询，核心价值是让数据接口和代理步骤保持可检查。",
+      "what": "Willison发布Datasette Advent第11日更新，介绍datasette-graphql 3.2a0及Datasette Agent组装GraphQL查询的实践。该工作把结构化查询能力直接暴露给数据代理，而不是让代理只生成不可追踪的自然语言答案。",
+      "why": "Agent接入分析数据库时，查询语句本身是最重要的审计证据之一。GraphQL可限制字段与关系范围，并保留可重放的查询层。",
+      "practice": "在研究或业务数据Agent中，保留生成查询、参数、返回行数和错误；先用只读、字段白名单和结果上限部署，再评估是否允许更复杂联表或写操作。",
+      "evidence": "开发者项目日志与预发布版本说明；功能可用性由作者实现展示支持，未见独立性能评测。",
+      "confidence": "中",
+      "confidence_reason": "作者即项目维护者，发布事实可信；对复杂数据工作流的收益仍需实际项目验证。",
+      "source": {
+        "label": "Simon Willison’s Weblog",
+        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "博客",
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": "s-20261213-deepmind-grid-congestion",
+      "domain": "AI",
+      "title": "Easing power grid congestion with CANOS-PST and CANOS-Switch",
+      "short_title": "物理约束模型把电网优化压到毫秒级",
+      "priority": "值得了解",
+      "one_liner": "DeepMind称两套物理约束图模型在仿真电网上把传统优化加速2–3个数量级，同时维持相近拥塞缓解效果。",
+      "what": "Google DeepMind发布CANOS-PST与CANOS-Switch：图神经网络结合可微潮流求解器，分别预测移相变压器设置和变电站开关状态。千级变电站的合成网络中，CANOS-PST将过载总量降低31%，CANOS-Switch降低21%，均以毫秒级求解。",
+      "why": "这是AI与关键基础设施结合的典型边界：模型的价值来自把物理约束嵌入求解，而不是仅靠黑箱预测；但目前结果仍来自合成与竞赛数据。",
+      "practice": "评估类似工业AI时，优先检查约束是否硬编码、基线求解器是否同等精度、异常工况和离线回放是否覆盖；在控制室部署前必须由领域专家与真实运行数据验证。",
+      "evidence": "Google DeepMind官方研究发布，引用预印本/论文；主要结果来自现实规模仿真，未进入现场控制。",
+      "confidence": "中",
+      "confidence_reason": "方法、基线和仿真数字公开明确，但尚无独立现场部署证据。",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+      },
+      "limit": "",
+      "author": "Google DeepMind Energy Grids Team",
+      "platform": "公开发布",
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": "s-20261213-gpt63-community-synthesis",
+      "domain": "AI",
+      "title": "GPT-6.3 Astra community launch synthesis",
+      "short_title": "社区聚焦持续模式与原生音视频",
+      "priority": "快讯",
+      "one_liner": "Latent Space汇总GPT-6.3发布后的开发者关注点：持续模式、原生音视频和3D生成最受关注，但成本优势仍主要来自厂商基准。",
+      "what": "Latent Space的AINews汇总GPT-6.3 Astra发布后的开发者讨论，重点包括持续模式、原生音视频理解、3D渲染以及按任务成本的厂商比较。本条只提炼讨论焦点，不把社区标题中的“更便宜”当作独立验证。",
+      "why": "官方发布已在前期简报报道，本次新增价值是观察开发者首先尝试哪些能力，以及哪些主张仍缺少等预算独立测试。",
+      "practice": "若评估升级，固定同一任务集、工具权限、最大预算和验收标准，分别测试持续任务、音视频输入与代码产物；记录失败恢复和人工修订时间，不只比较一次成功率。",
+      "evidence": "AI行业通讯与社区讨论汇总；二手信号，厂商性能主张未视为独立证据。",
+      "confidence": "中",
+      "confidence_reason": "讨论焦点由公开通讯支持；性能和成本结论需独立基准。",
+      "source": {
+        "label": "Latent Space",
+        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07"
+      },
+      "limit": "",
+      "author": "Latent Space",
+      "platform": "通讯",
+      "published_date": "2026-12-12"
+    }
+  ],
+  "professional_judgment": [
+    "运动表现建模先确定项目的可赢条件，再选指标。场地自行车的瓦特/CdA、编队角色与临界功率比单独功率更接近比赛问题；同样原则适用于跑跳投和团队项目。",
+    "康复沟通中要把“不知道”结构化：已排除什么、现在能安全测试什么、什么反应意味着升级检查。清晰的不确定性管理比仓促贴标签更专业。",
+    "AI工具的实践价值取决于可审计路径：数据Agent保留查询，工业模型保留物理约束与基线，模型升级保留等预算测试。"
+  ],
+  "trends_url": "data/social/trends/2026-12-13.json"
+}

@@ -2532,5 +2532,29 @@
     "observed_at": "2026-12-12T22:06:00+08:00",
     "date_verified": true,
     "platform": "客户案例"
+  },
+  {
+    "id": "manual-training-science-20261211-olympic-performance",
+    "title": "Reverse-Engineering Olympic Performance: What It Takes to Win",
+    "url": "https://www.buzzsprout.com/1917060/episodes/20256018-reverse-engineering-olympic-performance-what-it-takes-to-win-with-jono-hailstone-and-prof-paul-laursen",
+    "domain": "运动科学",
+    "source_author": "Training Science Podcast",
+    "author_id": "training-science-podcast",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "observed_at": "2026-12-13T08:00:35+08:00",
+    "date_verified": true,
+    "platform": "播客"
+  },
+  {
+    "id": "manual-e3rehab-20261208-clinician-pain",
+    "title": "Managing Your Own Pain and Injury as a Clinician",
+    "url": "https://e3rehab.libsyn.com/website/282-managing-your-own-pain-and-injury-as-a-clinician-w-payne-harrison",
+    "domain": "运动健康",
+    "source_author": "E3 Rehab",
+    "author_id": "e3-rehab",
+    "published_at": "2026-12-08T10:00:00+00:00",
+    "observed_at": "2026-12-13T08:00:35+08:00",
+    "date_verified": true,
+    "platform": "播客"
   }
 ]

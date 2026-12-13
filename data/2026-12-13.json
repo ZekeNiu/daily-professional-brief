@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-13",
+  "title": "每日专业资讯简报｜2026-12-13",
+  "summary": {
+    "total": 9,
+    "counts": {
+      "运动科学": 4,
+      "运动健康": 3,
+      "AI": 2
+    },
+    "signal": "最重要的进展是：运动监控和康复决策正在从单一总分转向过程级证据——跳跃分期、动作补偿、模型外部验证和Agent失败模式都必须能被单独检查。"
+  },
+  "navigation": {
+    "prev": "2026-12-12",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：急性策略是否有效，不能只看一个总成绩；分期力学、比赛暴露与任务需求决定指标能否指导训练。",
+    "运动健康": "本板块重点：康复与伤病预测应进入反复评估—调整—复测流程，单次筛查分数和未经外部验证的模型都不足以独立决策。",
+    "AI": "本板块重点：Agent工程正在把评估推进到线上失败聚类，同时前沿实验室也公开承认自动化研发风险判断的不确定性上升。"
+  },
+  "items": [
+    {
+      "id": "j-20261213-carb-mouth-rinse",
+      "domain": "运动科学",
+      "title": "The Effects of Acute Carbohydrate Mouth Rinsing on Muscle Strength and Endurance: A Systematic Review with Network Meta-analysis",
+      "short_title": "碳水漱口只对训练容量有小效应",
+      "priority": "重点关注",
+      "one_liner": "27项研究显示麦芽糊精漱口对总训练量有小幅平均效应，但不提高最大动态力量，且预测区间跨越无效。",
+      "what": "网络Meta分析纳入27项交叉试验、437名参与者。麦芽糊精漱口对总训练量的效应量为g=0.27（95%CI 0.12–0.43），但95%预测区间为−0.20至0.75；对最大动态力量无显著作用。葡萄糖和麦芽糊精可能减缓峰值等长力下降，但证据确定性很低。",
+      "why": "结果把“碳水漱口有效”拆成了不同结局：它可能略微增加一次训练的完成量，却没有证据支持提高最大力量。平均效应与未来单项研究的可能结果也并不一致。",
+      "practice": "空腹或不便摄入碳水、且训练目标是维持多组容量时，可把麦芽糊精漱口作为低成本备选；不要把它用于替代赛前进食，也不要据此期待1RM提升或长期适应增加。",
+      "evidence": "系统综述与网络Meta分析；27项交叉试验，n=437；总训练量证据低确定性，其他主要结局低至极低确定性。",
+      "confidence": "中",
+      "confidence_reason": "综合样本覆盖多项试验并报告预测区间，但研究规模小、男性占76%，关键结局证据确定性低。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://doi.org/10.1186/s40798-026-01178-8"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-bfr-warmup-cmj",
+      "domain": "运动科学",
+      "title": "Effects of blood flow restriction warm-up on phase-specific mechanics during the countermovement jump",
+      "short_title": "BFR热身未提升跳跃表现",
+      "priority": "值得了解",
+      "one_liner": "18名男性的交叉试验中，加入血流限制未改善跳高、RSI或峰值功率，也未显示优于传统热身。",
+      "what": "18名活跃男性完成无热身、传统热身、传统热身+BFR和低强度阻力+BFR四种条件。跳高、反应力量指数、峰值相对功率、起跳速度和向心峰值力均无组间差异；制动冲量总体检验显著，但校正后的两两比较均不显著。",
+      "why": "研究直接检验了BFR热身常被宣称的即时增益，并显示分期力学的描述性变化没有转化为整体跳跃表现，也没有建立相对传统热身的附加收益。",
+      "practice": "若目标是赛前或测试前提高CMJ表现，没有理由仅为此增加BFR流程。需要BFR作其他训练目的时，应把跳高、起跳速度与分期力学分开记录，避免用单个显著总体检验宣称增益。",
+      "evidence": "受试者内重复测量试验；18名活跃男性，4种急性条件，测力台CMJ。",
+      "confidence": "中",
+      "confidence_reason": "交叉设计控制个体差异且报告多项力时曲线指标，但样本小、只观察单次急性反应。",
+      "source": {
+        "label": "Frontiers in Physiology",
+        "url": "https://doi.org/10.3389/fphys.2026.1897978"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-soccer-readiness",
+      "domain": "运动科学",
+      "title": "When Is the Right Moment? Exploring ‘Readiness’ in Elite Soccer Players Through Neuromuscular and Psychometric Indicators",
+      "short_title": "首发与替补需要不同恢复监控",
+      "priority": "重点关注",
+      "one_liner": "职业足球连续10个微周期显示，赛后72小时首发球员制动阶段力和主观恢复仍较差，且负荷—跳跃关系与替补不同。",
+      "what": "22名意乙职业男性球员在10个竞赛微周期中接受GNSS、Hooper量表和赛后72小时CMJ监测。14项CMJ变量中只有离心平均制动力在首发组显著较低；首发组疲劳和酸痛评分更高。首发组的CMJ指标与高速跑、冲刺距离呈中等负相关，替补组则更多与加速距离呈弱至中等正相关。",
+      "why": "同一比赛日后的“准备度”不是统一状态：比赛暴露改变了最有信息量的负荷指标和恢复表现。仅用一套全队阈值，可能同时遗漏首发疲劳和替补刺激不足。",
+      "practice": "MD-4监控可按比赛出场时间分层：首发重点看离心制动指标、高速跑暴露及酸痛；替补重点核查补偿训练中的加速暴露。以球员自身纵向基线解释变化，不把单次组均值当作个人处方阈值。",
+      "evidence": "职业球队纵向观察；22名男性球员，10个微周期；按出场≥60分钟分组。",
+      "confidence": "中",
+      "confidence_reason": "连续赛季内监测具有实际情境价值，但来自单一球队，观察性相关不能证明负荷导致恢复差异。",
+      "source": {
+        "label": "Journal of Strength and Conditioning Research",
+        "url": "https://doi.org/10.1519/JSC.0000000000005774"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-cushioned-floor-knee-load",
+      "domain": "运动科学",
+      "title": "Cushioned sports flooring effects on knee joint load estimates across dynamic activities",
+      "short_title": "地板缓冲未降低膝关节负荷",
+      "priority": "快讯",
+      "one_liner": "实验室任务中，缓冲运动地板未改变胫股关节峰值力、加载率或冲量，任务本身比表面刚度更能决定膝负荷。",
+      "what": "研究比较行走、跑步、快速跑和单腿落地等任务下的膝关节负荷估计。缓冲地板对胫股关节峰值接触力（p=.99）、加载率（p=.98）和冲量（p=.36）均无显著影响。",
+      "why": "运动场地常以“更软”推断为“膝负荷更低”，但本研究的即时力学结果不支持这种简单替代关系。不同任务的速度、方向和落地策略更可能主导关节需求。",
+      "practice": "训练和康复要调节膝负荷时，优先改变任务、速度、重复次数和动作策略；场地缓冲可作为舒适性或其他工程因素考虑，但不应被当作已证实的膝减负手段。",
+      "evidence": "实验室生物力学研究；多种动态任务，肌骨负荷估计；在线发表。",
+      "confidence": "中",
+      "confidence_reason": "阴性结果在多个胫股关节指标上一致，但属于即时实验室估计，未测长期伤病或适应。",
+      "source": {
+        "label": "Sports Biomechanics",
+        "url": "https://doi.org/10.1080/14763141.2026.2766975"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-ml-injury-prediction-review",
+      "domain": "运动健康",
+      "title": "Machine learning–based injury prediction models in athletes: a systematic review of predictive performance and injury-related outcomes",
+      "short_title": "伤病预测模型尚未通过外部验证",
+      "priority": "重点关注",
+      "one_liner": "17项研究的代表性AUC中位数为0.80，但没有一项用独立数据集完成外部验证，也没有证明模型驱动干预减少伤病。",
+      "what": "系统综述纳入17项运动员伤病预测研究。15项报告AUC的研究中，代表性研究级AUC中位数0.80（IQR 0.75–0.83，范围0.63–0.99）；8项为高偏倚风险。验证以内部方法为主，零项使用独立数据集外部验证，且没有研究证明按模型决策能降低伤病发生、严重度或缺训时间。",
+      "why": "较高AUC很容易被小样本、类别不平衡、数据泄漏或过拟合放大。对低发生率伤病而言，校准、外部验证和阳性预测价值比单个区分度数字更接近真实用途。",
+      "practice": "现阶段不要把ML风险分数作为限训或复出单一依据。若内部试用，至少锁定时间外验证集，报告校准、灵敏度、特异度和类别级表现，并预先定义模型输出如何改变行动及是否改善实际结局。",
+      "evidence": "系统综述；检索至2026-01-15，17项研究；PROBAST偏倚评估，叙述性综合。",
+      "confidence": "高",
+      "confidence_reason": "综述直接核对验证设计与偏倚，关于“尚未具备常规决策支持证据”的结论由零外部验证和零干预结局直接支持。",
+      "source": {
+        "label": "Frontiers in Public Health",
+        "url": "https://doi.org/10.3389/fpubh.2026.1938641"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-acl-movement-assessment",
+      "domain": "运动健康",
+      "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice",
+      "short_title": "ACL动作评估应贯穿康复全程",
+      "priority": "值得了解",
+      "one_liner": "新综述建议把动作评估从复出前单次闸门改为纵向反馈工具，并按阶段提高任务复杂度。",
+      "what": "叙述综述把ACL损伤后的补偿归为肢间负荷转移、肢内负荷转移、肌肉激活改变和持续风险动作模式，并比较观察、二维视频、测力台、可穿戴、标记与无标记动作捕捉。作者提出从双腿蹲到跳跃、落地、减速和变向的阶段化评估框架。",
+      "why": "力量或跳远对称并不保证落地时膝屈曲和患侧负荷已经恢复。把动作评估留到复出测试末端，会错过用反馈和渐进暴露修正补偿的窗口。",
+      "practice": "建立“评估—干预—复测”循环：早期看基础负重和双侧任务，中后期加入单腿落地、减速与变向；结果与积液、ROM、股四头肌能力和心理准备并读。框架中的阈值尚未验证，不应自行转成硬性清场标准。",
+      "evidence": "叙述综述与证据知情实施框架；综合多类动作评估技术，无干预效果汇总。",
+      "confidence": "中",
+      "confidence_reason": "框架与已知补偿证据一致且可操作，但尚无试验证明按该框架管理可降低再伤或改善长期结局。",
+      "source": {
+        "label": "Sports Medicine",
+        "url": "https://doi.org/10.1007/s40279-026-02563-9"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-stroke-digital-avatar",
+      "domain": "运动健康",
+      "title": "Wearable-informed generative digital avatars predict task-conditioned post-stroke locomotion",
+      "short_title": "短距离步行生成个体化卒中步态预测",
+      "priority": "值得了解",
+      "one_liner": "五枚IMU记录一次20米平地步行后，数据—物理混合模型可生成个体化数字化身，并预测坡道与楼梯运动。",
+      "what": "Science Advances正式发表一套数据—物理混合框架：用五枚IMU采集卒中后患者20米平地步行，结合健康动作先验和混合模仿学习，个体化物理数字化身并生成斜坡行走、上下楼等未直接采集任务的动态可行动作。",
+      "why": "常规步态评估多描述当前表现，这项方法尝试预测患者在不同任务环境中的运动能力，为低成本可穿戴数据连接复杂康复任务提供了研究路径。",
+      "practice": "目前更适合用于研究中的任务模拟和假设生成，例如比较不同坡度或楼梯条件下的潜在困难；真正用于处方前，需要在独立患者、不同设备与真实任务中验证误差，并确认预测能改善训练选择和功能结局。",
+      "evidence": "同行评议方法研究；Science Advances正式发表；五IMU、单次20米步行、物理模型与生成学习。",
+      "confidence": "中",
+      "confidence_reason": "正式论文与方法资源支持可行性，但临床外部验证、决策增益和长期康复效果尚未建立。",
+      "source": {
+        "label": "Science Advances",
+        "url": "https://doi.org/10.1126/sciadv.aeh3739"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-agentcore-continuous-insights",
+      "domain": "AI",
+      "title": "Amazon Bedrock AgentCore adds continuous insights for recurring agent failures",
+      "short_title": "Agent失败开始按模式持续聚类",
+      "priority": "值得了解",
+      "one_liner": "AWS把线上Agent会话抽样评估、失败聚类、根因和示例会话整合为持续洞察，面向生产监控而非一次性基准。",
+      "what": "Amazon Bedrock AgentCore发布continuous insights：对抽样线上会话运行内置失败分析评估器，将失败按稳定ID聚成命名模式，并给出根因、改进建议和示例会话。模式与OpenTelemetry服务名关联；洞察功能上线时不另收费，但底层评估按AgentCore Evaluations计费。",
+      "why": "Agent的主要工程难点已从“能否完成演示任务”转向“失败是否重复、可定位、可回归验证”。稳定失败模式ID使版本比较和修复闭环比零散日志审查更可执行。",
+      "practice": "生产Agent应建立失败模式基线、版本前后发生率和人工复核样本；把建议根因视作诊断线索而非事实，并将安全、权限和业务损失类失败设为独立高优先级闸门。",
+      "evidence": "AWS官方产品发布；功能事实已核验，实际识别准确率和跨业务泛化未提供独立测试。",
+      "confidence": "中",
+      "confidence_reason": "功能范围和计费边界来自官方说明；对诊断质量的判断仍需真实部署数据。",
+      "source": {
+        "label": "AWS Machine Learning Blog",
+        "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261213-anthropic-risk-update",
+      "domain": "AI",
+      "title": "Anthropic updates alignment and automated AI R&D risk assessments",
+      "short_title": "自动化AI研发风险改判为不确定",
+      "priority": "快讯",
+      "one_liner": "Anthropic将自动化AI研发灾难性风险从“低”改为“不确定”，并称已出现模型端到端产出可直接进入生产的改进案例。",
+      "what": "Anthropic更新其8月风险报告：错位风险仍评为“低”但高于此前判断；自动化AI研发风险由“低”改为“不确定”。公司称尚未实现模型从零构建继任者，但已观察到模型端到端完成、且可直接用于生产的改进案例；同时承认现有前沿实验室安全措施不足以阻止资源最充足的攻击者窃取关键资产。",
+      "why": "这不是新模型性能榜，而是开发者对内部能力与安全控制差距的自我评估变化。它提示自动化研发工作流的治理对象应包括权重安全、内部模型使用节奏和能力研究权限。",
+      "practice": "使用强模型参与模型训练、评估或代码基础设施时，应把权限隔离、成果人工批准、敏感资产访问和延迟上线机制写入流程；不要把厂商的主观风险等级当作独立测量结果。",
+      "evidence": "Anthropic官方风险更新；基于内部模型与主观判断，未公开全部底层评估数据。",
+      "confidence": "中",
+      "confidence_reason": "关于风险等级变化和缓解措施的发布事实明确，但风险大小主要由厂商内部证据与判断支持。",
+      "source": {
+        "label": "Anthropic",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "训练与康复监控应把总分拆成可行动的过程指标：CMJ至少区分离心制动与向心输出，ACL和腹股沟康复按阶段加入落地、减速、变向等任务；只有当某个指标会改变下一步训练时才保留。",
+    "伤病预测项目当前最值得投入的不是更复杂算法，而是时间外/独立外部验证、校准和决策影响试验。没有这些环节，AUC再高也不应触发限训或复出决定。",
+    "Agent工作流应把失败模式当作版本化资产：稳定编号、样例、根因假设、修复和回归测试缺一不可；自动聚类可降低排查成本，但最终风险分级仍需人工负责。"
+  ],
+  "trends_url": "data/trends/2026-12-13.json"
+}

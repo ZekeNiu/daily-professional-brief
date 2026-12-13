@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T12:01:55.133024+00:00",
-  "window_start": "2026-11-27T16:00:00+00:00",
-  "as_of": "2026-12-11T12:01:48.244346+00:00",
+  "generated_at": "2026-12-12T23:55:12.649135+00:00",
+  "window_start": "2026-11-29T16:00:00+00:00",
+  "as_of": "2026-12-12T23:54:18.882156+00:00",
   "summary": {
     "authors_total": 88,
-    "homepages_read": 12,
-    "feeds_read": 47,
+    "homepages_read": 13,
+    "feeds_read": 50,
     "candidates": 198,
-    "published_date_candidates": 177,
-    "already_reported": 52,
-    "authors_with_recent_candidates": 27
+    "published_date_candidates": 176,
+    "already_reported": 57,
+    "authors_with_recent_candidates": 28
   },
   "authors": [
     {
@@ -41,7 +41,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-08T08:50:29+00:00",
-      "elapsed_seconds": 2.77,
+      "elapsed_seconds": 7.49,
       "recent_item_ids": [
         "cbdaeff08d98",
         "a36984bcff7a"
@@ -80,7 +80,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-08T22:05:30+00:00",
-      "elapsed_seconds": 0.21,
+      "elapsed_seconds": 3.75,
       "recent_item_ids": [
         "0c8c22c8a878"
       ]
@@ -136,13 +136,15 @@
         {
           "url": "https://rss.libsyn.com/shows/139580/destinations/872954.xml",
           "status": "feed_ok",
-          "entries": 152
+          "entries": 153
         }
       ],
-      "parsed_items": 2,
-      "latest_visible_item_at": "2026-10-13T17:04:00+00:00",
-      "elapsed_seconds": 0.53,
-      "recent_item_ids": []
+      "parsed_items": 3,
+      "latest_visible_item_at": "2026-12-12T13:41:00+00:00",
+      "elapsed_seconds": 3.78,
+      "recent_item_ids": [
+        "402ea0b1604e"
+      ]
     },
     {
       "id": "stuart-mcmillan",
@@ -223,7 +225,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2023-09-07T04:34:49+00:00",
-      "elapsed_seconds": 0.42,
+      "elapsed_seconds": 4.51,
       "recent_item_ids": []
     },
     {
@@ -280,7 +282,7 @@
       ],
       "parsed_items": 4,
       "latest_visible_item_at": "2026-07-17T08:46:08+00:00",
-      "elapsed_seconds": 0.81,
+      "elapsed_seconds": 4.98,
       "recent_item_ids": []
     },
     {
@@ -316,7 +318,7 @@
       "page_title": "Greg Lehman",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.63,
+      "elapsed_seconds": 8.76,
       "recent_item_ids": []
     },
     {
@@ -351,7 +353,7 @@
       ],
       "parsed_items": 5,
       "latest_visible_item_at": "2026-12-03T11:00:00+00:00",
-      "elapsed_seconds": 0.15,
+      "elapsed_seconds": 3.48,
       "recent_item_ids": [
         "c8e12995e50e"
       ]
@@ -397,7 +399,7 @@
       "page_title": "adammeakins.com",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 2.6,
+      "elapsed_seconds": 15.5,
       "recent_item_ids": []
     },
     {
@@ -428,7 +430,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-04-13T21:24:45+00:00",
-      "elapsed_seconds": 0.26,
+      "elapsed_seconds": 3.36,
       "recent_item_ids": []
     },
     {
@@ -459,7 +461,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-10-25T01:28:41+00:00",
-      "elapsed_seconds": 0.36,
+      "elapsed_seconds": 3.05,
       "recent_item_ids": []
     },
     {
@@ -543,9 +545,12 @@
         }
       ],
       "parsed_items": 30,
-      "latest_visible_item_at": "2026-12-11T08:30:19+00:00",
-      "elapsed_seconds": 0.11,
+      "latest_visible_item_at": "2026-12-11T23:52:35+00:00",
+      "elapsed_seconds": 3.2,
       "recent_item_ids": [
+        "3767ebdca3f4",
+        "7ffe01c610ec",
+        "da23a289cd11",
         "662f458f4b05",
         "e435c0fed747",
         "781227bf6571",
@@ -572,10 +577,7 @@
         "d213939f5ce1",
         "88329a5d803f",
         "36e2399f9cd8",
-        "4044c23321c8",
-        "46277a20dae0",
-        "656acef1de1c",
-        "2f13771013b3"
+        "4044c23321c8"
       ]
     },
     {
@@ -606,7 +608,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-11-30T22:03:20+00:00",
-      "elapsed_seconds": 0.19,
+      "elapsed_seconds": 3.04,
       "recent_item_ids": [
         "ee4f4765ef21"
       ]
@@ -639,7 +641,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-10-20T07:00:00+00:00",
-      "elapsed_seconds": 0.16,
+      "elapsed_seconds": 2.97,
       "recent_item_ids": []
     },
     {
@@ -670,7 +672,7 @@
       ],
       "parsed_items": 215,
       "latest_visible_item_at": "2026-11-22T00:00:00+00:00",
-      "elapsed_seconds": 0.1,
+      "elapsed_seconds": 2.5,
       "recent_item_ids": []
     },
     {
@@ -701,7 +703,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2025-01-16T00:00:00+00:00",
-      "elapsed_seconds": 0.37,
+      "elapsed_seconds": 3.57,
       "recent_item_ids": []
     },
     {
@@ -732,7 +734,7 @@
       ],
       "parsed_items": 53,
       "latest_visible_item_at": "2026-07-04T00:00:00+00:00",
-      "elapsed_seconds": 0.09,
+      "elapsed_seconds": 2.75,
       "recent_item_ids": []
     },
     {
@@ -756,9 +758,11 @@
         }
       ],
       "parsed_items": 20,
-      "latest_visible_item_at": "2026-11-15T12:10:37+00:00",
-      "elapsed_seconds": 0.15,
-      "recent_item_ids": []
+      "latest_visible_item_at": "2026-12-12T12:21:28+00:00",
+      "elapsed_seconds": 3.3,
+      "recent_item_ids": [
+        "8a15e90209f9"
+      ]
     },
     {
       "id": "jeremy-howard",
@@ -789,7 +793,7 @@
       ],
       "parsed_items": 8,
       "latest_visible_item_at": "2026-11-15T13:00:00+00:00",
-      "elapsed_seconds": 0.11,
+      "elapsed_seconds": 2.6,
       "recent_item_ids": []
     },
     {
@@ -814,7 +818,7 @@
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 1.5,
+      "elapsed_seconds": 6.13,
       "recent_item_ids": []
     },
     {
@@ -839,7 +843,7 @@
       ],
       "parsed_items": 12,
       "latest_visible_item_at": "2026-12-09T17:00:00+00:00",
-      "elapsed_seconds": 0.2,
+      "elapsed_seconds": 2.91,
       "recent_item_ids": [
         "63ca04e2fdb0",
         "1aafd7f5d027"
@@ -867,7 +871,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-09T18:00:00+00:00",
-      "elapsed_seconds": 0.59,
+      "elapsed_seconds": 2.88,
       "recent_item_ids": [
         "493261225c84",
         "cd5a1849114e"
@@ -895,7 +899,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-03T02:57:18+00:00",
-      "elapsed_seconds": 0.54,
+      "elapsed_seconds": 4.33,
       "recent_item_ids": [
         "cfe4fb59a2e0"
       ]
@@ -922,7 +926,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-07-18T20:07:15+00:00",
-      "elapsed_seconds": 0.35,
+      "elapsed_seconds": 3.92,
       "recent_item_ids": []
     },
     {
@@ -941,23 +945,23 @@
       "attempts": [
         {
           "url": "https://sportsscientists.com/feed/",
-          "status": "URLError",
-          "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sportsscientists.com'. (_ssl.c:1081)>"
+          "status": "HTTPError",
+          "detail": "HTTP Error 503: Service Unavailable"
         },
         {
           "url": "https://sportsscientists.com/",
-          "status": "URLError",
-          "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sportsscientists.com'. (_ssl.c:1081)>"
+          "status": "HTTPError",
+          "detail": "HTTP Error 503: Service Unavailable"
         },
         {
           "url": "https://sportsscientists.com/feed/",
-          "status": "URLError",
-          "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sportsscientists.com'. (_ssl.c:1081)>"
+          "status": "HTTPError",
+          "detail": "HTTP Error 503: Service Unavailable"
         }
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 1.67,
+      "elapsed_seconds": 11.2,
       "recent_item_ids": []
     },
     {
@@ -969,30 +973,20 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "feed_url": null,
-      "status": "unavailable",
+      "feed_url": "https://www.strongerbyscience.com/feed/",
+      "status": "feed_ok",
       "homepage_read": false,
       "social_links": [],
       "attempts": [
         {
           "url": "https://www.strongerbyscience.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
-        },
-        {
-          "url": "https://www.strongerbyscience.com/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
-        },
-        {
-          "url": "https://www.strongerbyscience.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
+          "status": "feed_ok",
+          "entries": 15
         }
       ],
-      "parsed_items": 0,
-      "latest_visible_item_at": null,
-      "elapsed_seconds": 0.51,
+      "parsed_items": 15,
+      "latest_visible_item_at": "2026-06-11T19:24:38+00:00",
+      "elapsed_seconds": 5.45,
       "recent_item_ids": []
     },
     {
@@ -1026,11 +1020,10 @@
       "page_title": "Gabbett Performance – Professional development for coaches, teams, clubs and players.",
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-08T04:59:31+00:00",
-      "elapsed_seconds": 4.13,
+      "elapsed_seconds": 8.11,
       "recent_item_ids": [
         "d67a16977831",
-        "40321c3589aa",
-        "0c5e9e6122f3"
+        "40321c3589aa"
       ]
     },
     {
@@ -1066,7 +1059,7 @@
       "page_title": "HRV4Training Blog",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.84,
+      "elapsed_seconds": 13.43,
       "recent_item_ids": []
     },
     {
@@ -1102,7 +1095,7 @@
       "page_title": "Marco Altini",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.25,
+      "elapsed_seconds": 7.82,
       "recent_item_ids": []
     },
     {
@@ -1127,7 +1120,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-02T18:29:53+00:00",
-      "elapsed_seconds": 0.35,
+      "elapsed_seconds": 3.59,
       "recent_item_ids": [
         "1843132d8c6c"
       ]
@@ -1287,7 +1280,7 @@
       "page_title": "ALTIS | Learn it from the coaches who do it",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 5.27,
+      "elapsed_seconds": 16.57,
       "recent_item_ids": []
     },
     {
@@ -1318,7 +1311,7 @@
       "page_title": "Upside Strength - Performance, Physiology, Education Joinchat",
       "parsed_items": 25,
       "latest_visible_item_at": "2026-06-01T18:57:36+00:00",
-      "elapsed_seconds": 3.05,
+      "elapsed_seconds": 9.98,
       "recent_item_ids": []
     },
     {
@@ -1342,9 +1335,10 @@
         }
       ],
       "parsed_items": 10,
-      "latest_visible_item_at": "2026-12-01T07:00:35+00:00",
-      "elapsed_seconds": 0.36,
+      "latest_visible_item_at": "2026-12-11T13:22:59+00:00",
+      "elapsed_seconds": 3.29,
       "recent_item_ids": [
+        "fdf779ed1b57",
         "e38e700f119f",
         "5fe4dacb4e25",
         "e16c206cdc0b"
@@ -1372,7 +1366,7 @@
       ],
       "parsed_items": 292,
       "latest_visible_item_at": "2026-12-07T10:00:00+00:00",
-      "elapsed_seconds": 1.18,
+      "elapsed_seconds": 4.37,
       "recent_item_ids": [
         "ab1ec3f0041f",
         "2e5f0a315849"
@@ -1410,7 +1404,7 @@
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.34,
+      "elapsed_seconds": 7.63,
       "recent_item_ids": []
     },
     {
@@ -1435,7 +1429,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-03T09:00:00+00:00",
-      "elapsed_seconds": 1.01,
+      "elapsed_seconds": 3.42,
       "recent_item_ids": [
         "b96c93519c2e"
       ]
@@ -1449,30 +1443,20 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "feed_url": null,
-      "status": "unavailable",
+      "feed_url": "https://e3rehab.com/feed/",
+      "status": "feed_ok",
       "homepage_read": false,
       "social_links": [],
       "attempts": [
         {
           "url": "https://e3rehab.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
-        },
-        {
-          "url": "https://e3rehab.com/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
-        },
-        {
-          "url": "https://e3rehab.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
+          "status": "feed_ok",
+          "entries": 10
         }
       ],
-      "parsed_items": 0,
-      "latest_visible_item_at": null,
-      "elapsed_seconds": 0.42,
+      "parsed_items": 10,
+      "latest_visible_item_at": "2026-06-21T13:00:00+00:00",
+      "elapsed_seconds": 5.14,
       "recent_item_ids": []
     },
     {
@@ -1484,30 +1468,20 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "feed_url": null,
-      "status": "unavailable",
+      "feed_url": "https://www.barbellmedicine.com/feed/",
+      "status": "feed_ok",
       "homepage_read": false,
       "social_links": [],
       "attempts": [
         {
           "url": "https://www.barbellmedicine.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
-        },
-        {
-          "url": "https://www.barbellmedicine.com/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
-        },
-        {
-          "url": "https://www.barbellmedicine.com/feed/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 415: Unsupported Media Type"
+          "status": "feed_ok",
+          "entries": 10
         }
       ],
-      "parsed_items": 0,
-      "latest_visible_item_at": null,
-      "elapsed_seconds": 0.53,
+      "parsed_items": 10,
+      "latest_visible_item_at": "2026-11-17T16:54:09+00:00",
+      "elapsed_seconds": 3.89,
       "recent_item_ids": []
     },
     {
@@ -1541,7 +1515,7 @@
       "page_title": "PainScience.com",
       "parsed_items": 31,
       "latest_visible_item_at": "2026-12-07T07:00:00+00:00",
-      "elapsed_seconds": 0.33,
+      "elapsed_seconds": 5.88,
       "recent_item_ids": [
         "d2ba23b86e97",
         "814bf10f0f2c",
@@ -1657,7 +1631,7 @@
       "page_title": "Sports Injury Bulletin | Research Reviews for Practitioners",
       "parsed_items": 10,
       "latest_visible_item_at": "2026-11-07T09:22:00+00:00",
-      "elapsed_seconds": 0.29,
+      "elapsed_seconds": 5.67,
       "recent_item_ids": []
     },
     {
@@ -1682,7 +1656,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-10-31T17:00:00+00:00",
-      "elapsed_seconds": 0.14,
+      "elapsed_seconds": 3.23,
       "recent_item_ids": []
     },
     {
@@ -1706,9 +1680,11 @@
         }
       ],
       "parsed_items": 20,
-      "latest_visible_item_at": "2026-12-10T21:51:50+00:00",
-      "elapsed_seconds": 0.2,
+      "latest_visible_item_at": "2026-12-12T04:30:34+00:00",
+      "elapsed_seconds": 6.58,
       "recent_item_ids": [
+        "4f1ed4e7db7b",
+        "240177be74fd",
         "9e23a0f69ef6",
         "d03d782adc9e",
         "3fba89d3e647",
@@ -1726,9 +1702,7 @@
         "bda0289fcf4f",
         "7e66f6f126e0",
         "a0f33f9ccf8e",
-        "686d9e84c7a1",
-        "4113047386f9",
-        "fa677352e65f"
+        "686d9e84c7a1"
       ]
     },
     {
@@ -1752,9 +1726,10 @@
         }
       ],
       "parsed_items": 20,
-      "latest_visible_item_at": "2026-12-07T22:01:39+00:00",
-      "elapsed_seconds": 0.17,
+      "latest_visible_item_at": "2026-12-11T14:29:50+00:00",
+      "elapsed_seconds": 2.98,
       "recent_item_ids": [
+        "a08965792909",
         "d19a1cf9f7a4",
         "ba05069178dc",
         "5308b84da02e"
@@ -1782,7 +1757,7 @@
       ],
       "parsed_items": 15,
       "latest_visible_item_at": "2026-02-18T23:25:52+00:00",
-      "elapsed_seconds": 0.88,
+      "elapsed_seconds": 3.66,
       "recent_item_ids": []
     },
     {
@@ -1802,13 +1777,14 @@
         {
           "url": "https://huggingface.co/blog/feed.xml",
           "status": "feed_ok",
-          "entries": 936
+          "entries": 937
         }
       ],
-      "parsed_items": 936,
+      "parsed_items": 937,
       "latest_visible_item_at": "2026-12-11T00:00:00+00:00",
-      "elapsed_seconds": 0.18,
+      "elapsed_seconds": 3.67,
       "recent_item_ids": [
+        "3b891474f1ec",
         "5232e4b68b58",
         "413991a54afc",
         "33270ab39ee3",
@@ -1827,8 +1803,7 @@
         "8fe571ad384e",
         "10d2162787d2",
         "d8ce1ccdf4ac",
-        "6852b0c2f676",
-        "edaed740a369"
+        "6852b0c2f676"
       ]
     },
     {
@@ -1848,13 +1823,15 @@
         {
           "url": "https://openai.com/news/rss.xml",
           "status": "feed_ok",
-          "entries": 1457
+          "entries": 1459
         }
       ],
-      "parsed_items": 1457,
-      "latest_visible_item_at": "2026-12-10T15:00:00+00:00",
-      "elapsed_seconds": 0.19,
+      "parsed_items": 1459,
+      "latest_visible_item_at": "2026-12-11T19:00:00+00:00",
+      "elapsed_seconds": 2.87,
       "recent_item_ids": [
+        "c530ccf18939",
+        "e81222d19300",
         "41662e5aecd5",
         "cf030aa2cfc2",
         "262bf506e3e1",
@@ -1925,9 +1902,10 @@
         }
       ],
       "parsed_items": 100,
-      "latest_visible_item_at": "2026-12-10T17:06:40+00:00",
-      "elapsed_seconds": 0.19,
+      "latest_visible_item_at": "2026-12-11T14:59:34+00:00",
+      "elapsed_seconds": 3.07,
       "recent_item_ids": [
+        "7ca95df875c0",
         "a66c1182f978",
         "f3b98ebd5cc3",
         "d8b919d25b69",
@@ -1957,7 +1935,7 @@
       ],
       "parsed_items": 20,
       "latest_visible_item_at": "2026-12-10T17:00:00+00:00",
-      "elapsed_seconds": 0.28,
+      "elapsed_seconds": 5.59,
       "recent_item_ids": [
         "1da7d8d01484",
         "f2b8fd3b28cd",
@@ -1997,7 +1975,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-11T02:00:19+00:00",
-      "elapsed_seconds": 0.31,
+      "elapsed_seconds": 3.58,
       "recent_item_ids": [
         "a180b5870445",
         "d32bb701a094"
@@ -2025,7 +2003,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-10T22:01:44+00:00",
-      "elapsed_seconds": 0.24,
+      "elapsed_seconds": 5.19,
       "recent_item_ids": [
         "7be6888ac74d",
         "f6ededc1f32d",
@@ -2078,7 +2056,7 @@
       "page_title": "LangChain Blog",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.94,
+      "elapsed_seconds": 23.06,
       "recent_item_ids": []
     },
     {
@@ -2117,7 +2095,7 @@
       "page_title": "Blog – LlamaIndex",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.55,
+      "elapsed_seconds": 9.39,
       "recent_item_ids": []
     },
     {
@@ -2142,9 +2120,10 @@
         }
       ],
       "parsed_items": 40,
-      "latest_visible_item_at": "2026-12-10T00:00:00+00:00",
-      "elapsed_seconds": 0.1,
+      "latest_visible_item_at": "2026-12-11T00:00:00+00:00",
+      "elapsed_seconds": 2.92,
       "recent_item_ids": [
+        "8be7906f8e35",
         "346231a535d9",
         "45a57fb55ed4",
         "0c149802c78f",
@@ -2190,7 +2169,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-12-05T09:00:00+00:00",
-      "elapsed_seconds": 0.46,
+      "elapsed_seconds": 5.69,
       "recent_item_ids": [
         "d2d724b1555b",
         "21986c139bb0",
@@ -2220,7 +2199,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2026-09-21T14:23:46+00:00",
-      "elapsed_seconds": 0.72,
+      "elapsed_seconds": 3.07,
       "recent_item_ids": []
     },
     {
@@ -2245,7 +2224,7 @@
       ],
       "parsed_items": 10,
       "latest_visible_item_at": "2025-03-26T00:00:00+00:00",
-      "elapsed_seconds": 0.2,
+      "elapsed_seconds": 3.07,
       "recent_item_ids": []
     },
     {
@@ -2280,7 +2259,7 @@
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.13,
+      "elapsed_seconds": 6.83,
       "recent_item_ids": []
     },
     {
@@ -2315,7 +2294,7 @@
       ],
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.11,
+      "elapsed_seconds": 6.8,
       "recent_item_ids": []
     },
     {
@@ -2347,30 +2326,33 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
-      "homepage_read": false,
+      "status": "homepage_only",
+      "homepage_read": true,
       "feed_url": null,
-      "social_links": [],
+      "social_links": [
+        "https://x.com/deeplearningai"
+      ],
       "attempts": [
         {
           "url": "https://www.deeplearning.ai/the-batch/",
-          "status": "HTTPError",
-          "detail": "HTTP Error 403: Forbidden"
+          "status": "ok"
         },
         {
           "url": "https://www.deeplearning.ai/feed",
           "status": "HTTPError",
-          "detail": "HTTP Error 403: Forbidden"
+          "detail": "HTTP Error 404: Not Found"
         },
         {
           "url": "https://www.deeplearning.ai/feed.xml",
           "status": "HTTPError",
-          "detail": "HTTP Error 403: Forbidden"
+          "detail": "HTTP Error 404: Not Found"
         }
       ],
+      "resolved_homepage": "https://www.deeplearning.ai/the-batch",
+      "page_title": "The Batch | DeepLearning.AI | AI News & Insights",
       "parsed_items": 0,
       "latest_visible_item_at": null,
-      "elapsed_seconds": 0.18,
+      "elapsed_seconds": 11.65,
       "recent_item_ids": []
     },
     {
@@ -2401,7 +2383,7 @@
       "page_title": "Tech Blog | ✰Vicki Boykis✰",
       "parsed_items": 20,
       "latest_visible_item_at": "2026-10-29T00:00:00+00:00",
-      "elapsed_seconds": 0.31,
+      "elapsed_seconds": 5.73,
       "recent_item_ids": []
     },
     {
@@ -2425,19 +2407,19 @@
         }
       ],
       "parsed_items": 10,
-      "latest_visible_item_at": "2026-12-10T10:39:10+00:00",
-      "elapsed_seconds": 1.49,
+      "latest_visible_item_at": "2026-12-12T06:51:10+00:00",
+      "elapsed_seconds": 4.44,
       "recent_item_ids": [
-        "110c5865bcab",
-        "f4c309d4b995",
-        "756199f9b643",
-        "25b5758f72f0",
-        "56186020d9f4",
-        "a20f76b865e1",
-        "5683cdb97e67",
-        "c9e1fcbb1039",
-        "5ce0457e3ac6",
-        "c0e53d551b2c"
+        "61e4e3afd8d3",
+        "468b1eb0ee4e",
+        "5f9d92ab930b",
+        "d4f1d55304ff",
+        "414b313db61f",
+        "81c896ac2607",
+        "19bf654a4d1d",
+        "0df5e837f4b1",
+        "aea5c43edad2",
+        "d240c990a199"
       ]
     },
     {
@@ -2481,10 +2463,11 @@
           "entries": 10
         }
       ],
-      "parsed_items": 1,
-      "latest_visible_item_at": "2026-12-11T02:45:51+00:00",
-      "elapsed_seconds": 1.74,
+      "parsed_items": 2,
+      "latest_visible_item_at": "2026-12-12T06:40:34+00:00",
+      "elapsed_seconds": 4.38,
       "recent_item_ids": [
+        "0b5483f273f5",
         "c9a90ee680ed"
       ]
     },
@@ -2609,19 +2592,10 @@
           "entries": 30
         }
       ],
-      "parsed_items": 8,
-      "latest_visible_item_at": "2026-12-11T08:57:01+00:00",
-      "elapsed_seconds": 0.22,
-      "recent_item_ids": [
-        "ecd1b873a8d9",
-        "4eeefaf6e7b5",
-        "610a1ab61313",
-        "679acbb0969e",
-        "3ac70b86c0c6",
-        "ff5432ff1ab8",
-        "d613713582a8",
-        "aadd54951392"
-      ]
+      "parsed_items": 0,
+      "latest_visible_item_at": null,
+      "elapsed_seconds": 3.85,
+      "recent_item_ids": []
     },
     {
       "id": "reddit-ml",
@@ -2666,24 +2640,452 @@
   ],
   "candidates": [
     {
-      "title": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "published_at": "2026-12-11T08:57:01+00:00",
+      "title": "From Zero - How to make rebuilding fitness fun with @blakeoftoday",
+      "url": "https://choosethehardway.libsyn.com/from-zero-how-to-make-rebuilding-fitness-fun-with-blakeoftoday",
+      "published_at": "2026-12-12T13:41:00+00:00",
+      "date_kind": "published",
+      "byline": "CHOOSE THE HARD WAY™ is a trademark of Big Truck LLC. All rights reserved.",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "sport-speed",
+      "domain": "运动科学",
+      "author_id": "stephen-seiler",
+      "source_author": "Stephen Seiler",
+      "feed_url": "https://rss.libsyn.com/shows/139580/destinations/872954.xml",
+      "platform": "播客",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "402ea0b1604e",
+      "observed_authors": [
+        "Stephen Seiler"
+      ]
+    },
+    {
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "published_at": "2026-12-12T12:21:28+00:00",
+      "date_kind": "published",
+      "byline": "Sebastian Raschka, PhD",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "sebastian-raschka",
+      "source_author": "Sebastian Raschka",
+      "feed_url": "https://magazine.sebastianraschka.com/feed",
+      "platform": "博客",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "8a15e90209f9",
+      "observed_authors": [
+        "Sebastian Raschka"
+      ]
+    },
+    {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "published_at": "2026-12-12T06:51:10+00:00",
+      "date_kind": "published",
+      "byline": "闻乐",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-agent",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "61e4e3afd8d3",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "url": "https://sspai.com/post/120297",
+      "published_at": "2026-12-12T06:40:34+00:00",
+      "date_kind": "published",
+      "byline": "潦草学者",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "sspai",
+      "source_author": "少数派 · AI应用",
+      "feed_url": "https://sspai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "0b5483f273f5",
+      "observed_authors": [
+        "少数派 · AI应用"
+      ]
+    },
+    {
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "published_at": "2026-12-12T04:30:34+00:00",
+      "date_kind": "published",
+      "byline": "swyx .ai",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-eval",
+      "domain": "AI",
+      "author_id": "latent-space",
+      "source_author": "Latent Space",
+      "feed_url": "https://latent.space/feed",
+      "platform": "通讯",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "4f1ed4e7db7b",
+      "observed_authors": [
+        "Latent Space"
+      ]
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "published_at": "2026-12-12T04:21:43+00:00",
+      "date_kind": "published",
+      "byline": "一水",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "468b1eb0ee4e",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "published_at": "2026-12-12T02:52:20+00:00",
+      "date_kind": "published",
+      "byline": "一水",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-other",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "5f9d92ab930b",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "published_at": "2026-12-12T02:40:24+00:00",
+      "date_kind": "published",
+      "byline": "一水",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-agent",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "d4f1d55304ff",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "published_at": "2026-12-12T01:57:00+00:00",
+      "date_kind": "published",
+      "byline": "swyx .ai",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-eval",
+      "domain": "AI",
+      "author_id": "latent-space",
+      "source_author": "Latent Space",
+      "feed_url": "https://latent.space/feed",
+      "platform": "通讯",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "240177be74fd",
+      "observed_authors": [
+        "Latent Space"
+      ]
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "published_at": "2026-12-11T23:52:35+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-eval",
+      "domain": "AI",
+      "author_id": "simon-willison",
+      "source_author": "Simon Willison",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "platform": "博客",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "3767ebdca3f4",
+      "observed_authors": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "published_at": "2026-12-11T22:30:41+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-eval",
+      "domain": "AI",
+      "author_id": "simon-willison",
+      "source_author": "Simon Willison",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "platform": "博客",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "7ffe01c610ec",
+      "observed_authors": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "published_at": "2026-12-11T21:16:05+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-eval",
+      "domain": "AI",
+      "author_id": "simon-willison",
+      "source_author": "Simon Willison",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "platform": "博客",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "da23a289cd11",
+      "observed_authors": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_at": "2026-12-11T19:00:00+00:00",
       "date_kind": "published",
       "byline": "",
       "dois": [],
       "date_verified": true,
       "topic_id": "ai-model",
       "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
+      "author_id": "openai",
+      "source_author": "OpenAI",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "platform": "公开发布",
+      "language": "en",
+      "previous_briefs": [
+        "2026-12-12"
+      ],
+      "id": "c530ccf18939",
+      "observed_authors": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-other",
+      "domain": "AI",
+      "author_id": "deepmind",
+      "source_author": "Google DeepMind",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "platform": "公开发布",
       "language": "en",
       "previous_briefs": [],
-      "id": "aadd54951392",
+      "id": "7ca95df875c0",
       "observed_authors": [
-        "Hacker News · AI讨论"
+        "Google DeepMind"
+      ]
+    },
+    {
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "published_at": "2026-12-11T14:29:50+00:00",
+      "date_kind": "published",
+      "byline": "Nathan Lambert",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-other",
+      "domain": "AI",
+      "author_id": "nathan-lambert",
+      "source_author": "Nathan Lambert / Interconnects",
+      "feed_url": "https://www.interconnects.ai/feed",
+      "platform": "通讯",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "a08965792909",
+      "observed_authors": [
+        "Nathan Lambert / Interconnects"
+      ]
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "published_at": "2026-12-11T14:12:47+00:00",
+      "date_kind": "published",
+      "byline": "henry",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "414b313db61f",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "published_at": "2026-12-11T13:53:48+00:00",
+      "date_kind": "published",
+      "byline": "十三",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "81c896ac2607",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "Wearing the Hijab in sport – the what and the why: Understanding more about the Hijab to maximise sporting participation for all",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/11/wearing-the-hijab-in-sport-the-what-and-the-why-understanding-more-about-the-hijab-to-maximise-sporting-participation-for-all",
+      "published_at": "2026-12-11T13:22:59+00:00",
+      "date_kind": "published",
+      "byline": "bjsm",
+      "dois": [
+        "10.1080/0966369x.2013.832664",
+        "10.1080/14680777.2025.2544347",
+        "10.1177/0896920509347143"
+      ],
+      "date_verified": true,
+      "topic_id": "health-pain",
+      "domain": "运动健康",
+      "author_id": "bjsm-blog",
+      "source_author": "BJSM Blog",
+      "feed_url": "https://blogs.bmj.com/bjsm/feed/",
+      "platform": "博客",
+      "language": "en",
+      "previous_briefs": [
+        "2026-12-12"
+      ],
+      "id": "fdf779ed1b57",
+      "observed_authors": [
+        "BJSM Blog"
+      ]
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "published_at": "2026-12-11T10:59:39+00:00",
+      "date_kind": "published",
+      "byline": "衡宇",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "19bf654a4d1d",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "published_at": "2026-12-11T08:36:54+00:00",
+      "date_kind": "published",
+      "byline": "量子位的朋友们",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-other",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "0df5e837f4b1",
+      "observed_authors": [
+        "量子位"
+      ]
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "published_at": "2026-12-11T08:31:46+00:00",
+      "date_kind": "published",
+      "byline": "量子位的朋友们",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
+      "previous_briefs": [],
+      "id": "aea5c43edad2",
+      "observed_authors": [
+        "量子位"
       ]
     },
     {
@@ -2701,52 +3103,33 @@
       "feed_url": "https://simonwillison.net/atom/everything/",
       "platform": "博客",
       "language": "en",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-12-12"
+      ],
       "id": "662f458f4b05",
       "observed_authors": [
         "Simon Willison"
       ]
     },
     {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "published_at": "2026-12-11T06:19:26+00:00",
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "published_at": "2026-12-11T05:29:48+00:00",
       "date_kind": "published",
-      "byline": "",
+      "byline": "henry",
       "dois": [],
       "date_verified": true,
       "topic_id": "ai-other",
       "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
-      "language": "en",
+      "author_id": "qbitai",
+      "source_author": "量子位",
+      "feed_url": "https://www.qbitai.com/feed",
+      "platform": "博客",
+      "language": "zh",
       "previous_briefs": [],
-      "id": "610a1ab61313",
+      "id": "d240c990a199",
       "observed_authors": [
-        "Hacker News · AI讨论"
-      ]
-    },
-    {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "published_at": "2026-12-11T05:00:21+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "ecd1b873a8d9",
-      "observed_authors": [
-        "Hacker News · AI讨论"
+        "量子位"
       ]
     },
     {
@@ -2771,27 +3154,6 @@
       ]
     },
     {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "published_at": "2026-12-11T02:39:54+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-model",
-      "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "ff5432ff1ab8",
-      "observed_authors": [
-        "Hacker News · AI讨论"
-      ]
-    },
-    {
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
       "published_at": "2026-12-11T02:00:19+00:00",
@@ -2813,45 +3175,26 @@
       ]
     },
     {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "published_at": "2026-12-11T01:58:35+00:00",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "published_at": "2026-12-11T00:00:00+00:00",
       "date_kind": "published",
       "byline": "",
       "dois": [],
       "date_verified": true,
-      "topic_id": "ai-agent",
+      "topic_id": "ai-other",
       "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
+      "author_id": "huggingface",
+      "source_author": "Hugging Face",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "platform": "博客",
       "language": "en",
-      "previous_briefs": [],
-      "id": "4eeefaf6e7b5",
+      "previous_briefs": [
+        "2026-12-12"
+      ],
+      "id": "3b891474f1ec",
       "observed_authors": [
-        "Hacker News · AI讨论"
-      ]
-    },
-    {
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "published_at": "2026-12-11T00:31:36+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-eval",
-      "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "d613713582a8",
-      "observed_authors": [
-        "Hacker News · AI讨论"
+        "Hugging Face"
       ]
     },
     {
@@ -2873,6 +3216,50 @@
       "id": "5232e4b68b58",
       "observed_authors": [
         "Hugging Face"
+      ]
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "date_kind": "published",
+      "byline": "",
+      "dois": [],
+      "date_verified": true,
+      "topic_id": "ai-eval",
+      "domain": "AI",
+      "author_id": "openai",
+      "source_author": "OpenAI",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "platform": "公开发布",
+      "language": "en",
+      "previous_briefs": [
+        "2026-12-12"
+      ],
+      "id": "e81222d19300",
+      "observed_authors": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra now available on AI Gateway",
+      "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "date_kind": "updated_only",
+      "byline": "Zachary Chen",
+      "dois": [],
+      "date_verified": false,
+      "topic_id": "ai-model",
+      "domain": "AI",
+      "author_id": "vercel",
+      "source_author": "Vercel",
+      "feed_url": "https://vercel.com/atom",
+      "platform": "博客",
+      "language": "en",
+      "previous_briefs": [],
+      "id": "8be7906f8e35",
+      "observed_authors": [
+        "Vercel"
       ]
     },
     {
@@ -2984,27 +3371,6 @@
       "id": "413991a54afc",
       "observed_authors": [
         "Hugging Face"
-      ]
-    },
-    {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-      "published_at": "2026-12-10T17:17:34+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-model",
-      "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "3ac70b86c0c6",
-      "observed_authors": [
-        "Hacker News · AI讨论"
       ]
     },
     {
@@ -3211,7 +3577,9 @@
       "feed_url": "https://deepmind.google/blog/rss.xml",
       "platform": "公开发布",
       "language": "en",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-12-12"
+      ],
       "id": "f3b98ebd5cc3",
       "observed_authors": [
         "Google DeepMind"
@@ -3239,27 +3607,6 @@
       ]
     },
     {
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "url": "https://www.qbitai.com/2026/12/516410.html",
-      "published_at": "2026-12-10T10:39:10+00:00",
-      "date_kind": "published",
-      "byline": "Jay",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-agent",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "110c5865bcab",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "published_at": "2026-12-10T09:18:08+00:00",
@@ -3278,48 +3625,6 @@
       "id": "83f53d7fcbd4",
       "observed_authors": [
         "Hugging Face"
-      ]
-    },
-    {
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-      "url": "https://www.qbitai.com/2026/12/516403.html",
-      "published_at": "2026-12-10T09:09:23+00:00",
-      "date_kind": "published",
-      "byline": "梦瑶",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "f4c309d4b995",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
-      "published_at": "2026-12-10T08:54:39+00:00",
-      "date_kind": "published",
-      "byline": "思邈",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-eval",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "756199f9b643",
-      "observed_authors": [
-        "量子位"
       ]
     },
     {
@@ -3367,90 +3672,6 @@
       ]
     },
     {
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "url": "https://www.qbitai.com/2026/12/516330.html",
-      "published_at": "2026-12-10T07:23:45+00:00",
-      "date_kind": "published",
-      "byline": "量子位的朋友们",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "25b5758f72f0",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "published_at": "2026-12-10T07:10:13+00:00",
-      "date_kind": "published",
-      "byline": "量子位的朋友们",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-model",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "56186020d9f4",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
-      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-      "url": "https://www.qbitai.com/2026/12/516318.html",
-      "published_at": "2026-12-10T06:13:21+00:00",
-      "date_kind": "published",
-      "byline": "量子位的朋友们",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-agent",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "a20f76b865e1",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
-      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-      "url": "https://www.qbitai.com/2026/12/516312.html",
-      "published_at": "2026-12-10T06:07:23+00:00",
-      "date_kind": "published",
-      "byline": "量子位的朋友们",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "5683cdb97e67",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
       "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
       "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
       "published_at": "2026-12-10T04:44:23+00:00",
@@ -3469,27 +3690,6 @@
       "id": "3fba89d3e647",
       "observed_authors": [
         "Latent Space"
-      ]
-    },
-    {
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "url": "https://www.qbitai.com/2026/12/516244.html",
-      "published_at": "2026-12-10T03:56:41+00:00",
-      "date_kind": "published",
-      "byline": "田, 晏林",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-agent",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "c9e1fcbb1039",
-      "observed_authors": [
-        "量子位"
       ]
     },
     {
@@ -3902,27 +4102,6 @@
       ]
     },
     {
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "published_at": "2026-12-09T15:49:30+00:00",
-      "date_kind": "published",
-      "byline": "田, 晏林",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "5ce0457e3ac6",
-      "observed_authors": [
-        "量子位"
-      ]
-    },
-    {
       "title": "Motorized Flywheel Training for Lower Extremity Rehab and Return to Play",
       "url": "https://simplifaster.com/articles/motorized-flywheel-training-for-lower-extremity-rehab-and-return-to-play",
       "published_at": "2026-12-09T15:46:36+00:00",
@@ -3943,27 +4122,6 @@
       "id": "cd5a1849114e",
       "observed_authors": [
         "SimpliFaster"
-      ]
-    },
-    {
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "published_at": "2026-12-09T15:22:15+00:00",
-      "date_kind": "published",
-      "byline": "Jay",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "qbitai",
-      "source_author": "量子位",
-      "feed_url": "https://www.qbitai.com/feed",
-      "platform": "博客",
-      "language": "zh",
-      "previous_briefs": [],
-      "id": "c0e53d551b2c",
-      "observed_authors": [
-        "量子位"
       ]
     },
     {
@@ -4006,27 +4164,6 @@
       "id": "d07834eb3d56",
       "observed_authors": [
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Tensordyne is making AI more efficient using logarithms",
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "published_at": "2026-12-09T06:11:44+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "hacker-news",
-      "source_author": "Hacker News · AI讨论",
-      "feed_url": "https://news.ycombinator.com/rss",
-      "platform": "社区",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "679acbb0969e",
-      "observed_authors": [
-        "Hacker News · AI讨论"
       ]
     },
     {
@@ -4457,7 +4594,9 @@
       "feed_url": "https://gabbettperformance.com.au/feed/",
       "platform": "博客",
       "language": "en",
-      "previous_briefs": [],
+      "previous_briefs": [
+        "2026-12-12"
+      ],
       "id": "d67a16977831",
       "observed_authors": [
         "Tim Gabbett / Gabbett Performance"
@@ -5403,48 +5542,6 @@
       ]
     },
     {
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
-      "published_at": "2026-12-03T23:59:21+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-eval",
-      "domain": "AI",
-      "author_id": "simon-willison",
-      "source_author": "Simon Willison",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "platform": "博客",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "46277a20dae0",
-      "observed_authors": [
-        "Simon Willison"
-      ]
-    },
-    {
-      "title": "datasette-graphql 3.1a0",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
-      "published_at": "2026-12-03T19:04:57+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-eval",
-      "domain": "AI",
-      "author_id": "simon-willison",
-      "source_author": "Simon Willison",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "platform": "博客",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "656acef1de1c",
-      "observed_authors": [
-        "Simon Willison"
-      ]
-    },
-    {
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
       "published_at": "2026-12-03T18:00:00+00:00",
@@ -5702,29 +5799,6 @@
       "id": "7e66f6f126e0",
       "observed_authors": [
         "Latent Space"
-      ]
-    },
-    {
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
-      "published_at": "2026-12-03T05:06:41+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-other",
-      "domain": "AI",
-      "author_id": "simon-willison",
-      "source_author": "Simon Willison",
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "platform": "博客",
-      "language": "en",
-      "previous_briefs": [
-        "2026-12-04"
-      ],
-      "id": "2f13771013b3",
-      "observed_authors": [
-        "Simon Willison"
       ]
     },
     {
@@ -6292,27 +6366,6 @@
       ]
     },
     {
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
-      "published_at": "2026-12-01T20:18:12+00:00",
-      "date_kind": "published",
-      "byline": "Latent.Space",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-eval",
-      "domain": "AI",
-      "author_id": "latent-space",
-      "source_author": "Latent Space",
-      "feed_url": "https://latent.space/feed",
-      "platform": "通讯",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "4113047386f9",
-      "observed_authors": [
-        "Latent Space"
-      ]
-    },
-    {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
       "published_at": "2026-12-01T17:01:46+00:00",
@@ -6545,27 +6598,6 @@
       "id": "ee4f4765ef21",
       "observed_authors": [
         "Ethan Mollick"
-      ]
-    },
-    {
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
-      "published_at": "2026-11-30T22:02:40+00:00",
-      "date_kind": "published",
-      "byline": "swyx .ai",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-eval",
-      "domain": "AI",
-      "author_id": "latent-space",
-      "source_author": "Latent Space",
-      "feed_url": "https://latent.space/feed",
-      "platform": "通讯",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "fa677352e65f",
-      "observed_authors": [
-        "Latent Space"
       ]
     },
     {
@@ -6910,50 +6942,6 @@
       "id": "346830de5948",
       "observed_authors": [
         "Vercel"
-      ]
-    },
-    {
-      "title": "Is Rehab So Different from Performance Training?",
-      "url": "https://gabbettperformance.com.au/is-rehab-so-different-from-performance-training",
-      "published_at": "2026-11-29T05:06:44+00:00",
-      "date_kind": "published",
-      "byline": "admin",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "sport-load",
-      "domain": "运动科学",
-      "author_id": "gabbett",
-      "source_author": "Tim Gabbett / Gabbett Performance",
-      "feed_url": "https://gabbettperformance.com.au/feed/",
-      "platform": "博客",
-      "language": "en",
-      "previous_briefs": [
-        "2026-11-30"
-      ],
-      "id": "0c5e9e6122f3",
-      "observed_authors": [
-        "Tim Gabbett / Gabbett Performance"
-      ]
-    },
-    {
-      "title": "Evaluating agents entirely on the Hub",
-      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "published_at": "2026-11-28T00:00:00+00:00",
-      "date_kind": "published",
-      "byline": "",
-      "dois": [],
-      "date_verified": true,
-      "topic_id": "ai-eval",
-      "domain": "AI",
-      "author_id": "huggingface",
-      "source_author": "Hugging Face",
-      "feed_url": "https://huggingface.co/blog/feed.xml",
-      "platform": "博客",
-      "language": "en",
-      "previous_briefs": [],
-      "id": "edaed740a369",
-      "observed_authors": [
-        "Hugging Face"
       ]
     }
   ]
