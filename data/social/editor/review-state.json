@@ -54,5 +54,33 @@
     "reviewed_on": "2026-12-13",
     "revisit_on": "2026-12-20",
     "reason": "纳入社媒栏，物理约束优化与现实规模仿真具有明确技术增量。"
+  },
+  "https://complementarytraining.com/resisted-sprint-training-with-sleds": {
+    "version": "eb3917fe41642588de97",
+    "status": "reported",
+    "reviewed_on": "2026-12-14",
+    "revisit_on": "2026-12-21",
+    "reason": "纳入社媒栏；用速度损失和动作变化解释雪橇配重，具有可执行的训练价值。"
+  },
+  "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
+    "version": "da0e586aeb9a15d31360",
+    "status": "reported",
+    "reviewed_on": "2026-12-14",
+    "revisit_on": "2026-12-21",
+    "reason": "纳入社媒栏；AT Protocol身份接入与Datasette权限模型具有直接工作流价值。"
+  },
+  "https://huggingface.co/blog/hf-s3ream": {
+    "version": "07cce1ce8e9a58e797ff",
+    "status": "reported",
+    "reviewed_on": "2026-12-14",
+    "revisit_on": "2026-12-21",
+    "reason": "纳入社媒栏；提供PB级对象存储迁移的规模、吞吐、成本和完整性边界。"
+  },
+  "https://www.qbitai.com/2026/12/516721.html": {
+    "version": "013ee953c74a77b0cf10",
+    "status": "reported",
+    "reviewed_on": "2026-12-14",
+    "revisit_on": "2026-12-21",
+    "reason": "纳入社媒栏；Qwen-SVG与CodeAudio展示可编辑代码化音画资产的新方向。"
   }
 }

@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "title": "每日专业资讯简报｜社媒热点｜2026-12-14",
+  "observed_at": "2026-12-14T07:55:01+08:00",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 1,
+      "AI": 4
+    },
+    "signal": "近期讨论的共同方向是把复杂工具变成可检查的操作单元：雪橇负荷、康复进阶、身份权限、数据搬运和多模态代码都需要明确参数与失败边界。"
+  },
+  "navigation": {
+    "prev": "2026-12-13",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：雪橇阻力训练的关键不是“轻或重”的标签，而是负荷如何改变速度、技术和目标适应。",
+    "运动健康": "本板块重点：更积极的腘绳肌康复应表现为有标准的渐进暴露，而不是跳过症状、力量和跑动反应复测。",
+    "AI": "本板块重点：身份、数据迁移、集群部署和多模态生成都在向代码化工作流推进，审计和可复现性随之成为核心价值。"
+  },
+  "items": [
+    {
+      "id": "s-20261214-resisted-sprint-sleds",
+      "domain": "运动科学",
+      "title": "Resisted Sprint Training With Sleds",
+      "short_title": "雪橇冲刺应按速度损失与目标配重",
+      "priority": "值得了解",
+      "one_liner": "Mladen Jovanović重新整理雪橇阻力训练，讨论负荷—速度剖面、技术变化和不同配重的训练目的。",
+      "what": "Complementary Training发布雪橇阻力冲刺专题，围绕负荷如何改变加速度、速度和动作模式组织实践问题，并把配重选择放回运动员和训练目标中讨论。",
+      "why": "同一雪橇重量对不同运动员造成的速度损失不同；只用体重百分比配重，会把实际刺激差异藏在统一处方后面。",
+      "practice": "记录无阻力与不同负荷下的10–20米时间或速度损失，按“技术保持、加速力量或重阻力专项”分别设区间；每次提高负荷后检查躯干、触地和步长是否偏离目标。",
+      "evidence": "教练方法文章；基于作者长期建模和实践整理，本期未核验到新的对照试验结果。",
+      "confidence": "中",
+      "confidence_reason": "文章主题与发布日期由公开订阅核实，配重框架有实践用途，但具体内容按可访问摘要范围报道。",
+      "source": {
+        "label": "Complementary Training",
+        "url": "https://complementarytraining.com/resisted-sprint-training-with-sleds"
+      },
+      "limit": "",
+      "author": "Mladen Jovanović",
+      "platform": "专业博客",
+      "published_date": "2026-12-13"
+    },
+    {
+      "id": "s-20261214-hamstring-aggressive-rehab",
+      "domain": "运动健康",
+      "title": "Developing a more aggressive approach to hamstring injury rehabilitation",
+      "short_title": "积极康复需要结构化进阶标准",
+      "priority": "值得了解",
+      "one_liner": "Tim Parham讨论如何在保持结构的同时减少僵化，以运动员参与和跨专业协作推进腘绳肌与小腿康复。",
+      "what": "Pacey Performance Podcast访谈把焦点放在更积极的腘绳肌康复、运动员认同和跨专业协作。公开页面强调：方案可以保持结构，却不必被固定时间表锁死，并延伸到腘绳肌和小腿负荷管理。",
+      "why": "“积极”若没有进阶标准，容易被误读为提前加量；真正可执行的差别是能否根据力量、跑动暴露和次日反应更快调整，而不是按日历等待。",
+      "practice": "把跑速、离心力量、症状和次日反应写成阶段门槛；达到标准就推进暴露，未达到则调整剂量，并让医疗、体能和运动员共享同一记录。",
+      "evidence": "专业播客与文章导读；专家实践观点，公开可读范围为节目介绍而非临床试验。",
+      "confidence": "中",
+      "confidence_reason": "主题、作者和实践框架可核验；具体病例和完整论证位于节目/会员内容，未超出公开信息作效果判断。",
+      "source": {
+        "label": "Sportsmith / Pacey Performance Podcast",
+        "url": "https://www.sportsmith.co/articles/developing-a-more-aggressive-approach-to-hamstring-injury-rehabilitation/"
+      },
+      "limit": "",
+      "author": "Tim Parham、Rob Pacey",
+      "platform": "播客 / 专业文章",
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": "s-20261214-datasette-atproto-auth",
+      "domain": "AI",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions",
+      "short_title": "Datasette接入AT Protocol身份",
+      "priority": "值得了解",
+      "one_liner": "datasette-auth-atproto让Datasette可用Bluesky或其他AT Protocol身份登录，无需先配置第三方OAuth应用。",
+      "what": "Simon Willison发布datasette-auth-atproto 0.1及演示。插件接受Bluesky或其他AT Protocol身份登录，安装后即可工作，不要求站点先向第三方注册OAuth应用；文章同时演示Datasette的权限模型。",
+      "why": "身份提供者配置一直是小型内部数据工具的部署摩擦点。基于开放身份标识符的登录把认证接入成本降低，但授权仍需由应用明确配置。",
+      "practice": "原型或小团队Datasette可先在测试实例验证登录和DID映射；把认证与授权分开测试，逐项检查数据库、表和操作权限，不能把“成功登录”当成“允许读取全部数据”。",
+      "evidence": "作者发布说明、插件0.1和演示视频；功能为维护者实测发布事实。",
+      "confidence": "高",
+      "confidence_reason": "插件、版本、安装行为和发布时间均可由作者页面核验；安全性仍取决于具体权限配置。",
+      "source": {
+        "label": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "个人博客 / 视频",
+      "published_date": "2026-12-12"
+    },
+    {
+      "id": "s-20261214-hf-s3ream",
+      "domain": "AI",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "short_title": "S3到HF的数据迁移可直接流式并行",
+      "priority": "值得了解",
+      "one_liner": "hf-s3ream将1,017 TiB、1,170万文件在5小时40分内直接迁移，平均吞吐约50 GiB/s。",
+      "what": "Hugging Face发布hf-s3ream，可从终端或Web启动HF Jobs，在S3与HF Buckets间直接流式复制。官方测试用16至64个copier处理1,017 TiB、1,170万文件，5小时40分完成，平均约50 GiB/s、峰值70 GiB/s，Jobs成本低于每TiB 1美元。",
+      "why": "PB级迁移的瓶颈通常是中转机器、并发编排和失败恢复。把计算贴近两端对象存储，可避免本地下载再上传，并使吞吐和成本可观测。",
+      "practice": "先用小前缀测试权限、并发和对象命名，再逐级扩大copier数量；使用短期只读S3凭据。完成后另做抽样校验或校验和流程，因为工具当前核对文件数和总字节，不核对内容哈希。",
+      "evidence": "官方工程文章与开源工具；规模、吞吐和成本为作者基准。",
+      "confidence": "中",
+      "confidence_reason": "实现和大规模运行记录可核查，但性能依赖区域、对象大小和账户配额，完整性校验不含checksum。",
+      "source": {
+        "label": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/hf-s3ream"
+      },
+      "limit": "",
+      "author": "Hugging Face",
+      "platform": "官方博客",
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": "s-20261214-google-ax-kubernetes",
+      "domain": "AI",
+      "title": "Run AI agents on Kubernetes with Agent Sandbox (AX) v0.4",
+      "short_title": "AX让Agent沙箱从本地迁移到Kubernetes",
+      "priority": "快讯",
+      "one_liner": "Google AX v0.4用同一套manifest在本地与GKE运行Agent沙箱，并新增任务提升与生命周期管理。",
+      "what": "Google介绍Agent Sandbox（AX）v0.4：开发者可用相同资源定义在本地或GKE启动隔离的Agent任务，并通过promote把本地任务提升到集群。官方演示中提升后的任务约13秒完成；API仍为v1alpha1预览。",
+      "why": "Agent执行代码时需要隔离、资源限制和可销毁环境。若本地与集群使用同一声明，团队可减少从实验到并发运行时重新编排的差异。",
+      "practice": "先用无敏感凭据的任务验证镜像、网络和文件边界，再测试提升、超时和清理；预览API不应直接绑定关键生产流程，并需单独核算空闲集群成本。",
+      "evidence": "Google Developers官方技术文章；v0.4预览功能和演示数据，尚非独立性能评测。",
+      "confidence": "中",
+      "confidence_reason": "版本能力和演示可由官方材料核验，但稳定性、成本和隔离强度需按实际集群验证。",
+      "source": {
+        "label": "Google Developers Blog",
+        "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
+      },
+      "limit": "",
+      "author": "Google Cloud / Kubernetes SIGs",
+      "platform": "官方博客",
+      "published_date": "2026-12-10"
+    },
+    {
+      "id": "s-20261214-qwen-svg-codeaudio",
+      "domain": "AI",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "short_title": "Qwen-SVG以代码表达可编辑音画",
+      "priority": "快讯",
+      "one_liner": "量子位展示Qwen-SVG/CodeAudio用结构化代码表达文字、图形与声音，使音画内容可直接编辑参数。",
+      "what": "量子位报道Qwen-SVG和CodeAudio演示：视觉元素以SVG文本、位置和样式表达，声音则用频率成分、量化系数和能量参数等结构化代码描述，可生成语音、乐器和环境声并与画面组合。",
+      "why": "将媒体变成可读代码，意味着内容可被版本控制、局部修改和程序化组合；它更接近可编辑生成资产，而不是一次性像素或音频输出。",
+      "practice": "适合用于可复现教学图、数据叙事和轻量交互原型；评估时分别检查视觉正确性、音频可懂度、文件体积和浏览器性能，不要仅凭演示片段判断通用音频生成质量。",
+      "evidence": "中文科技媒体对公开演示的报道；展示性质，未提供标准化音频质量或跨任务基准。",
+      "confidence": "中",
+      "confidence_reason": "代码结构和演示内容可由公开报道核验，但效果结论主要来自示例，缺少独立系统评测。",
+      "source": {
+        "label": "量子位",
+        "url": "https://www.qbitai.com/2026/12/516721.html"
+      },
+      "limit": "",
+      "author": "闻乐 / 量子位",
+      "platform": "中文科技媒体 / 微信公众号",
+      "published_date": "2026-12-12"
+    }
+  ],
+  "professional_judgment": [
+    "运动实践中，参数化比标签更有价值：雪橇训练记录速度损失，腘绳肌康复记录阶段门槛和次日反应，才能让“更重”或“更积极”变成可复测的决策。",
+    "AI工作流正在把身份、数据、执行环境和媒体资产都转为代码对象。短期最值得做的是补齐权限、校验、资源清理和版本控制，而不是仅追逐演示速度。"
+  ],
+  "trends_url": "data/social/trends/2026-12-14.json"
+}

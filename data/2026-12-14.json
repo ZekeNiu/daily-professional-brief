@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-14",
+  "title": "每日专业资讯简报｜2026-12-14",
+  "summary": {
+    "total": 10,
+    "counts": {
+      "运动科学": 5,
+      "运动健康": 3,
+      "AI": 2
+    },
+    "signal": "今天最值得更新的认识是：训练与康复技术的价值取决于能否跨过验证、依从性和时机三道门槛；模型分数、热身激活和数字化干预本身都不是效果。"
+  },
+  "navigation": {
+    "prev": "2026-12-13",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：监控模型必须检查数据泄漏与外部验证，急性激活则必须把疲劳窗口纳入方案设计。",
+    "运动健康": "本板块重点：康复策略应同时报告功能结局、实施依从性与阶段差异，排名和算法提醒不能替代复测。",
+    "AI": "本板块重点：Agent工具链正在向可编辑上下文和可审计评测推进，但性能结论仍要区分厂商基准与真实任务。"
+  },
+  "items": [
+    {
+      "id": "j-20261214-training-load-ml-review",
+      "domain": "运动科学",
+      "title": "Machine learning for training-load monitoring in athletes: a scoping review of applications, data sources, algorithms, and translational readiness",
+      "short_title": "训练负荷机器学习仍卡在验证环节",
+      "priority": "重点关注",
+      "one_liner": "46项研究中仅1项达到实施级标准，21项存在高数据泄漏风险，说明算法精度尚未转化为可部署证据。",
+      "what": "范围综述纳入46项运动员训练负荷机器学习研究。常见验证是简单训练—测试划分（14项）和k折交叉验证（8项）；仅1项做外部验证、1项做前瞻验证，21项被评为高数据泄漏风险，最终只有1项满足实施级准备标准。",
+      "why": "训练负荷数据高度依赖同一运动员、同一队伍和连续时间段。若随机拆分让同一人的相邻数据同时进入训练集和测试集，漂亮的性能指标会高估模型面对新运动员或下赛季时的能力。",
+      "practice": "建立模型时按运动员和时间双重隔离验证集，优先报告留一运动员、时间外推和独立队伍结果；采购产品时要求查看外部验证、校准度与错误案例，而不只看AUC或平均误差。",
+      "evidence": "范围综述；46项研究，系统评估数据源、算法、验证策略、泄漏风险和转化准备度。",
+      "confidence": "高",
+      "confidence_reason": "综述直接比较了验证设计和转化标准，结论指向研究方法现状，而非宣称某一算法无效。",
+      "source": {
+        "label": "BMC Sports Science, Medicine and Rehabilitation",
+        "url": "https://doi.org/10.1186/s13102-026-02324-1"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-pape-bench-fatigue",
+      "domain": "运动科学",
+      "title": "Acute Post-Activation Performance Enhancement (PAPE) Effects of A Ballistic Medicine Ball Throw Versus Maximal Strength Activation on Upper Body Push Power",
+      "short_title": "重负荷激活在5分钟窗口降低推举功率",
+      "priority": "重点关注",
+      "one_liner": "28名训练男性的交叉试验未观察到PAPE；两组90% 1RM卧推后5分钟峰值功率下降约3.9%。",
+      "what": "28名有训练经验的男性完成随机交叉条件：90% 1RM卧推、弹道药球投掷和主动对照。重负荷条件后5分钟峰值功率下降67 W、峰值速度下降0.071 m/s；与药球条件相比也分别低97.7 W和0.086 m/s。10分钟时条件间差异消失，药球投掷没有优于对照。",
+      "why": "结果直接显示，激活方案的负荷和等待时间共同决定表现；高强度刺激产生的疲劳可在目标动作开始时覆盖潜在增强。",
+      "practice": "上肢爆发任务前不要默认套用两组90% 1RM卧推并等待5分钟。若使用重负荷激活，应先在个体内测试等待时间与剂量；药球投掷可作为低成本热身，但本研究不支持把它写成稳定的增效手段。",
+      "evidence": "随机、被试内交叉试验；28名训练男性；测量5分钟与10分钟的卧推抛峰值功率和速度。",
+      "confidence": "高",
+      "confidence_reason": "交叉设计和直接机械功率结局支持急性判断，但只覆盖训练男性和单次上肢任务。",
+      "source": {
+        "label": "Journal of Sports Science and Medicine",
+        "url": "https://doi.org/10.52082/jssm.2026.903"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-trpe-american-football",
+      "domain": "运动科学",
+      "title": "t-RPE: Adaptive Session Rating Method for Perceived Exertion considering Physical Load applying to American Football by Machine Learning Approach",
+      "short_title": "位置特异负荷可解释RPE差异",
+      "priority": "值得了解",
+      "one_liner": "t-RPE用可穿戴距离和冲击数据结合LightGBM与SHAP，按位置识别影响美式橄榄球主观负荷的不同因素。",
+      "what": "研究把训练距离、速度与冲击等可穿戴负荷数据和运动员RPE结合，以LightGBM建模并用SHAP解释位置特异的影响因素，提出t-RPE作为对传统session-RPE的自适应补充。",
+      "why": "同一个RPE总分可能来自不同机械暴露；把位置和外部负荷纳入解释，可区分跑动量、碰撞和高速动作对主观强度的不同贡献。",
+      "practice": "可把该方法作为监控仪表盘的解释层：先保留运动员自评，再显示本位置最可能贡献负荷的变量。不要把模型输出当成真实疲劳或伤病风险，也不要在未做本队验证时直接设阈值。",
+      "evidence": "机器学习方法研究；美式橄榄球队可穿戴外部负荷与RPE数据，LightGBM预测并以SHAP解释。",
+      "confidence": "中",
+      "confidence_reason": "方法和位置差异有明确数据支持，但可迁移性、前瞻决策效果和伤病结局尚未建立。",
+      "source": {
+        "label": "IEEE Access",
+        "url": "https://doi.org/10.1109/ACCESS.2026.3760785"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-running-knee-load-predictors",
+      "domain": "运动科学",
+      "title": "Biomechanical predictors of patellofemoral and tibiofemoral joint loads during running",
+      "short_title": "跑步膝负荷由多项动作变量共同预测",
+      "priority": "值得了解",
+      "one_liner": "106名跑者的肌骨建模显示，垂直地反力、膝屈曲、踝背屈、步长和着地角共同解释膝关节负荷。",
+      "what": "研究在106名跑者（女性53名、男性53名）的仪器化跑台任务中采集三维运动学和动力学，并用肌骨模型估计髌股与胫股关节负荷。峰值垂直地反力、膝屈曲、踝背屈、支撑期步长和足着地角进入预测模型，未发现显著的性别特异预测差异。",
+      "why": "膝负荷不是由单一落地方式决定；多个变量共同变化时，只改脚着地角可能把负荷重新分配到其他结构。",
+      "practice": "跑姿评估至少同步检查地反力、膝踝角度和步态时空参数，并用症状及跑量复测判断调整是否有效。该研究适合生成可检验的动作假设，不适合单独据模型估值开康复处方。",
+      "evidence": "横断面实验室研究；n=106；三维动作捕捉、仪器化跑台与肌骨模型估计关节负荷。",
+      "confidence": "中",
+      "confidence_reason": "样本性别平衡且测量完整，但关节负荷来自计算模型，研究未测试动作干预或临床结局。",
+      "source": {
+        "label": "Journal of Sports Sciences",
+        "url": "https://doi.org/10.1080/02640414.2026.2741753"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-basketball-nmt-warmup",
+      "domain": "运动科学",
+      "title": "Increases in Agility and Quantitative Movement Quality Following a Coach-Led, Basketball-Specific Neuromuscular Training Warm-Up Programme",
+      "short_title": "教练主导热身与敏捷和动作质量改善并行",
+      "priority": "快讯",
+      "one_liner": "73名高中篮球运动员完成10–14周、每次10分钟的专项神经肌肉热身后，敏捷和单腿蹲指标改善，但研究没有对照组。",
+      "what": "42名男性和31名女性高中篮球运动员完成教练主导的10分钟专项神经肌肉热身，持续10–14周。Lane Agility时间及单腿蹲综合动作指标改善；参与次数更多、基线较差者的变化更大。",
+      "why": "短时、嵌入常规训练的方案有较好的实施可行性，并提示剂量与基线能力可能影响收益。",
+      "practice": "可把10分钟热身设计成可计数的训练暴露，并在周期前后复测敏捷和单腿动作；由于缺少对照组，应把结果作为方案监控依据，而非认定热身已经证明能预防伤病。",
+      "evidence": "单组前后研究；73名高中篮球运动员；10–14周教练主导方案。",
+      "confidence": "中",
+      "confidence_reason": "真实队伍实施和剂量记录有实践价值，但无对照设计无法排除训练、成熟和重复测试效应。",
+      "source": {
+        "label": "Musculoskeletal Care",
+        "url": "https://doi.org/10.1002/msc.70307"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-ireductai-negative-rct",
+      "domain": "运动健康",
+      "title": "Effect of an Unsupervised Multidomain Intervention on Time to First Injury Complaint Restricting Sport Participation in Adult Athletes: The I-ReductAI Randomized Controlled Trial",
+      "short_title": "无监督多域伤病预防未改善主要结局",
+      "priority": "重点关注",
+      "one_liner": "全国随机试验未延长限制参赛伤病的发生时间，且中后期训练依从性降至每周中位0.4次。",
+      "what": "643名18–45岁运动员随机接受20周无监督教育、神经肌肉训练、心理模块和机器学习伤病反馈，或维持常规。主要分析纳入243人；首次限制参与的伤病投诉时间无改善（HR 1.58，95%CI 0.78–3.20，p=0.21），次要结局也无组间差异。训练依从性从前6周每周中位3.3次降至后续0.4次。",
+      "why": "该阴性结果把数字化干预的关键瓶颈定位在持续实施，而不是模块数量。算法反馈和多域内容若无法维持使用频率，就难以转化为伤病结局。",
+      "practice": "部署类似方案时，把第6周后的留存率、每周完成次数和原因追踪设为核心指标；在依从性下降时优先调整教练支持、时长和训练嵌入方式，不要先增加更多内容或风险评分。",
+      "evidence": "全国随机对照试验；643人随机，主要分析243人；20周无监督多域干预。",
+      "confidence": "高",
+      "confidence_reason": "随机设计和伤病时间结局直接支持无总体效果的判断，依从性数据为失败机制提供具体线索。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://doi.org/10.1186/s40798-026-01146-2"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-tka-movement-biofeedback",
+      "domain": "运动健康",
+      "title": "Movement Pattern Biofeedback Training Improves Short- and Long-term Limb Loading Mechanics During Step Descent After Total Knee Arthroplasty",
+      "short_title": "TKA动作反馈改变下台阶负荷分配",
+      "priority": "值得了解",
+      "one_liner": "138人的随机试验次分析显示，动作模式反馈在术后10周和6个月改变双侧负荷速率，但未改变峰值膝伸展力矩。",
+      "what": "随机试验的次要分析对138名全膝关节置换患者在术前、术后10周、6个月和2年进行三维下台阶测试。MOVE动作模式反馈组在10周降低手术侧负荷速率，在6个月降低非手术侧负荷速率；峰值膝伸展力矩无组间差异。术前动作模式解释了部分长期负荷变异。",
+      "why": "生物力学改善并非所有指标同步变化。负荷速率和峰值关节力矩回答不同问题，单一“动作质量”总分会掩盖这种分化。",
+      "practice": "TKA康复可在术前记录下台阶策略，术后分别追踪双侧负荷速率和膝伸展力矩；反馈目标应对应当前阶段的具体补偿，而不是追求所有指标同时对称。",
+      "evidence": "随机对照试验次要生物力学分析；n=138；四个时间点三维下台阶测试。",
+      "confidence": "中",
+      "confidence_reason": "纵向随机数据支持组间差异，但本报告聚焦次要机械结局，不能据此推断疼痛或长期功能优越。",
+      "source": {
+        "label": "Journal of Orthopaedic & Sports Physical Therapy",
+        "url": "https://doi.org/10.2519/jospt.2026.14274"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-aclr-rehab-network-meta",
+      "domain": "运动健康",
+      "title": "Comparative efficacy and safety of rehabilitation interventions for functional recovery following anterior cruciate ligament reconstruction: a systematic review and network meta-analysis",
+      "short_title": "交叉教育在ACLR早期力量结局中排名靠前",
+      "priority": "值得了解",
+      "one_liner": "17项RCT的网络Meta分析把交叉教育列为股四头肌力量和单腿跳对称性的领先方案，但网络稀疏且阶段异质。",
+      "what": "网络Meta分析纳入17项RCT。相较标准康复，交叉教育的股四头肌力量差异为+9.91个百分点（95%CI 4.80–15.02），P-score 0.92；血流限制训练和神经肌肉训练分别为+6.93和+6.46。单腿跳LSI方面，交叉教育为+9.42（95%CI 3.03–15.81）。",
+      "why": "交叉教育可在手术侧负荷受限阶段利用对侧训练维持神经驱动，是值得纳入早期方案设计的低设备策略；但排名来自稀疏、星形网络，不能视为确定的全程最佳方案。",
+      "practice": "在术后早期、患侧高负荷尚受限时，可把对侧高质量力量训练加入标准康复，并以患侧力量和跳跃测试复测是否产生转移；进入跑跳与重返运动阶段后，仍需逐步恢复患侧专项负荷。",
+      "evidence": "系统综述与网络Meta分析；17项随机试验；康复阶段、方案剂量和报告结局存在异质性。",
+      "confidence": "中",
+      "confidence_reason": "直接效应给出量化差异，但网络稀疏、重返运动和不良事件数据有限，治疗排名主要用于生成方案假设。",
+      "source": {
+        "label": "BMC Musculoskeletal Disorders",
+        "url": "https://doi.org/10.1186/s12891-026-10792-2"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-freehand-agent-harness",
+      "domain": "AI",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "short_title": "可编辑上下文的极简Agent框架",
+      "priority": "值得了解",
+      "one_liner": "微软研究提出让模型直接编辑对话文件的极简harness，作者基准报告平均提高5.1分并降低49%成本。",
+      "what": "Freehand把Agent运行时缩减为shell、模型可编辑的对话文件和用量计量器，让模型自行压缩、删除或重组上下文。作者在11个设置、3个前沿模型家族中报告较一方harness平均提高5.1个得分点、成本下降49%；较弱模型在一方harness上仍更好。",
+      "why": "它把上下文管理从框架的固定策略变成模型可观察、可修改的工作对象，提供了检验“模型是否已经能管理自己的记忆”的简洁实验基线。",
+      "practice": "在代码Agent评测中加入一个极简可编辑上下文基线，并记录模型删除了什么、何时压缩以及失败后如何恢复；只在本地任务集复现实验后再替换生产harness。",
+      "evidence": "研究预印本与开源原型；11个实验设置、3个模型家族；性能数字来自作者评测。",
+      "confidence": "中",
+      "confidence_reason": "方法、代码和作者基准可核查，但尚缺独立复现，且结果显示能力较弱模型并不受益。",
+      "source": {
+        "label": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/publication/freehand-the-bitter-lesson-comes-to-agent-harnesses/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261214-promptfoo-01280",
+      "domain": "AI",
+      "title": "promptfoo 0.128.0",
+      "short_title": "Agent评测工具强化审计与Responses API",
+      "priority": "快讯",
+      "one_liner": "promptfoo 0.128.0加入ModelAudit/SARIF基线、Agent插件和Claude Managed Agents工作流，并将OpenAI默认切到Responses API。",
+      "what": "0.128.0版本加入ModelAudit 0.3与SARIF基线、内置AI Agent插件、Claude Managed Agents工作流和Qwen Audio评测示例；OpenAI provider默认使用Responses API。OpenCode与Docker构建调整包含破坏性变更。",
+      "why": "安全扫描结果可进入SARIF和CI基线，Agent与模型评测也更容易放进同一回归流程；默认API变化则可能改变工具调用、状态管理和现有测试快照。",
+      "practice": "升级前固定一组代表性回归集，对Responses API迁移、Agent工具调用和Docker构建分别做快照比较；把SARIF输出接入代码审查，但保留人工核查高风险发现。",
+      "evidence": "开源项目正式版本公告；功能和破坏性变更为维护者发布事实。",
+      "confidence": "高",
+      "confidence_reason": "版本号、功能清单和迁移变化来自官方release；实际评测质量需由各项目自己的数据验证。",
+      "source": {
+        "label": "GitHub Releases",
+        "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "训练监控项目应把验证设计写进交付标准：按运动员和时间隔离、报告校准与错误案例。未跨过这一步的模型更适合探索，不适合自动触发减量或伤病警报。",
+    "康复与伤病预防的下一步不是继续叠加模块，而是先把持续依从性、阶段目标和复测指标做成闭环。I-ReductAI的阴性结果尤其说明，中后期每周实际完成次数比算法反馈是否“智能”更接近成败关键。",
+    "急性增效方案应以个体化时间窗验证。对上肢爆发任务，本期证据支持先排除重负荷激活造成的5分钟疲劳，再讨论PAPE是否存在。"
+  ],
+  "trends_url": "data/trends/2026-12-14.json"
+}

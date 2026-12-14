@@ -2556,5 +2556,29 @@
     "observed_at": "2026-12-13T08:00:35+08:00",
     "date_verified": true,
     "platform": "播客"
+  },
+  {
+    "id": "manual-sportsmith-20261211-hamstring-rehab",
+    "title": "Developing a more aggressive approach to hamstring injury rehabilitation",
+    "url": "https://www.sportsmith.co/articles/developing-a-more-aggressive-approach-to-hamstring-injury-rehabilitation/",
+    "domain": "运动健康",
+    "source_author": "Tim Parham / Sportsmith",
+    "author_id": "sportsmith-tim-parham",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "observed_at": "2026-12-14T07:55:01+08:00",
+    "date_verified": true,
+    "platform": "播客 / 专业文章"
+  },
+  {
+    "id": "manual-google-20261210-ax-v04",
+    "title": "Run AI agents on Kubernetes with Agent Sandbox (AX) v0.4",
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+    "domain": "AI",
+    "source_author": "Google Developers",
+    "author_id": "google-developers",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "observed_at": "2026-12-14T07:55:01+08:00",
+    "date_verified": true,
+    "platform": "官方博客"
   }
 ]
