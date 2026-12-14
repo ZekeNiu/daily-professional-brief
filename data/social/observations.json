@@ -16063,6 +16063,20 @@
       "last_seen": "2026-12-11T07:52:14+08:00"
     },
     {
+      "id": "manual-google-20261210-ax-v04",
+      "title": "Run AI agents on Kubernetes with Agent Sandbox (AX) v0.4",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "date": "2026-12-10",
+      "domain": "AI",
+      "topic_id": "ai-agent",
+      "sources": [
+        "Google Developers"
+      ],
+      "platform": "官方博客",
+      "first_seen": "2026-12-14T07:55:01+08:00",
+      "last_seen": "2026-12-14T07:55:01+08:00"
+    },
+    {
       "id": "0df5e837f4b1",
       "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
       "url": "https://www.qbitai.com/2026/12/516554.html",
@@ -16509,6 +16523,20 @@
       "platform": "博客",
       "first_seen": "2026-12-11T07:52:14+08:00",
       "last_seen": "2026-12-11T07:52:14+08:00"
+    },
+    {
+      "id": "manual-sportsmith-20261211-hamstring-rehab",
+      "title": "Developing a more aggressive approach to hamstring injury rehabilitation",
+      "url": "https://www.sportsmith.co/articles/developing-a-more-aggressive-approach-to-hamstring-injury-rehabilitation/",
+      "date": "2026-12-11",
+      "domain": "运动健康",
+      "topic_id": "health-rtp",
+      "sources": [
+        "Tim Parham / Sportsmith"
+      ],
+      "platform": "播客 / 专业文章",
+      "first_seen": "2026-12-14T07:55:01+08:00",
+      "last_seen": "2026-12-14T07:55:01+08:00"
     },
     {
       "id": "manual-training-science-20261211-olympic-performance",

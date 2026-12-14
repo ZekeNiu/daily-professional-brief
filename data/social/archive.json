@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "社媒热点",
+    "summary_title": "社媒热点",
+    "signal": "近期讨论的共同方向是把复杂工具变成可检查的操作单元：雪橇负荷、康复进阶、身份权限、数据搬运和多模态代码都需要明确参数与失败边界。",
+    "total": 6,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 1,
+      "AI": 4
+    },
+    "highlights": [
+      "Mladen Jovanović重新整理雪橇阻力训练，讨论负荷—速度剖面、技术变化和不同配重的训练目的。",
+      "Tim Parham讨论如何在保持结构的同时减少僵化，以运动员参与和跨专业协作推进腘绳肌与小腿康复。",
+      "datasette-auth-atproto让Datasette可用Bluesky或其他AT Protocol身份登录，无需先配置第三方OAuth应用。"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "社媒热点",
     "summary_title": "社媒热点",
