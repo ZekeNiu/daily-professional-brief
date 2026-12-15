@@ -15111,18 +15111,32 @@
       "last_seen": "2026-12-14T10:44:14.856501+00:00"
     },
     {
+      "id": "manual-20261215-nfhs-concussion-rtp",
+      "title": "Sport-Specific Graduated Return-to-Play After Concussion",
+      "url": "https://www.nfhs.org/stories/sport-specific-graduated-return-to-play-after-concussion",
+      "date": "2026-12-08",
+      "domain": "运动健康",
+      "topic_id": "health-rtp",
+      "sources": [
+        "Stacey Ritter, MS, ATC"
+      ],
+      "platform": "专业协会网站",
+      "first_seen": "2026-12-15T08:03:00+08:00",
+      "last_seen": "2026-12-15T08:03:00+08:00"
+    },
+    {
       "id": "manual-buchheit-20261208-match-running-metrics",
       "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports",
-      "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports",
+      "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports/",
       "date": "2026-12-08",
       "domain": "运动科学",
       "topic_id": "sport-other",
       "sources": [
         "Martin Buchheit"
       ],
-      "platform": "博客",
+      "platform": "专业博客",
       "first_seen": "2026-12-09T07:52:26+08:00",
-      "last_seen": "2026-12-09T07:52:26+08:00"
+      "last_seen": "2026-12-15T08:03:00+08:00"
     },
     {
       "id": "manual-e3rehab-20261208-clinician-pain",
@@ -16999,6 +17013,20 @@
       "platform": "博客",
       "first_seen": "2026-12-14T10:44:14.856501+00:00",
       "last_seen": "2026-12-14T10:44:14.856501+00:00"
+    },
+    {
+      "id": "manual-20261215-google-ard-catalog",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "date": "2026-12-14",
+      "domain": "AI",
+      "topic_id": "ai-agent",
+      "sources": [
+        "Google Cloud AI / MIT Project NANDA / Cisco AGNTCY"
+      ],
+      "platform": "官方开发者博客",
+      "first_seen": "2026-12-15T08:03:00+08:00",
+      "last_seen": "2026-12-15T08:03:00+08:00"
     }
   ]
 }

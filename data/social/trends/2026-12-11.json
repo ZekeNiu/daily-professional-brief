@@ -3819,16 +3819,16 @@
     {
       "id": "manual-buchheit-20261208-match-running-metrics",
       "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports",
-      "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports",
+      "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports/",
       "date": "2026-12-08",
       "domain": "运动科学",
       "topic_id": "other-sport",
       "sources": [
         "Martin Buchheit"
       ],
-      "platform": "博客",
+      "platform": "专业博客",
       "first_seen": "2026-12-09T07:52:26+08:00",
-      "last_seen": "2026-12-09T07:52:26+08:00",
+      "last_seen": "2026-12-15T08:03:00+08:00",
       "category_id": "sport-other"
     },
     {
@@ -4910,7 +4910,7 @@
   "topic_analysis": {
     "generated_at": "2026-12-11T08:06:00+08:00",
     "generated_by": "ChatGPT",
-    "source_fingerprint": "3dd1d77025cdfe00816242710fa25a38367ff5881b16eaf3aeae505f8c38dd2e",
+    "source_fingerprint": "9e6b51680950b86a434a8d6be6eded3f087b8d282c72dfbf70e545d653728f8d",
     "input_items": 255,
     "grouped_items": 13
   }
