@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "title": "每日专业资讯简报｜社媒热点｜2026-12-15",
+  "observed_at": "2026-12-15T08:03:00+08:00",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 1,
+      "AI": 4
+    },
+    "signal": "近期讨论的实质进展是把结果变得可检查：训练效果要避开比赛噪声，康复要写清阶段门槛，Agent则需要演示、分层评测和可信发现链。"
+  },
+  "navigation": {
+    "prev": "2026-12-14",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：比赛跑动数据适合解释情境与负荷，不适合作为单独的干预效果检验。",
+    "运动健康": "本板块重点：脑震荡复训需要把通用有氧进阶翻译成项目特异的碰撞、跌倒和决策风险。",
+    "AI": "本板块重点：Agent产出、评测和工具发现正在形成新的可审计层，演示视频、分层指标与签名目录各解决不同问题。"
+  },
+  "items": [
+    {
+      "id": "s-20261215-match-running-noise",
+      "domain": "运动科学",
+      "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports",
+      "short_title": "比赛跑动指标的噪声可淹没干预效果",
+      "priority": "值得了解",
+      "one_liner": "Martin Buchheit指出比赛跑动波动足以覆盖常见训练或营养干预效应，不能把单场公里数当作效果检验。",
+      "what": "文章用团队项目比赛跑动的场内波动对照常见干预效应：文中举例的咖啡因与力量训练效应量约0.41–0.54，落在比赛跑动噪声范围内。",
+      "why": "比赛情境由对手、战术、比分和位置共同决定；即使干预有效，单场总跑量也可能不按预期变化。",
+      "practice": "评估干预时优先用标准化体能测试、训练任务和重复测量；比赛跑动用于描述情境和负荷，不作为单独的因果效果终点。",
+      "evidence": "实践者方法评论；基于比赛跑动变异与已发表干预效应的量级比较。",
+      "confidence": "中",
+      "confidence_reason": "核心统计问题合理且来源可核验，但文章不是新的干预试验。",
+      "source": {
+        "label": "Martin Buchheit",
+        "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports/"
+      },
+      "limit": "",
+      "author": "Martin Buchheit",
+      "platform": "专业博客",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": "s-20261215-concussion-graduated-rtp",
+      "domain": "运动健康",
+      "title": "Sport-Specific Graduated Return-to-Play After Concussion",
+      "short_title": "脑震荡复训应按专项风险逐级增加",
+      "priority": "值得了解",
+      "one_liner": "NFHS把脑震荡复训细化为六阶段，并强调最初短暂相对休息后按症状阈下活动推进。",
+      "what": "文章给出从症状限制活动、轻有氧、专项无接触动作、复杂非接触训练、医务许可后的全接触训练到比赛的六阶段，每阶段至少24小时且不应出现症状复发。",
+      "why": "同一‘专项训练’在不同项目包含的头部冲击、跌倒和碰撞风险不同，通用有氧恢复之后仍需项目化设计。",
+      "practice": "为每个项目预先列出各阶段允许和禁止动作、症状回退规则及医务许可节点；不要用‘能慢跑’替代对接触和决策负荷的评估。",
+      "evidence": "专业协会实践文章；整合现行渐进复训框架，非新临床试验。",
+      "confidence": "中",
+      "confidence_reason": "步骤与日期可由原文核验，适合作流程设计；具体个体进阶仍由临床评估决定。",
+      "source": {
+        "label": "National Federation of State High School Associations",
+        "url": "https://www.nfhs.org/stories/sport-specific-graduated-return-to-play-after-concussion"
+      },
+      "limit": "",
+      "author": "Stacey Ritter, MS, ATC",
+      "platform": "专业协会网站",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": "s-20261215-shot-scraper-video",
+      "domain": "AI",
+      "title": "shot-scraper video, to help agents make videos of their work",
+      "short_title": "Agent可用YAML脚本自动录制网页演示",
+      "priority": "值得了解",
+      "one_liner": "shot-scraper video用YAML描述网页操作并输出录屏，让编码Agent能为自己完成的网页功能生成可复查演示。",
+      "what": "Simon Willison介绍shot-scraper video：用YAML storyboard定义打开页面、点击、输入和等待等动作，同时录制WebM视频；Agent可先读取CLI帮助，再生成脚本并执行。",
+      "why": "演示视频把‘代码已写完’补成可见的交互证据，尤其适合网页回归、交付审阅和异步协作。",
+      "practice": "把录屏脚本与测试数据一起纳入仓库；固定视口、等待条件和敏感信息遮挡，并保留自动化测试作为通过标准，视频只负责呈现。",
+      "evidence": "开源工具作者演示；公开CLI文档和可执行YAML格式。",
+      "confidence": "高",
+      "confidence_reason": "功能、格式和示例均由作者及项目文档直接说明。",
+      "source": {
+        "label": "Simon Willison’s Weblog",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "个人博客 / Bluesky",
+      "published_date": "2026-12-13"
+    },
+    {
+      "id": "s-20261215-astra-code-video",
+      "domain": "AI",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "short_title": "Astra用代码与静态图像组合生成动画",
+      "priority": "值得了解",
+      "one_liner": "Simon Willison的实测显示Astra并非直接调用视频模型，而是生成参考图和自定义代码完成30秒动画。",
+      "what": "一次公开实验中，Astra先生成6张参考图，再写出1635行C++、660行Python和158行JavaScript构建动画；作者还发现ChatGPT记忆在未显式请求时注入了个人偏好。",
+      "why": "案例展示了多工具Agent把图像生成、代码和构建链组合成新媒体产物，也暴露了隐性记忆对输出来源和可复现性的影响。",
+      "practice": "需要可复现时保存提示、生成资产、代码与构建脚本，并在新会话/关闭记忆后复跑；把作品质量与过程可审计性分别验收。",
+      "evidence": "独立实践者单次深度实验；代码和构建产物公开，不能代表总体成功率。",
+      "confidence": "中",
+      "confidence_reason": "过程材料可检查，但样本为单次案例，性能泛化未知。",
+      "source": {
+        "label": "Simon Willison’s Weblog",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "个人博客 / Bluesky",
+      "published_date": "2026-12-13"
+    },
+    {
+      "id": "s-20261215-evals-iceberg",
+      "domain": "AI",
+      "title": "NeurIPS 2026 Keynote — Evals: The Rest of the Iceberg and Horizons to Explore",
+      "short_title": "单一评测总分掩盖任务分布和评判器问题",
+      "priority": "值得了解",
+      "one_liner": "Eugene Yan把评测拆为数据、指标、方法和评判器，强调Agent长任务不能继续只看一个聚合分数。",
+      "what": "公开演讲与讲稿梳理12类评测，讨论数据集构建、聚合指标、LLM评判器稳健性、人机协作和从分钟到数百小时的Agent任务。核心观点是模型能力范围扩大后，同一总分可能掩盖不同失败模式。",
+      "why": "评测设计正在从排行榜比较转向工作流诊断；真正可行动的信息是模型在哪类输入、工具步骤和评判标准下失败。",
+      "practice": "为自己的任务建立分层切片，分别记录成功率、成本、延迟、人工接管和严重错误；校准LLM评判器时保留人工标注集和分歧样本。",
+      "evidence": "NeurIPS工作坊主题演讲；公开幻灯片与讲稿，属方法论综合。",
+      "confidence": "中",
+      "confidence_reason": "材料完整且方法建议具体，但并非单一受控实验。",
+      "source": {
+        "label": "Eugene Yan",
+        "url": "https://eugeneyan.com/speaking/neurips-2026"
+      },
+      "limit": "",
+      "author": "Eugene Yan",
+      "platform": "个人博客 / NeurIPS演讲",
+      "published_date": "2026-12-12"
+    },
+    {
+      "id": "s-20261215-agent-discovery-trust",
+      "domain": "AI",
+      "title": "Discovery with trust: connecting the agentic web with ARD and AI Catalog",
+      "short_title": "Agent发现协议开始把身份、目录和执行授权分层",
+      "priority": "快讯",
+      "one_liner": "Google、MIT与Cisco提出用AI Catalog和ARD发现Agent资源，并把签名来源、身份与执行权限放进发现链。",
+      "what": "方案用/.well-known/ai-catalog.json发布资源清单，以/.well-known/ard.json支持搜索和联邦转介；Agent Plugins、Skills、MCP服务器和A2A Agent均可进入目录。文章列出身份归属、签名来源、元数据/执行授权分离及企业网关策略四类控制。",
+      "why": "硬编码工具地址正在转向可搜索目录，但开放发现也扩大供应链攻击面；可发现不等于可调用。",
+      "practice": "内部试点时先发布只读目录并验证签名、版本和命名空间；所有跨域调用继续经过OAuth/mTLS、allowlist、DLP和人工审批，不让搜索结果绕过执行授权。",
+      "evidence": "Google开发者博客与联合架构论文；包含公开规范、参考实现和厂商采用案例。",
+      "confidence": "中",
+      "confidence_reason": "协议和实现入口可核验，但跨生态互操作与安全效果仍处早期部署阶段。",
+      "source": {
+        "label": "Google Developers Blog",
+        "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"
+      },
+      "limit": "",
+      "author": "Google Cloud AI / MIT Project NANDA / Cisco AGNTCY",
+      "platform": "官方开发者博客",
+      "published_date": "2026-12-14"
+    }
+  ],
+  "professional_judgment": [
+    "本期最值得采用的做法，是让Agent交付同时包含可执行结果和可检查证据：自动测试负责判定，录屏负责呈现，任务切片评测负责定位失败。",
+    "运动与康复团队也应使用同样的证据分层思路：比赛数据描述现场，标准化测试判断变化，分阶段临床标准决定能否继续增加风险。"
+  ],
+  "trends_url": "data/social/trends/2026-12-15.json"
+}

@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-15",
+  "title": "每日专业资讯简报｜2026-12-15",
+  "summary": {
+    "total": 10,
+    "counts": {
+      "运动科学": 5,
+      "运动健康": 3,
+      "AI": 2
+    },
+    "signal": "今天最重要的更新是：同一训练负荷分数可对应完全不同的急性疲劳，而脑震荡的首周变化轨迹也比一次初始评分更能识别慢恢复。"
+  },
+  "navigation": {
+    "prev": "2026-12-14",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：负荷总分、场下测试和可穿戴信号都应经过任务特异验证，不能直接替代真实表现与动作测量。",
+    "运动健康": "本板块重点：连续变化轨迹比单次分数更能支持复训决策，疼痛改善也必须与功能恢复分开评估。",
+    "AI": "本板块重点：Agent能力正并入主对话和企业管理接口，工作流设计需要同步明确权限、额度和可复现路径。"
+  },
+  "items": [
+    {
+      "id": "j-20261215-equal-tss-fatigue",
+      "domain": "运动科学",
+      "title": "Acute Performance Decrement Varies Across Iso-Training Stress Score Cycling Sessions: Limitations of Traditional Load Metrics",
+      "short_title": "同一TSS对应的急性疲劳相差逾7倍",
+      "priority": "重点关注",
+      "one_liner": "四种均为TSS 75的骑行课后，3公里计时赛功率下降从1.1%到8.0%不等，主观用力感比传统负荷分数更贴近个体急性反应。",
+      "what": "21名UCI Elite–Professional男子自行车运动员完成四种TSS均为75的训练：低强度持续、长时间中等间歇、长间歇和短间歇。训练后3公里计时赛平均功率分别下降1.1%、6.5%、5.0%和8.0%；TSS、总功和TRIMP未重现这一疲劳层级，且经多重校正后均未解释个体反应。RPE与session-RPE和功率下降的相关为ρ=0.91–0.98。",
+      "why": "把不同训练结构压缩成一个负荷分数，会丢失对急性表现损耗最关键的信息；这直接挑战用同一TSS值安排等价恢复或第二天训练的做法。",
+      "practice": "保留TSS用于描述外部工作量，但同时记录课后短测或RPE，并按训练结构建立个人反应基线；不要把‘同分’直接解释为‘同疲劳’或‘同恢复需求’。",
+      "evidence": "交叉重复实验；21名高水平男子自行车运动员，四种等TSS训练，结局为训练前后3公里计时赛功率。",
+      "confidence": "高",
+      "confidence_reason": "组内比较和清晰的剂量控制直接支持急性结论；未测量次日恢复。",
+      "source": {
+        "label": "International Journal of Sports Physiology and Performance",
+        "url": "https://doi.org/10.1123/ijspp.2026-0299"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-cycling-coach-periodization",
+      "domain": "运动科学",
+      "title": "Training Quality and Periodization in Elite Road Cycling: Perspectives From Elite and International Road Cycling Coaches",
+      "short_title": "精英公路车周期化以比赛需求和日常调整为核心",
+      "priority": "值得了解",
+      "one_liner": "18名精英/国际级教练普遍采用混合周期化，并把功率、心率、RPE与比赛需求共同用于日常调整。",
+      "what": "18名公路车教练（平均执教10年）中，94%把训练质量定义为整体概念；传统周期化占56%、板块周期化50%、逐日调整33%，并非互斥。监控常用功率94%、心率89%、RPE 89%、主观准备度72%，94%认为比赛需求会影响计划。",
+      "why": "结果显示精英实践更像有框架的持续修订，而不是严格执行单一周期化流派；价值在于描述决策输入，不是证明某一种方法更有效。",
+      "practice": "计划中明确写出不可变目标、可调变量和触发条件；把比赛日程、功率/临界功率、RPE和恢复信息放在同一复盘中，避免只凭单一指标调整。",
+      "evidence": "横断面问卷；18名精英及国际公路车教练。",
+      "confidence": "中",
+      "confidence_reason": "样本直接来自高水平实践者，但为自报描述，不能比较方法效果。",
+      "source": {
+        "label": "International Journal of Sports Physiology and Performance",
+        "url": "https://doi.org/10.1123/ijspp.2026-0245"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-horizontal-deceleration",
+      "domain": "运动科学",
+      "title": "Joint-Level Kinematics and Kinetics of Horizontal Deceleration Following Short Sprints in Male Athletes: A Statistical Parametric Mapping Study",
+      "short_title": "短距离制动的第一步承担更大膝关节力矩",
+      "priority": "值得了解",
+      "one_liner": "5米与10米冲刺后的制动总体动作差异很小，但更快减速与更大膝伸力矩、膝活动范围及更小髋活动范围相关。",
+      "what": "28名受训男性完成5米和10米冲刺后最大水平减速。两种条件下第一步膝关节力矩均高于第二步；距离对整体关节角度和力矩无显著影响，仅10米条件第二步膝伸力矩更大。更快减速与膝伸力矩和膝ROM（r=0.50–0.67）以及较小髋ROM（r=0.52–0.65）相关。",
+      "why": "制动不是一个均质动作：第一步和第二步承担的力学任务不同，而把冲刺距离从5米增至10米并未全面改变关节策略。",
+      "practice": "训练和测试可分步观察制动：第一步关注膝伸力矩承受与控制，第二步观察速度继续消减和髋膝协同；相关结果可指导测量重点，不能直接变成固定技术模板。",
+      "evidence": "实验室横断面生物力学研究；28名受训男性，3D动作捕捉与测力台。",
+      "confidence": "中",
+      "confidence_reason": "时序力学分析直接，样本和任务较窄，相关性不证明改变关节动作会提升表现。",
+      "source": {
+        "label": "Journal of Strength and Conditioning Research",
+        "url": "https://doi.org/10.1519/JSC.0000000000005771"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-cycling-spine-imu",
+      "domain": "运动科学",
+      "title": "Spinal kinematics in elite track sprint cyclists: agreement between inertial measurement unit and marker-based measures and the association with cycle-specific benchmark tests",
+      "short_title": "IMU可监测场地车脊柱动作但需逐段校准",
+      "priority": "值得了解",
+      "one_liner": "IMU与光学动作捕捉的一致性从中等到优秀，但部分节段存在系统偏差；坐位体前屈和支撑测试只能提供线索，不能替代车上测量。",
+      "what": "13名精英场地短距离自行车运动员在6秒坐姿功率车冲刺中同时接受Xsens IMU与Qualisys测量。节段指标ICC点估计为0.54–0.91，但置信区间较宽且部分节段有系统偏差；坐位体前屈指标与多数车上脊柱指标相关r=0.66–0.77，平板支撑与腰椎ROM相关ρ=-0.65。",
+      "why": "研究把可穿戴测量的价值与替代测量的边界放在同一实验中：相关并不等于可以用场下测试推断车上脊柱策略。",
+      "practice": "在同一运动员、同一车姿和同一节段建立IMU—实验室基准并报告偏差；场下柔韧性或耐力测试用于筛查与解释，关键姿势决策仍应直接测车上动作。",
+      "evidence": "方法学研究；13名精英场地短距离自行车运动员（3女、10男）。",
+      "confidence": "中",
+      "confidence_reason": "多方法一致性分析完整，但小样本使节段级置信区间较宽。",
+      "source": {
+        "label": "Sports Biomechanics",
+        "url": "https://doi.org/10.1080/14763141.2026.2771382"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-hydrogel-gait-sensor",
+      "domain": "运动科学",
+      "title": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment",
+      "short_title": "自供能水凝胶传感器识别步态状态仍属原型验证",
+      "priority": "快讯",
+      "one_liner": "鞋内和关节处的自供能传感器可区分走、跑、跳及左右信号差异，但尚未验证能预测真实伤病。",
+      "what": "研究开发SA-TENG水凝胶摩擦纳米发电传感器，在6 N、4 Hz下峰值开路电压30.1 V，并在频率、湿度和循环测试中保持输出。穿戴测试可区分走、跑、跳，并识别模拟伤情条件下的步态不对称。",
+      "why": "技术价值在于无需外部电源的连续动作信号；‘识别不对称’与‘量化伤病风险’之间仍缺少前瞻结局验证。",
+      "practice": "可把此类设备视为低功耗步态采集方案，下一步应与测力台/动作捕捉比较误差，并用独立运动员队列验证重测可靠性和真实伤病结局。",
+      "evidence": "器件与人体概念验证研究；材料性能、循环稳定性和穿戴动作分类。",
+      "confidence": "低",
+      "confidence_reason": "原型输出和动作区分有实验数据，伤病预测与场景泛化尚未验证。",
+      "source": {
+        "label": "Discover Nano",
+        "url": "https://doi.org/10.1186/s11671-026-05115-2"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-concussion-trajectories",
+      "domain": "运动健康",
+      "title": "Early Concussion Symptom Recovery Trajectories Among Collegiate Athletes and Military Cadets",
+      "short_title": "脑震荡首周症状轨迹比初始分数更能识别慢恢复",
+      "priority": "重点关注",
+      "one_liner": "1274人中7.1%在首周保持高症状，其重返运动中位时间28.2天；初始同为高症状者也会分化为不同恢复轨迹。",
+      "what": "多中心队列按伤后7天每日SCAT-3症状识别三类：低症状改善62.8%、高症状改善30.1%、持续高症状7.1%。三组重返运动中位时间分别11.1、15.2和28.2天；持续高症状组相对高症状改善组发生超过28天恢复的优势比为5.39。延迟报告与持续高症状轨迹相关（OR 2.17）。",
+      "why": "一次初始评估无法区分两个起点相似的高症状群；首周变化率提供了静态症状总分之外的临床信息。",
+      "practice": "伤后首周安排连续症状随访并记录报告延迟、偏头痛史等背景；若高症状未按预期下降，应提前启动多模态评估和康复资源，而不是等到固定时间点。",
+      "evidence": "多中心观察性队列；1274名大学运动员及军校学员，增长混合模型。",
+      "confidence": "高",
+      "confidence_reason": "样本大且时间序列密集，轨迹与重返运动时间关联明确；不能把相关因素解释为因果治疗靶点。",
+      "source": {
+        "label": "JAMA Network Open",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2026.49073"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-shoulder-instability-pilot",
+      "domain": "运动健康",
+      "title": "Effects of an 8-week Derby Shoulder Instability Rehabilitation Programme compared with wait-and-see in amateur volleyball players with atraumatic shoulder instability: a pilot randomized controlled trial",
+      "short_title": "肩关节不稳训练改善疼痛但未改善功能或力量",
+      "priority": "值得了解",
+      "one_liner": "8周远程肩关节不稳训练使疼痛下降约1.9分，但残疾、生活质量和力量未优于等待观察。",
+      "what": "20名18–35岁业余排球运动员随机进入每周5天、持续8周的Derby Shoulder Instability Programme或等待观察，19人完成分析。2个月疼痛组间校正差-1.93分（95%CI -3.76至-0.09），但敏感性分析P=0.066；1个月内旋ROM短暂改善，2个月时不再显著。残疾、生活质量、力量及其他ROM无组间差异。",
+      "why": "阴性和短暂结果共同说明，疼痛改善不能被写成功能恢复；该方案当前更像可行的疼痛管理候选，而不是完整重返运动方案。",
+      "practice": "用于非创伤性不稳定的早期保守管理时，可监测疼痛反应；若目标是排球扣球、支撑或重返比赛，仍需独立评估力量、稳定性和专项功能。",
+      "evidence": "先导随机对照试验；20名业余排球运动员，远程监督8周。",
+      "confidence": "中",
+      "confidence_reason": "随机设计支持方向性判断，但样本极小，主要疼痛结果对分析方法敏感。",
+      "source": {
+        "label": "Frontiers in Sports and Active Living",
+        "url": "https://doi.org/10.3389/fspor.2026.2020084"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-taekwondo-injury-rts",
+      "domain": "运动健康",
+      "title": "Analysis of pain Levels and return-to-sport periods according to sex and injury type in elite adolescent taekwondo athletes",
+      "short_title": "青少年跆拳道疼痛与复训时间相关但不能单独决定放行",
+      "priority": "值得了解",
+      "one_liner": "两赛季562次伤病中，女子发生率高22%；每增加1分疼痛与复训延后1.69天相关，但男女复训时间没有差异。",
+      "what": "86名16–18岁精英跆拳道运动员随访两个训练赛季，共记录562次伤病，发生率4.26/1000训练小时。女子总体发生率率比1.22，主要由肌肉伤病增加驱动；韧带伤最痛且平均复训11.1天。校正后每增加1分NRS疼痛与复训时间增加1.69天相关。",
+      "why": "高频、重复伤病记录给出了项目和性别特异基线；同时，疼痛只是恢复过程的信号，不是医务放行的充分条件。",
+      "practice": "队伍可按性别和伤病类型建立发生率、疼痛与缺训天数仪表板；将疼痛轨迹用于复查节奏和资源安排，复训决定仍结合功能、负荷耐受和专项动作。",
+      "evidence": "前瞻性队列；86名精英青少年跆拳道运动员，两个赛季，按运动员聚类分析。",
+      "confidence": "中",
+      "confidence_reason": "持续监测和重复事件模型较扎实，但疼痛—复训关联可能受伤病严重度和临床决策共同影响。",
+      "source": {
+        "label": "The Physician and Sportsmedicine",
+        "url": "https://doi.org/10.1080/00913847.2026.2778363"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-chatgpt-unified-work",
+      "domain": "AI",
+      "title": "ChatGPT brings Work’s agentic capabilities into the main conversation",
+      "short_title": "ChatGPT把Agent工作流并入主对话",
+      "priority": "重点关注",
+      "one_liner": "ChatGPT开始把Work能力并入普通对话，同一线程可在问答、深度推理、文件与网页操作之间切换，并与Codex共享额度。",
+      "what": "OpenAI 12月14日更新称，Chat与Work入口开始合并：Plus、Pro和Business用户可在同一对话中调用更高推理、制作文件和站点、连接应用及浏览器操作；Codex与ChatGPT共享使用额度，Instant文本聊天不计入该额度。Enterprise将在随后数周推出。",
+      "why": "变化不是单一模型升级，而是把‘回答—产出—执行’放进同一上下文，减少任务在聊天、Agent和代码工具之间手工搬运。",
+      "practice": "把稳定工作流拆为可检查阶段，并明确文件、应用权限和最终审批点；上线前核对套餐、共享额度和企业管理策略，避免把可执行能力默认等同于可自动授权。",
+      "evidence": "官方产品更新；分阶段推出，功能和额度按套餐不同。",
+      "confidence": "高",
+      "confidence_reason": "发布范围和产品行为由官方页面直接说明；效率效果主要来自厂商案例，尚无独立比较。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "j-20261215-claude-plugins-router",
+      "domain": "AI",
+      "title": "Claude Plugins API reaches general availability and enterprise model router enters beta",
+      "short_title": "Claude开放插件管理API并测试企业模型路由",
+      "priority": "值得了解",
+      "one_liner": "企业管理员可用API把插件管理接入发布流水线，同时用Auto路由器按任务选择模型与推理强度。",
+      "what": "Anthropic 12月14日更新：Plugins API正式可用，Claude Enterprise管理员可从自己的工具和发布流水线管理组织插件；符合条件的企业还可开启Auto模型路由器测试版，让统一Claude体验按新对话选择模型与effort level。",
+      "why": "插件生命周期开始具备代码化治理接口，模型选择也从用户手工切换转向策略路由；两者共同影响审计、成本和复现。",
+      "practice": "将插件清单、版本和权限纳入变更管理；启用Auto前用代表性任务记录路由结果、成本、延迟和质量，并保留固定模型回退路径。",
+      "evidence": "官方产品日志；Plugins API为GA，模型路由为企业测试版。",
+      "confidence": "高",
+      "confidence_reason": "功能状态与适用账户由官方日志明确，实际路由质量尚未提供独立数据。",
+      "source": {
+        "label": "Anthropic Claude Changelog",
+        "url": "https://claude.com/changelog"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "训练监控应从‘一个分数解释一切’转向结构化反应记录：同一TSS训练后功率下降相差超过7倍，短期安排至少要同时看训练结构、RPE和个体表现反应。",
+    "脑震荡管理值得增加首周连续随访。初始同为高症状的运动员会分化为15天与28天左右的不同复训轨迹；变化速度比单次起点评分更有行动价值。",
+    "Agent平台进入统一入口和策略路由阶段后，团队应把插件版本、模型路由、额度与审批点作为工作流配置管理，而不是只训练提示词。"
+  ],
+  "trends_url": "data/trends/2026-12-15.json"
+}

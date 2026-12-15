@@ -82,5 +82,37 @@
     "reviewed_on": "2026-12-14",
     "revisit_on": "2026-12-21",
     "reason": "纳入社媒栏；Qwen-SVG与CodeAudio展示可编辑代码化音画资产的新方向。"
+  },
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
+    "version": "6d82072763622de13f88",
+    "status": "reported",
+    "reviewed_on": "2026-12-15",
+    "reason": "进入本期社媒热点：Agent可用YAML生成网页演示录屏。"
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+    "version": "3b780eee891d3e58b6b5",
+    "status": "reported",
+    "reviewed_on": "2026-12-15",
+    "reason": "进入本期社媒热点：代码与静态图像组合生成动画的可检查案例。"
+  },
+  "https://eugeneyan.com/speaking/neurips-2026": {
+    "version": "3bfc3f09d7a434bae8c9",
+    "status": "reported",
+    "reviewed_on": "2026-12-15",
+    "reason": "进入本期社媒热点：Agent评测应拆解聚合分数。"
+  },
+  "https://www.barbellmedicine.com/blog/calorie-surplus-to-build-muscle": {
+    "version": "a0e9d5164d0e6ee7711d",
+    "status": "not_selected",
+    "reviewed_on": "2026-12-15",
+    "reason": "新文章复述9月播客议题，未核验到足以支持本期重报的新增证据。",
+    "revisit_on": "2026-12-29"
+  },
+  "https://www.barbellmedicine.com/blog/best-deadlift-shoes": {
+    "version": "4dba1ef0ffe4673b53c1",
+    "status": "not_selected",
+    "reviewed_on": "2026-12-15",
+    "reason": "消费型器材建议，缺少足以改变训练或生物力学实践的新验证。",
+    "revisit_on": "2027-01-15"
   }
 }

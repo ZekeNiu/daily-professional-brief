@@ -2110,8 +2110,7 @@
     "observed_at": "2026-12-05T07:56:10+08:00",
     "date_verified": true,
     "platform": "专业科技媒体"
-  }
-  ,
+  },
   {
     "id": "manual-physiotutors-20261203-pais-long-covid",
     "title": "The Role of Physiotherapy in Post-Acute Infection Syndromes (PAIS) and Long COVID",
@@ -2243,8 +2242,7 @@
     "observed_at": "2026-12-07T07:59:34+08:00",
     "date_verified": true,
     "platform": "技术博客／Hacker News"
-  }
-  ,
+  },
   {
     "id": "manual-gabbett-20261207-rehab-performance-gap",
     "title": "Bridging the Rehab-to-Performance Gap: Why “Pain-Free” Doesn’t Mean “Match-Ready”",
@@ -2580,5 +2578,41 @@
     "observed_at": "2026-12-14T07:55:01+08:00",
     "date_verified": true,
     "platform": "官方博客"
+  },
+  {
+    "id": "manual-20261215-buchheit-match-running",
+    "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports",
+    "url": "https://martin-buchheit.net/2026/12/08/match-running-activities-are-inappropriate-metrics-to-assess-intervention-effectiveness-in-team-sports/",
+    "domain": "运动科学",
+    "source_author": "Martin Buchheit",
+    "author_id": "martin-buchheit",
+    "published_at": "2026-12-08T00:00:00+01:00",
+    "observed_at": "2026-12-15T08:03:00+08:00",
+    "date_verified": true,
+    "platform": "专业博客"
+  },
+  {
+    "id": "manual-20261215-nfhs-concussion-rtp",
+    "title": "Sport-Specific Graduated Return-to-Play After Concussion",
+    "url": "https://www.nfhs.org/stories/sport-specific-graduated-return-to-play-after-concussion",
+    "domain": "运动健康",
+    "source_author": "Stacey Ritter, MS, ATC",
+    "author_id": "nfhs-stacey-ritter",
+    "published_at": "2026-12-08T00:00:00-05:00",
+    "observed_at": "2026-12-15T08:03:00+08:00",
+    "date_verified": true,
+    "platform": "专业协会网站"
+  },
+  {
+    "id": "manual-20261215-google-ard-catalog",
+    "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+    "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+    "domain": "AI",
+    "source_author": "Google Cloud AI / MIT Project NANDA / Cisco AGNTCY",
+    "author_id": "google-developers",
+    "published_at": "2026-12-14T00:00:00-08:00",
+    "observed_at": "2026-12-15T08:03:00+08:00",
+    "date_verified": true,
+    "platform": "官方开发者博客"
   }
 ]
