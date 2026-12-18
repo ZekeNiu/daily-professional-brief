@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T03:14:50.341615+00:00",
+  "checked_at": "2026-12-18T02:18:07.995612+00:00",
   "total": 88,
   "feeds_connected": 50,
   "sources": [
@@ -210,7 +210,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://mikereinold.com/feed/",
-      "recent_items": 0
+      "recent_items": 1
     },
     {
       "id": "adam-meakins",
@@ -364,7 +364,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://hamel.dev/index.xml",
-      "recent_items": 0
+      "recent_items": 1
     },
     {
       "id": "eugene-yan",
@@ -713,7 +713,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blogs.bmj.com/bjsm/feed/",
-      "recent_items": 1
+      "recent_items": 3
     },
     {
       "id": "jospt-insights",
@@ -791,7 +791,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.painscience.com/rss.xml",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "clinical-edge",
@@ -921,7 +921,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://huggingface.co/blog/feed.xml",
-      "recent_items": 19
+      "recent_items": 21
     },
     {
       "id": "openai",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 28
+      "recent_items": 29
     },
     {
       "id": "anthropic",
@@ -973,7 +973,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "recent_items": 16
+      "recent_items": 17
     },
     {
       "id": "microsoft-research",
@@ -999,7 +999,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.github.com/feed/",
-      "recent_items": 8
+      "recent_items": 9
     },
     {
       "id": "langchain",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 18
+      "recent_items": 20
     },
     {
       "id": "bair",
@@ -1051,7 +1051,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
-      "recent_items": 5
+      "recent_items": 4
     },
     {
       "id": "tim-dettmers",
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 2
+      "recent_items": 3
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 7
+      "recent_items": 2
     },
     {
       "id": "reddit-ml",
