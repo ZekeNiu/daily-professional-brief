@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T02:08:25.332963+00:00",
+  "checked_at": "2026-12-20T01:55:07.586840+00:00",
   "total": 88,
   "feeds_connected": 50,
   "sources": [
@@ -434,7 +434,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://magazine.sebastianraschka.com/feed",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "jeremy-howard",
@@ -791,7 +791,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.painscience.com/rss.xml",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "clinical-edge",
@@ -895,7 +895,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.interconnects.ai/feed",
-      "recent_items": 4
+      "recent_items": 5
     },
     {
       "id": "the-gradient",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 24
+      "recent_items": 26
     },
     {
       "id": "bair",
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 3
+      "recent_items": 5
     },
     {
       "id": "reddit-ml",
