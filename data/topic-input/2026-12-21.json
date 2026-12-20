@@ -1,0 +1,431 @@
+{
+  "version": 3,
+  "date": "2026-12-21",
+  "channels": {
+    "journal": {
+      "start": "2026-11-22",
+      "end": "2026-12-21",
+      "source_fingerprint": "1f70a51726cf2ac6768b9d5ecf1928fe6e1aed5d826782f3e9ad0139ea2ef48f",
+      "mode": "incremental",
+      "total_records": 211,
+      "delta_count": 10,
+      "historical_unassigned_count": 92,
+      "records": [],
+      "previous_topics": [
+        {
+          "id": "j-sport-measurement-construct-validity",
+          "domain": "运动科学",
+          "label": "现场测量必须验证任务与有效数据率",
+          "member_count": 14,
+          "latest_date": "2026-12-15"
+        },
+        {
+          "id": "j-sport-load-monitoring-context",
+          "domain": "运动科学",
+          "label": "负荷监测需结合训练结构与个体反应",
+          "member_count": 8,
+          "latest_date": "2026-12-15"
+        },
+        {
+          "id": "j-sport-pape-individual-timing",
+          "domain": "运动科学",
+          "label": "急性激活窗口的个体校准",
+          "member_count": 4,
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-sport-resistance-load-rules",
+          "domain": "运动科学",
+          "label": "力量训练工具的目标分工",
+          "member_count": 8,
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "j-sport-acute-nutrition-repeatability",
+          "domain": "运动科学",
+          "label": "急性营养效应的可重复性",
+          "member_count": 6,
+          "latest_date": "2026-12-13"
+        },
+        {
+          "id": "j-sport-training-transfer-task-match",
+          "domain": "运动科学",
+          "label": "训练迁移取决于任务匹配",
+          "member_count": 5,
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-health-digital-rehab-support-dose",
+          "domain": "运动健康",
+          "label": "数字康复成效取决于支持剂量",
+          "member_count": 5,
+          "latest_date": "2026-11-28"
+        },
+        {
+          "id": "j-health-cardiopulmonary-program-design",
+          "domain": "运动健康",
+          "label": "心肺康复的时机与组成",
+          "member_count": 5,
+          "latest_date": "2026-12-08"
+        },
+        {
+          "id": "j-health-targeted-exercise-clinical-increment",
+          "domain": "运动健康",
+          "label": "靶向训练的机制与临床增量分离",
+          "member_count": 6,
+          "latest_date": "2026-12-15"
+        },
+        {
+          "id": "j-health-aging-function-surrogate-gap",
+          "domain": "运动健康",
+          "label": "老龄训练的功能与替代终点分离",
+          "member_count": 6,
+          "latest_date": "2026-12-07"
+        },
+        {
+          "id": "j-health-individualized-assessment-validity",
+          "domain": "运动健康",
+          "label": "康复测量需验证任务与个体适配",
+          "member_count": 6,
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-health-ai-exercise-prescription-gap",
+          "domain": "运动健康",
+          "label": "AI运动处方仍弱于专家设计",
+          "member_count": 2,
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "j-ai-scientific-retrieval-workflow",
+          "domain": "AI",
+          "label": "科研AI进入可验证分子任务",
+          "member_count": 5,
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "j-ai-agent-harness-systems",
+          "domain": "AI",
+          "label": "模型与Harness解耦调用",
+          "member_count": 6,
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-ai-open-training-provenance",
+          "domain": "AI",
+          "label": "开放模型的数据与训练谱系",
+          "member_count": 4,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-ai-agent-evaluation-operations",
+          "domain": "AI",
+          "label": "Agent评测成为持续工程系统",
+          "member_count": 4,
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-ai-cyber-defense-cycle",
+          "domain": "AI",
+          "label": "AI压缩漏洞发现与防护周期",
+          "member_count": 3,
+          "latest_date": "2026-12-09"
+        },
+        {
+          "id": "j-ai-physical-world-models",
+          "domain": "AI",
+          "label": "物理AI向流式感知与边缘策略推进",
+          "member_count": 3,
+          "latest_date": "2026-12-05"
+        },
+        {
+          "id": "j-ai-model-integrity-attacks",
+          "domain": "AI",
+          "label": "模型资产面临提取、隐藏与供应链攻击",
+          "member_count": 3,
+          "latest_date": "2026-11-29"
+        },
+        {
+          "id": "j-ai-inference-measurement-optimization",
+          "domain": "AI",
+          "label": "推理优化转向可复现系统测量",
+          "member_count": 2,
+          "latest_date": "2026-11-28"
+        },
+        {
+          "id": "j-ai-evaluation-realism",
+          "domain": "AI",
+          "label": "评测需要恢复真实互动条件",
+          "member_count": 2,
+          "latest_date": "2026-12-04"
+        },
+        {
+          "id": "j-health-recovery-trajectory-rts",
+          "domain": "运动健康",
+          "label": "重返运动需连续恢复轨迹",
+          "member_count": 2,
+          "latest_date": "2026-12-15"
+        }
+      ],
+      "affected_topics": [
+        {
+          "id": "j-sport-endurance-threshold-durability",
+          "domain": "运动科学",
+          "label": "耐力能力需区分阈值与耐久性",
+          "surviving_ids": [
+            "9ff16b9c1c9c",
+            "66f0d76d1526",
+            "05b008c3bac6"
+          ],
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "j-sport-adaptation-molecular-layers",
+          "domain": "运动科学",
+          "label": "运动适应机制具有层级特异性",
+          "surviving_ids": [
+            "bc9888734188",
+            "5e0fa52e638e"
+          ],
+          "latest_date": "2026-12-07"
+        },
+        {
+          "id": "j-sport-adjunct-performance-transfer",
+          "domain": "运动科学",
+          "label": "辅助刺激难转化为表现增益",
+          "surviving_ids": [
+            "6c5ee948bdbd",
+            "c518c975dd74"
+          ],
+          "latest_date": "2026-12-07"
+        },
+        {
+          "id": "j-health-acl-return-risk-decision",
+          "domain": "运动健康",
+          "label": "ACL回归运动需多维连续决策",
+          "surviving_ids": [
+            "8333f7c74d9b",
+            "554dc7772557",
+            "31c8328a2be2",
+            "f25e8e6c02ae",
+            "8370c045ebed",
+            "f1bd862e2df5"
+          ],
+          "latest_date": "2026-12-13"
+        },
+        {
+          "id": "j-health-acl-feedback-proxy-limits",
+          "domain": "运动健康",
+          "label": "ACL动作反馈不等于能力恢复",
+          "surviving_ids": [
+            "c39e27a5db8e",
+            "b17f31e22ea5"
+          ],
+          "latest_date": "2026-12-05"
+        },
+        {
+          "id": "j-health-medial-leg-pain-phenotyping",
+          "domain": "运动健康",
+          "label": "内侧小腿痛需要分型测量",
+          "surviving_ids": [
+            "44e0607c8247",
+            "4dfaffc24c08"
+          ],
+          "latest_date": "2026-11-30"
+        },
+        {
+          "id": "j-ai-workplace-output-quality",
+          "domain": "AI",
+          "label": "AI扩大产出未必改善成果质量",
+          "surviving_ids": [
+            "36fb5b1c7a9f",
+            "a394222af432"
+          ],
+          "latest_date": "2026-12-08"
+        },
+        {
+          "id": "j-ai-agentic-rl-infrastructure",
+          "domain": "AI",
+          "label": "Agent强化学习扩展到多轮与集群",
+          "surviving_ids": [
+            "819f2bb8e324",
+            "59fa74f89a60"
+          ],
+          "latest_date": "2026-12-07"
+        },
+        {
+          "id": "j-ai-assisted-technical-discovery",
+          "domain": "AI",
+          "label": "AI辅助技术发现依赖外部验证",
+          "surviving_ids": [
+            "7758c04a6293",
+            "895b540db6a8"
+          ],
+          "latest_date": "2026-11-26"
+        },
+        {
+          "id": "j-ai-coding-assistant-rollout",
+          "domain": "AI",
+          "label": "Agent入口与组织路由统一化",
+          "surviving_ids": [
+            "2015b07b78a1",
+            "a81c8ac60e71"
+          ],
+          "latest_date": "2026-12-15"
+        }
+      ],
+      "historical_columns": [
+        "id",
+        "domain",
+        "title"
+      ]
+    },
+    "social": {
+      "start": "2026-12-08",
+      "end": "2026-12-21",
+      "source_fingerprint": "18cf5de980d112bb1a8840fdfc6dce00dfcad112107a22d001f8f48f2d4abd35",
+      "mode": "incremental",
+      "total_records": 336,
+      "delta_count": 178,
+      "historical_unassigned_count": 114,
+      "records": [],
+      "previous_topics": [
+        {
+          "id": "s-sport-measurement-decision-models",
+          "domain": "运动科学",
+          "label": "从单一指标转向决策模型",
+          "member_count": 4,
+          "latest_date": "2026-12-13"
+        },
+        {
+          "id": "s-ai-local-browser-data-tools",
+          "domain": "AI",
+          "label": "本地数据应用可审查化",
+          "member_count": 10,
+          "latest_date": "2026-12-13"
+        },
+        {
+          "id": "s-ai-security-workflow",
+          "domain": "AI",
+          "label": "AI开发安全走向默认配置",
+          "member_count": 7,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "s-ai-open-model-provenance",
+          "domain": "AI",
+          "label": "开放模型的数据与配方透明度",
+          "member_count": 3,
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "s-ai-generative-media-control-economics",
+          "domain": "AI",
+          "label": "生成媒体转向代码化可控工作流",
+          "member_count": 8,
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "s-ai-speech-local-multilingual",
+          "domain": "AI",
+          "label": "语音模型走向本地实时与多语言",
+          "member_count": 8,
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "s-ai-gpt63-price-performance",
+          "domain": "AI",
+          "label": "GPT-6.3把前沿竞争拉回任务性价比",
+          "member_count": 4,
+          "latest_date": "2026-12-12"
+        }
+      ],
+      "affected_topics": [
+        {
+          "id": "s-health-msk-pain-rehab-decisions",
+          "domain": "运动健康",
+          "label": "肌骨疼痛与康复决策细化",
+          "surviving_ids": [
+            "manual-e3rehab-20261208-clinician-pain",
+            "manual-sportsmith-20261211-hamstring-rehab"
+          ],
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "s-ai-coding-agents-software-lifecycle",
+          "domain": "AI",
+          "label": "编码智能体进入交付与验证全流程",
+          "surviving_ids": [
+            "f58d010746db",
+            "9e23a0f69ef6",
+            "c080168af431"
+          ],
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "s-ai-agent-memory-orchestration",
+          "domain": "AI",
+          "label": "智能体记忆与协作接受实测",
+          "surviving_ids": [
+            "39b148bd8d8c",
+            "manual-huggingface-20261211-swarms",
+            "43db9794c554"
+          ],
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "s-ai-cryptography-transition",
+          "domain": "AI",
+          "label": "AI密码能力推动后量子迁移与边界争议",
+          "surviving_ids": [
+            "21baa3a3dd6f",
+            "f1b8109afb60",
+            "34cfa2c0e79e",
+            "c065b1239f22"
+          ],
+          "latest_date": "2026-12-09"
+        },
+        {
+          "id": "s-ai-physical-model-stack",
+          "domain": "AI",
+          "label": "物理AI形成感知决策操作栈",
+          "surviving_ids": [
+            "cf3c09445190",
+            "5ce0457e3ac6",
+            "56186020d9f4",
+            "756199f9b643",
+            "c9e1fcbb1039"
+          ],
+          "latest_date": "2026-12-10"
+        },
+        {
+          "id": "s-ai-science-biology-workflows",
+          "domain": "AI",
+          "label": "科学AI进入可验证生物工作流",
+          "surviving_ids": [
+            "manual-latent-space-20261207-one-patient-factory",
+            "4009cd96dd72",
+            "f3b98ebd5cc3"
+          ],
+          "latest_date": "2026-12-10"
+        },
+        {
+          "id": "s-ai-capability-governance-controls",
+          "domain": "AI",
+          "label": "前沿能力治理落到可执行控制",
+          "surviving_ids": [
+            "9aaa3714ce73",
+            "8f147ba9fed4"
+          ],
+          "latest_date": "2026-12-10"
+        }
+      ],
+      "historical_columns": [
+        "id",
+        "domain",
+        "title"
+      ]
+    }
+  },
+  "last_full_date": "2026-12-15"
+}
