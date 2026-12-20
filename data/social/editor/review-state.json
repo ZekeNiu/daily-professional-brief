@@ -114,5 +114,47 @@
     "reviewed_on": "2026-12-15",
     "reason": "消费型器材建议，缺少足以改变训练或生物力学实践的新验证。",
     "revisit_on": "2027-01-15"
+  },
+  "https://www.scienceforsport.com/time-to-retire-the-eur": {
+    "version": "b0bacab0d034a28747cb",
+    "status": "reported",
+    "reviewed_on": "2026-12-21",
+    "reason": "进入2026-12-21专业资讯周报社媒热点。"
+  },
+  "https://blogs.bmj.com/bjsm/2026/12/17/how-reliable-is-the-scat6-over-time-evidence-from-professional-hockey-players": {
+    "version": "9efdfed96ebff937fb8b",
+    "status": "reported",
+    "reviewed_on": "2026-12-21",
+    "reason": "进入2026-12-21专业资讯周报社媒热点。"
+  },
+  "https://mikereinold.com/when-can-i-start-open-chain-knee-extensions-after-acl-reconstruction": {
+    "version": "7a1381be2d804cb365e3",
+    "status": "reported",
+    "reviewed_on": "2026-12-21",
+    "reason": "进入2026-12-21专业资讯周报社媒热点。"
+  },
+  "https://simonwillison.net/2026/Dec/19/datasette-io": {
+    "version": "c2792c14f264dc0cb9da",
+    "status": "reported",
+    "reviewed_on": "2026-12-21",
+    "reason": "进入2026-12-21专业资讯周报社媒热点。"
+  },
+  "https://hamel.dev/blog/posts/benchmarks": {
+    "version": "4db13f19e21da868c7d7",
+    "status": "reported",
+    "reviewed_on": "2026-12-21",
+    "reason": "进入2026-12-21专业资讯周报社媒热点。"
+  },
+  "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads": {
+    "version": "2467923f643a6cb4e9a7",
+    "status": "reported",
+    "reviewed_on": "2026-12-21",
+    "reason": "进入2026-12-21专业资讯周报社媒热点。"
+  },
+  "https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
+    "version": "e6dd77b23670ed4f7db0",
+    "status": "reported",
+    "reviewed_on": "2026-12-21",
+    "reason": "进入2026-12-21专业资讯周报社媒热点。"
   }
 }

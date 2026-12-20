@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-21",
+  "title": "每日专业资讯简报｜周报",
+  "summary": {
+    "total": 10,
+    "counts": {
+      "运动科学": 3,
+      "运动健康": 4,
+      "AI": 3
+    },
+    "signal": "本周最重要的进展是：专业决策正在从单一指标转向条件化证据——营养、动作反馈、康复进阶和AI代理都必须同时记录效果、代价与适用场景。"
+  },
+  "navigation": {
+    "prev": "2026-12-15",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：冲刺表现、腕式心率和复合训练都显示，汇总指标必须拆回具体任务、误差与对照条件。",
+    "运动健康": "本板块重点：即时动作反馈可以降低膝负荷，但康复和伤病管理仍需用分阶段功能标准连接短期变化与长期结局。",
+    "AI": "本板块重点：模型效率、路由与监督机制正在共同决定Agent工作流的真实成本和可控性。"
+  },
+  "items": [
+    {
+      "id": "2026-12-21-sport-carb-football",
+      "domain": "运动科学",
+      "title": "Effects of higher-carbohydrate feeding on high-speed running and sprint output during a pre-season training microcycle in professional male footballers: a single-blind, placebo-controlled, randomized crossover trial",
+      "short_title": "职业足球训练周的高碳水补给",
+      "priority": "重点关注",
+      "one_liner": "高碳水补给提高了训练中的冲刺距离和次数，但未显著增加高速跑距离。",
+      "what": "17名职业男足球员在季前训练微周期接受单盲随机交叉试验。与中等碳水条件相比，高碳水条件每堂训练的冲刺距离增加12.0米（95%CI 2.2–21.8），冲刺次数增加0.99次；高速跑距离无显著差异。",
+      "why": "结果把营养支持的收益定位得更具体：高碳水未让所有高强度跑动同步增加，改善主要出现在更高速度的冲刺输出。",
+      "practice": "在高强度密集训练周，可把碳水可用性作为维持冲刺质量的可调变量；同时继续用分速度区间的跑动数据验证效果，不要只看总高速跑距离。",
+      "evidence": "随机、单盲、安慰剂对照交叉试验；17名职业男足球员；正式期刊论文。",
+      "confidence": "中",
+      "confidence_reason": "交叉设计支持条件比较，但样本小，干预同时提高了能量摄入，不能把差异完全归因于碳水本身。",
+      "source": {
+        "label": "Journal of the International Society of Sports Nutrition",
+        "url": "https://doi.org/10.1080/15502783.2026.2780794"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-sport-wrist-hr",
+      "domain": "运动科学",
+      "title": "Heart Rate Accuracy of 4 Wrist-Worn Photoplethysmography Devices Across Cycling and Treadmill Exercise Phases: Validation Study",
+      "short_title": "四款腕式设备心率验证",
+      "priority": "值得了解",
+      "one_liner": "Garmin与小米在总体相关性上表现较好，但设备、运动方式和阶段会改变误差与缺失率。",
+      "what": "29名18–22岁参与者完成骑行和跑台测试，以心电图为标准，每15秒比较四款腕式光电容积脉搏设备。Garmin与小米在骑行和跑台的相关系数均约0.95–0.98；小米跑台平均偏差为-5.75 bpm。Amazfit跑台稳态MAPE为11.83%，Fitbit骑行缺失率为7.70%。",
+      "why": "高相关不等于每个场景都可互换。缺失数据、系统偏差和稳态/强度变化阶段的误差，会直接影响训练区间判定。",
+      "practice": "用腕式心率指导训练前，应按项目、强度变化和佩戴条件做一次本地对照；研究监测还应同时报告缺失率与偏差，不能只报相关系数。",
+      "evidence": "设备验证研究；29名年轻成人完成测试；ECG为参照。",
+      "confidence": "中",
+      "confidence_reason": "研究有标准参照并分运动方式报告，但人群年龄窄、样本小，不能代表运动员或心律异常人群。",
+      "source": {
+        "label": "JMIR Formative Research",
+        "url": "https://doi.org/10.2196/100120"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-sport-contrast-meta",
+      "domain": "运动科学",
+      "title": "Effects of contrast and complex training on jump, sprint, and change-of-direction performance in team-sport athletes: a systematic review and meta-analysis",
+      "short_title": "对比与复合训练的综合效应",
+      "priority": "值得了解",
+      "one_liner": "对比/复合训练可改善跳跃、冲刺和变向，但相对主动训练的优势仍不确定。",
+      "what": "系统综述纳入37项研究、1023名团队项目运动员，36项进入定量合并。总体效应有利于跳跃（g=0.90）、冲刺（g=0.68）和变向（g=1.04）；相对仅专项训练，冲刺证据最稳定（g=0.75，预测区间0.18–1.33）。",
+      "why": "对比和复合训练适合作为专项训练之外的力量—爆发力组织方式，但较大总体效应部分来自与低强度对照比较；与其他主动训练比较时证据质量很低。",
+      "practice": "若目标是短距离加速，可在团队训练中安排重负荷动作与爆发动作配对，并记录总量和组间恢复；不要据此认定它必然优于匹配良好的传统力量训练。",
+      "evidence": "系统综述与Meta分析；37项研究、1023名运动员。",
+      "confidence": "中",
+      "confidence_reason": "纳入量较大且有对照分层，但研究异质性高，跳跃和变向结果的证据确定性较低。",
+      "source": {
+        "label": "BMC Sports Science, Medicine and Rehabilitation",
+        "url": "https://doi.org/10.1186/s13102-026-02320-5"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-health-cutting-feedback",
+      "domain": "运动健康",
+      "title": "Individualized Cutting-Technique Feedback Immediately Reduces ACL Injury-Related Knee Loading with Limited Performance Cost",
+      "short_title": "个体化变向反馈降低膝负荷",
+      "priority": "重点关注",
+      "one_liner": "按运动员具体动作缺陷给反馈，可立即降低与ACL损伤相关的膝关节力矩，且多数提示对速度代价有限。",
+      "what": "101名手球运动员完成三维变向动作测试，其中42人有ACL损伤史。个体化、分腿反馈后，峰值膝外展力矩下降19%–36%，内旋力矩下降21%–33%；足部落地与朝向提示的表现代价较小，而膝外展提示使触地时间增加7%、速度下降2%–5%。",
+      "why": "这项研究把技术反馈从统一口令推进到基于个人生物力学问题选择提示，并同时量化了负荷变化与表现代价。",
+      "practice": "变向技术训练可先用动作捕捉或可靠视频指标识别主要风险特征，再选择足落点、足尖方向或躯干/膝控制提示；同时监测速度和触地时间，避免只追求力矩下降。",
+      "evidence": "重复测量实验室研究；101名手球运动员；即时反馈。",
+      "confidence": "中",
+      "confidence_reason": "样本较大并使用三维动力学，但只验证单次即时效果，尚未证明技术保持或伤病减少。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://doi.org/10.1186/s40798-026-01180-0"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-health-rugby-injury",
+      "domain": "运动健康",
+      "title": "Injury Epidemiology Across the Irish Rugby Football Union: A Six-Season Multi-site Cohort Study in Men's Professional Rugby",
+      "short_title": "爱尔兰职业橄榄球六季伤病谱",
+      "priority": "值得了解",
+      "one_liner": "国家队比赛伤病发生率明显高于省队，训练伤病率则接近，提示赛程层级应进入风险解释。",
+      "what": "六个赛季、多队点前瞻性队列记录6526例伤病，其中2815例导致缺训或缺赛。省队比赛和训练的时间损失伤病率分别为88.5和6.6/1000小时；国家队为134.0和6.8/1000小时。",
+      "why": "同一体系内训练暴露的伤病率相近，但国际比赛的伤病负担更高，说明比赛强度、对手与赛程环境可能比单纯训练量更能解释层级差异。",
+      "practice": "职业橄榄球队应把国家队窗口和高等级比赛单独建模，在赛后恢复、轮换和重返训练安排中提高权重，而不是用统一的赛季平均发生率。",
+      "evidence": "六赛季、多中心职业男子橄榄球队列；正式期刊论文。",
+      "confidence": "高",
+      "confidence_reason": "长期、多队点、统一体系数据支持描述性比较；该研究仍是观察性监测，不能从发生率直接确定单一致因。",
+      "source": {
+        "label": "Sports Medicine",
+        "url": "https://doi.org/10.1007/s40279-026-02609-y"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-health-ankle-rehab",
+      "domain": "运动健康",
+      "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review",
+      "short_title": "急性踝伤非手术康复进程",
+      "priority": "值得了解",
+      "one_liner": "疼痛在首周最常被追踪且通常改善，但重返运动时间跨度大，心理和力量结局长期测得不足。",
+      "what": "系统综述纳入15项研究，13项评估伤后首周。疼痛是最一致的早期指标；只有5项报告重返运动时间，范围从数天到数月并随严重程度变化。心理结局很少测量，力量或耐力仅1项研究涉及。",
+      "why": "现有证据能支持早期连续追踪疼痛和功能，却不足以提供一个通用日历式重返运动时间；缺少心理、力量和专项能力测量正是决策盲区。",
+      "practice": "急性踝伤康复应把疼痛、肿胀、活动度、力量/耐力、平衡和项目任务分阶段记录；重返运动用功能标准推进，不把平均天数当作放行标准。",
+      "evidence": "系统综述；15项研究；非手术急性踝伤运动员。",
+      "confidence": "中",
+      "confidence_reason": "综述覆盖恢复进程，但原研究指标和时间点异质，女性专项数据及心理结局明显不足。",
+      "source": {
+        "label": "Sports Medicine - Open",
+        "url": "https://doi.org/10.1186/s40798-026-01167-x"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-health-cardiac-rehab",
+      "domain": "运动健康",
+      "title": "The '10 commandments' for the 2026 ESC Guidelines on cardiac rehabilitation",
+      "short_title": "2026 ESC心脏康复要点",
+      "priority": "快讯",
+      "one_liner": "ESC将心脏康复定义为早期、个体化、多组分且可在中心、居家或混合实施的连续管理。",
+      "what": "官方指南摘要强调广泛转诊、医学允许后尽早开始；基线评估应由患者目标驱动，优先采用心肺运动试验并结合患者报告结局。方案可包含最多11个组成部分，并要求长期自我管理、自动转诊和质量指标。",
+      "why": "心脏康复不再只是一次运动处方，而是把运动、营养、体成分、心理与风险因素管理组成可追踪路径。",
+      "practice": "医疗与运动团队可检查本地流程是否具备自动转诊、CPET或替代风险分层、患者目标、居家/混合交付和长期随访五个基本环节。",
+      "evidence": "欧洲心脏病学会指南官方摘要。",
+      "confidence": "高",
+      "confidence_reason": "属于正式指南体系的官方摘要，适合指导服务路径；个体处方仍需回到完整指南和临床评估。",
+      "source": {
+        "label": "European Heart Journal",
+        "url": "https://doi.org/10.1093/eurheartj/ehag950"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-ai-helium",
+      "domain": "AI",
+      "title": "Introducing Gemini Helium",
+      "short_title": "Google发布Gemini Helium",
+      "priority": "重点关注",
+      "one_liner": "Helium把重点放在更低推理成本和更高吞吐，但效率与基准优势目前主要来自厂商测试。",
+      "what": "Google发布Gemini Helium，称在匹配其上一代高智能水平时输出token减少超过40%，内部编码成本降低20%–30%、速度最高提升2倍；公布价格为输入1.50美元/百万token、输出7.50美元/百万token，支持100万上下文。",
+      "why": "对大批量研究辅助、代码代理和文档处理而言，单位任务成本与延迟往往比单项榜单更决定可部署性；Helium体现了模型竞争转向质量—成本联合优化。",
+      "practice": "现有工作流可用同一组真实任务比较Helium与当前模型的成功率、总token、重试次数和人工复核时间，再决定路由；不要仅据厂商汇总分数切换。",
+      "evidence": "Google官方产品发布与厂商基准；已有第三方聚合榜单，但未完成独立任务复现。",
+      "confidence": "中",
+      "confidence_reason": "发布、价格和接口状态可由官方核实；性能与成本优势主要是厂商口径，外部真实工作流证据有限。",
+      "source": {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-ai-human-oversight",
+      "domain": "AI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "short_title": "Agent研究中的人工监督",
+      "priority": "值得了解",
+      "one_liner": "内部数据表明Agent参与增长快于人类设计决策，研究者也常无法判断模型是否有把握回答。",
+      "what": "OpenAI分析2026年4月至11月约15万个内部上下文窗口：Agent流量增长约8倍，人类设计决策增长约16倍；20%的研究对话至少包含一次Agent设计决策。研究者约6%的时间提出异议，而Codex在被异议内容中不到一半主动表达不确定；异议中位延迟1.5小时，35%超过6小时。",
+      "why": "关键风险不是完全无人监督，而是监督发生得太晚、模型不确定性信号不足，导致错误可能已扩散到长链任务。",
+      "practice": "科研Agent工作流应在假设选择、数据排除、评价指标和结论生成处设置显式检查点，并记录模型置信信号与人工异议，而不是只在最终答案复核。",
+      "evidence": "OpenAI内部观察研究；约15万个上下文窗口，另含94名研究者、540个问题的调查。",
+      "confidence": "中",
+      "confidence_reason": "样本规模大且问题直接相关，但数据来自单一公司内部，异议与正确性指标仍受任务和组织文化影响。",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/human-oversight-of-ai-research/"
+      },
+      "limit": ""
+    },
+    {
+      "id": "2026-12-21-ai-copilot-fusion",
+      "domain": "AI",
+      "title": "How GitHub Copilot Fusion picks a model and other questions from GitHub Copilot Day",
+      "short_title": "Copilot Fusion的模型路由",
+      "priority": "快讯",
+      "one_liner": "GitHub公开单模型、级联和批评三类路由，并把模型健康、任务类型与组织许可纳入选择。",
+      "what": "GitHub说明Copilot Fusion会按任务、模型健康和组织允许列表动态选择模型，支持Single、Cascade和Critique三种模式；同时公布决策模型与工具调用预览、云沙箱正式可用，以及代码审查的Adaptive/Max模式。",
+      "why": "多模型Agent的实际能力越来越取决于路由、复核和执行环境，而不只是某个基础模型。组织许可与按调用模型计费也会改变成本可预测性。",
+      "practice": "使用自动路由时，应保存任务类型、实际调用模型、失败回退和计费记录；对高风险代码变更可优先使用批评或双模型复核，而非默认最快路径。",
+      "evidence": "GitHub官方产品说明；功能状态与路由设计已发布，实际质量仍依任务。",
+      "confidence": "高",
+      "confidence_reason": "官方来源足以确认功能与机制；未把产品公告中的设计说明外推为通用性能提升。",
+      "source": {
+        "label": "GitHub Blog",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+      },
+      "limit": ""
+    }
+  ],
+  "professional_judgment": [
+    "高强度团队项目的营养与监控应采用‘目标表现—干预—分层结果’链路：碳水补给可改善冲刺，但高速跑不一定同步变化；腕式心率也要把误差和缺失率纳入解释。",
+    "ACL相关实践值得同时更新预防与康复两端：变向反馈先按个人动力学缺陷选提示，术后开链伸膝则按活动度、肿胀和股四头肌控制推进，而不是只按周数。",
+    "AI工作流下一步应优先建设任务级评测和监督检查点。更低成本模型与自动路由只有在记录实际调用、重试、人工异议和最终成功率后，才是可管理的效率提升。"
+  ],
+  "trends_url": "../trends.html"
+}
