@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "title": "每日专业资讯简报｜社媒热点周报",
+  "observed_at": "2026-12-21T07:56:11+08:00",
+  "summary": {
+    "total": 7,
+    "counts": {
+      "运动科学": 1,
+      "运动健康": 2,
+      "AI": 4
+    },
+    "signal": "本周讨论的共同焦点是把看似简单的数字或日历规则拆开：跳跃比值、量表波动、康复周数、基准分数与下载量都需要回到测量机制。"
+  },
+  "navigation": {
+    "prev": "2026-12-15",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "本板块重点：跳跃比值若不同时呈现两个原始成绩，容易把能力变化方向解释反。",
+    "运动健康": "本板块重点：脑震荡复测与ACL康复都应预先定义测量误差和阶段门槛，而不是依赖任意小变化或固定周数。",
+    "AI": "本板块重点：可复现数据链、轨迹级评测和指标口径比单一排行榜或流量数字更能支持工具决策。"
+  },
+  "items": [
+    {
+      "id": "2026-12-21-social-eur",
+      "domain": "运动科学",
+      "title": "Time To Retire The EUR?",
+      "short_title": "是否应停用EUR",
+      "priority": "值得了解",
+      "one_liner": "CMJ/SJ比值可能把较差的深蹲跳误读成较好的弹性利用能力。",
+      "what": "Science for Sport本周通讯重新推送对偏心利用率（EUR）的批评：比值升高既可能来自CMJ改善，也可能来自SJ下降；分母波动会放大变化，组间区分和可靠性也有限。",
+      "why": "这场讨论提醒测试人员，比值常掩盖两个原始指标的不同变化方向，难以直接告诉教练应训练哪一种能力。",
+      "practice": "报告EUR时同时呈现CMJ与SJ的绝对高度、测量误差和变化方向；若目的是评估快速伸缩循环，优先选择与动作任务更贴近且经验证的指标。",
+      "evidence": "实践者综述/方法评论；文章页标示12月14日更新，本周12月16日通讯重新推送。",
+      "confidence": "中",
+      "confidence_reason": "论点符合比值指标的统计问题，但并非新的干预研究；应用建议依赖具体跳跃测试协议。",
+      "source": {
+        "label": "Science for Sport",
+        "url": "https://www.scienceforsport.com/time-to-retire-the-eur"
+      },
+      "limit": "",
+      "author": "Science for Sport",
+      "platform": "网站/通讯",
+      "published_date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-21-social-scat6",
+      "domain": "运动健康",
+      "title": "How Reliable Is the SCAT6® Over Time? Evidence From Professional Hockey Players",
+      "short_title": "SCAT6重复测试可靠性",
+      "priority": "值得了解",
+      "one_liner": "SCAT6部分分测验重复性有限，首周变化应结合测量误差而不是把任意小波动当成恢复或恶化。",
+      "what": "BJSM博客解读职业冰球运动员重复测试数据：注意力分测验相关约0.54–0.61，下降2分才更可能超过随机波动；穿冰鞋的串联步态可靠性约0.69–0.72，不穿冰鞋仅0.44–0.51。",
+      "why": "同一工具的可靠性会被语言、装备和测试条件改变。脑震荡随访若不固定条件，小幅分数变化可能主要是测量噪声。",
+      "practice": "建立运动员基线和复测流程时固定语言、装备、场地和施测顺序；解释变化时使用可靠变化阈值，并与症状、前庭/眼动及项目任务并列。",
+      "evidence": "BJSM博客对职业冰球重复测量研究的实践解读。",
+      "confidence": "中",
+      "confidence_reason": "博客给出具体可靠性结果并链接原研究，但不是指南，且结果来自职业冰球情境。",
+      "source": {
+        "label": "BJSM Blog",
+        "url": "https://blogs.bmj.com/bjsm/2026/12/17/how-reliable-is-the-scat6-over-time-evidence-from-professional-hockey-players"
+      },
+      "limit": "",
+      "author": "BJSM Blog",
+      "platform": "博客",
+      "published_date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-21-social-okc-aclr",
+      "domain": "运动健康",
+      "title": "When Can I Start Open Chain Knee Extensions After ACL Reconstruction?",
+      "short_title": "ACL重建后开链伸膝进阶",
+      "priority": "重点关注",
+      "one_liner": "专家团队建议用肿胀、活动度和股四头肌控制决定早期启动，再按移植物与耐受递增负荷。",
+      "what": "Mike Reinold团队讨论的常用路径是：自体移植物术后约2–4周、膝屈曲可舒适到90度且肿胀和疼痛较低、股四头肌能主动控制时，先做90°–40°轻负荷伸膝；约4–6周逐步扩大至全程，8–10周后视耐受增加负荷。异体移植物和部分腘绳肌移植物更保守。",
+      "why": "讨论把“开链是否安全”的争论转为起始标准、活动范围、负荷和移植物类型四个可执行变量，也明确反对只按日历推进。",
+      "practice": "可把90度被动活动度、最小肿胀/疼痛和良好股四头肌收缩作为启动门槛；记录前膝痛与次日反应，移植物固定与术者限制优先于通用时间表。",
+      "evidence": "临床专家圆桌/播客；不是正式共识或随机试验。",
+      "confidence": "中",
+      "confidence_reason": "建议有生物力学研究和临床经验支撑，但具体周数是团队实践路径，且受移植物与并行手术影响。",
+      "source": {
+        "label": "Mike Reinold",
+        "url": "https://mikereinold.com/when-can-i-start-open-chain-knee-extensions-after-acl-reconstruction"
+      },
+      "limit": "",
+      "author": "Mike Reinold",
+      "platform": "博客/播客",
+      "published_date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-21-social-datasette",
+      "domain": "AI",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette",
+      "short_title": "Datasette的可复现内容工作流",
+      "priority": "值得了解",
+      "one_liner": "Datasette把网站内容、视频转录与生成步骤做成可查询、可追溯的Baked Data工作流。",
+      "what": "Simon Willison展示datasette.io和Advent Calendar如何以Datasette数据库驱动；视频先由MacWhisper转录，再用Claude Code协助整理，最终数据与构建过程保存在GitHub仓库。",
+      "why": "案例的价值不在“AI写网站”，而在把AI处理结果固化为可检查数据资产，网页只是可重复生成的视图。",
+      "practice": "科研资料库或团队知识库可采用同样模式：原始文件、转录、清洗脚本和展示层分离；模型输出进入数据库前保留来源与版本，方便重跑和审计。",
+      "evidence": "开发者公开的实现说明与可复现仓库。",
+      "confidence": "高",
+      "confidence_reason": "实现细节和代码可直接检查；这是单一项目案例，不代表对所有内容系统都更优。",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/19/datasette-io"
+      },
+      "limit": "",
+      "author": "Simon Willison",
+      "platform": "博客",
+      "published_date": "2026-12-19"
+    },
+    {
+      "id": "2026-12-21-social-ai-benchmarks",
+      "domain": "AI",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "short_title": "AI基准的测量故障",
+      "priority": "重点关注",
+      "one_liner": "基准分数可被答案键、环境和评审器故障显著扭曲，读执行轨迹比只看排行榜更可靠。",
+      "what": "Hamel Husain汇总多个评测故障：Terminal-Bench修正隐藏要求后同一系统得分可由63升至89；LiveMCPBench用同一Agent与评审器重复23次，得分仍在58–77之间波动。",
+      "why": "基准的不确定性不仅来自模型随机性，也来自任务规格、沙箱和评分器。单一聚合分数无法告诉团队失败发生在哪一层。",
+      "practice": "采购模型或评估Agent时，抽查失败轨迹、固定环境版本、重复运行并报告方差；同时建立少量来自自身工作流的任务集，作为公共榜单之外的决策基线。",
+      "evidence": "独立评测实践者的案例分析，含具体基准错误与重复运行结果。",
+      "confidence": "中",
+      "confidence_reason": "案例具体且可追踪，但不是系统性审计所有主流基准，结论应落在评测流程而非模型排名。",
+      "source": {
+        "label": "Hamel Husain",
+        "url": "https://hamel.dev/blog/posts/benchmarks"
+      },
+      "limit": "",
+      "author": "Hamel Husain",
+      "platform": "博客",
+      "published_date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-21-social-hf-downloads",
+      "domain": "AI",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "short_title": "Hugging Face下载量口径变化",
+      "priority": "值得了解",
+      "one_liner": "一次计数逻辑修改即可让模型下载量阶跃下降40%–50%，下载数更适合作为依赖口径的使用代理。",
+      "what": "Nathan Lambert追踪Hugging Face下载统计变化：停止把缓存的resolve_revision请求计入后，多个项目出现约40%–50%的台阶式下降；现有下载主要按特定文件的GET/HEAD请求计数，本地模型格式变化也会影响结果。",
+      "why": "下载数看似客观，实则高度依赖客户端、缓存、文件格式和平台计数规则。跨时期或跨项目比较若忽略口径变化，会把测量系统变化误读为用户流失。",
+      "practice": "分析开源模型采用度时，把下载量与独立调用者、GitHub依赖、推理服务使用和社区反馈组合；平台规则变化前后不要直接连成增长曲线。",
+      "evidence": "行业分析/指标审查；基于平台计数机制与公开时间序列。",
+      "confidence": "中",
+      "confidence_reason": "机制解释与阶跃变化相符，但缺少平台完整原始日志，无法精确校正所有项目。",
+      "source": {
+        "label": "Nathan Lambert / Interconnects",
+        "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+      },
+      "limit": "",
+      "author": "Nathan Lambert",
+      "platform": "Newsletter/博客",
+      "published_date": "2026-12-15"
+    },
+    {
+      "id": "2026-12-21-social-anthropic-open-science",
+      "domain": "AI",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "short_title": "Anthropic研究限制引发争议",
+      "priority": "值得了解",
+      "one_liner": "Anthropic将限制下一代Opus协助LLM预训练研究，开放研究者担心能力集中与外部审查受损。",
+      "what": "Anthropic官方宣布下一代Opus默认阻断LLM预训练数据、tokenizer、架构、优化器和扩展研究，并对发布模型做训练层能力限制；Nathan Lambert批评这会把前沿能力留在少数实验室内部，削弱开放研究和独立验证。",
+      "why": "这是安全治理中的真实权衡：限制可能降低模型帮助扩散训练突破的速度，也会增加研究能力集中、误伤合法工作和外部复核不足的成本。",
+      "practice": "使用Claude开展LLM研究的团队应预先测试受影响任务并准备替代模型；评估政策时分别记录官方风险假设、误拦截率和开放研究受影响范围，避免把任一方的价值判断写成已证实结果。",
+      "evidence": "官方政策公告与独立研究者评论；政策将从下一代Opus开始实施，实际误拦截与风险收益尚无公开实测。",
+      "confidence": "中",
+      "confidence_reason": "政策范围可由官方核实，批评代表专家观点；对总体风险的净影响目前未知。",
+      "source": {
+        "label": "Nathan Lambert / Interconnects",
+        "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+      },
+      "limit": "",
+      "author": "Nathan Lambert",
+      "platform": "Newsletter/评论",
+      "published_date": "2026-12-19",
+      "references": [
+        {
+          "label": "Anthropic官方政策",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    }
+  ],
+  "professional_judgment": [
+    "把‘指标审计’加入每周专业工作流：任何比值、量表、下载量或基准分数，都应同时保存原始分量、测量规则、环境版本和可接受变化阈值。",
+    "康复团队可把专家经验转成可审计路径：起始条件、活动范围、负荷、次日反应和移植物限制分别记录；这样既不会因社媒口号过早加量，也不会因旧禁忌长期回避股四头肌训练。",
+    "AI团队应把模型输出做成可重建的数据产品，并对公共基准抽查轨迹、重复运行。对Anthropic研究限制这样的政策争议，应并列保存官方风险假设与独立研究者的集中化成本判断。"
+  ],
+  "trends_url": "../trends.html?channel=social"
+}
