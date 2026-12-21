@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:59:31+08:00",
+  "channels": {
+    "journal": {
+      "source_fingerprint": "1f70a51726cf2ac6768b9d5ecf1928fe6e1aed5d826782f3e9ad0139ea2ef48f",
+      "topics": [
+        {
+          "id": "j-sport-measurement-construct-validity",
+          "domain": "运动科学",
+          "label": "现场测量必须验证任务与有效数据率",
+          "summary": "运动传感器和负荷模型的实用性取决于专项任务、系统偏差与有效数据率；腕式心率的新验证进一步表明，高相关仍可能伴随场景特异偏差和缺失。",
+          "confidence": "高",
+          "confidence_reason": "多种设备验证覆盖算法、硬件、任务转化与缺失数据，新腕式研究以ECG为参照并分运动方式报告。",
+          "item_ids": ["a40558474538","4a6d3cb768d8","52af062c9308","3fde0e9ec4fe","2af59c8b1ead","da48d58ff14c","1771071e6acf","89ee3068c241","e74c47a203f9","255c7f92b361","0b67d398185e","9714948b4b5c","434554af8624","4b6a2d67b46c","3992c31afcf9"],
+          "summary_refs": ["434554af8624","4b6a2d67b46c","3992c31afcf9"]
+        },
+        {
+          "id": "j-sport-acute-nutrition-repeatability",
+          "domain": "运动科学",
+          "label": "急性营养效应的可重复性",
+          "summary": "早餐组成、补剂、碳水漱口与训练周高碳水可改变短期代谢或训练输出，但效应集中于特定指标，且个体差异限制其向长期竞技收益的外推。",
+          "confidence": "中",
+          "confidence_reason": "交叉试验与Meta分析提供总体和个体层证据；最新职业足球研究显示冲刺改善而高速跑不变，并存在能量摄入混杂。",
+          "item_ids": ["bc18fa0c3c92","998b9e4bfd6f","e2d26a7b4a54","a0baa44aabfb","52d83b385d4c","d5e9cea35783","ef8820ded6d7"],
+          "summary_refs": ["a0baa44aabfb","d5e9cea35783","ef8820ded6d7"]
+        },
+        {
+          "id": "j-sport-training-transfer-task-match",
+          "domain": "运动科学",
+          "label": "训练迁移取决于任务匹配",
+          "summary": "重复冲刺、反应敏捷、神经运动热身及对比/复合训练的收益主要落在直接训练的动作成分；迁移判断需保留对照类型、专项任务和表现指标。",
+          "confidence": "中",
+          "confidence_reason": "多类训练研究支持任务特异性，最新Meta分析提示相对专项训练的冲刺收益较稳定，但相对主动训练的确定性很低。",
+          "item_ids": ["264f14d78b28","0f235211935b","206f195186dc","394375bce843","f2859ecf4848","9404be40b1f6"],
+          "summary_refs": ["394375bce843","f2859ecf4848","9404be40b1f6"]
+        },
+        {
+          "id": "j-health-acl-feedback-proxy-limits",
+          "domain": "运动健康",
+          "label": "ACL动作反馈不等于能力恢复",
+          "summary": "个体化提示能即时降低变向中的膝外展与内旋力矩，但速度和触地时间代价随提示而异；短时力学改善仍不能替代能力恢复和长期伤病结局。",
+          "confidence": "中",
+          "confidence_reason": "两项存续任务实验与101名手球运动员的新研究一致支持即时力学效应，同时新研究仅验证单次反馈。",
+          "item_ids": ["c39e27a5db8e","b17f31e22ea5","5556be545c46"],
+          "summary_refs": ["c39e27a5db8e","b17f31e22ea5","5556be545c46"]
+        },
+        {
+          "id": "j-health-recovery-trajectory-rts",
+          "domain": "运动健康",
+          "label": "重返运动需连续恢复轨迹",
+          "summary": "脑震荡、项目伤病和急性踝伤证据都显示，重返运动应依据疼痛、功能与专项能力的连续轨迹，而非一次症状分数或固定日期。",
+          "confidence": "中",
+          "confidence_reason": "两项前瞻性队列与一项系统综述从不同伤病支持连续评估；踝伤综述也显示心理与力量结局仍测量不足。",
+          "item_ids": ["342b43210c9f","e55193ca79dd","cedd701fcaeb"],
+          "summary_refs": ["342b43210c9f","e55193ca79dd","cedd701fcaeb"]
+        },
+        {
+          "id": "j-health-cardiopulmonary-program-design",
+          "domain": "运动健康",
+          "label": "心肺康复的时机与组成",
+          "summary": "心肺康复收益取决于早期转诊、个体化评估、持续训练和多组分支持；2026 ESC指南进一步把中心、居家与混合交付纳入同一连续路径。",
+          "confidence": "高",
+          "confidence_reason": "指南、随机试验与Meta分析覆盖时机和组件，最新ESC官方摘要明确了转诊、CPET评估与长期自我管理。",
+          "item_ids": ["4941c8265c8d","f704e2d13da8","56186f4d2f6c","6a6eb571bb86","00f47539f4aa","b8cc5d93e78b"],
+          "summary_refs": ["4941c8265c8d","56186f4d2f6c","b8cc5d93e78b"]
+        },
+        {
+          "id": "j-ai-inference-measurement-optimization",
+          "domain": "AI",
+          "label": "推理优化转向可复现系统测量",
+          "summary": "推理优化需要固定负载、重复测试并拆分并行、主机、token与任务成功成本；Helium的发布把质量—成本联合测量推进到前沿模型路由。",
+          "confidence": "中",
+          "confidence_reason": "两个工程项目提供可复现测量，Helium补充价格和厂商效率数据，但其成本优势仍需独立真实任务复现。",
+          "item_ids": ["a734da9d3a1d","c2bd79531046","bbc9f70e777a"],
+          "summary_refs": ["a734da9d3a1d","c2bd79531046","bbc9f70e777a"]
+        },
+        {
+          "id": "j-ai-agent-evaluation-operations",
+          "domain": "AI",
+          "label": "Agent评测成为持续工程系统",
+          "summary": "Agent评测正从一次性榜单转向轨迹审查、生产抽样、失败聚类和人工异议记录；监督研究显示，模型不确定性披露和人工复核时机也应进入运行指标。",
+          "confidence": "高",
+          "confidence_reason": "生产评测、开源工具与大规模内部监督数据从工程和组织两侧提供互补证据。",
+          "item_ids": ["00d52199bef2","f58d010746db","9ba5e1c52923","b8a2251eb2c0","88f5bfc0a828"],
+          "summary_refs": ["00d52199bef2","b8a2251eb2c0","88f5bfc0a828"]
+        },
+        {
+          "id": "j-ai-coding-assistant-rollout",
+          "domain": "AI",
+          "label": "Agent入口与组织路由统一化",
+          "summary": "AI工作入口正转向统一对话、组织策略与动态模型路由；Copilot Fusion进一步公开单模型、级联和批评三类调用模式。",
+          "confidence": "高",
+          "confidence_reason": "两项存续官方产品更新与GitHub新发布共同支持入口统一和策略路由，功能状态可直接核实。",
+          "item_ids": ["2015b07b78a1","a81c8ac60e71","9cbec51ba202"],
+          "summary_refs": ["2015b07b78a1","a81c8ac60e71","9cbec51ba202"]
+        }
+      ],
+      "remove_topic_ids": []
+    },
+    "social": {
+      "source_fingerprint": "18cf5de980d112bb1a8840fdfc6dce00dfcad112107a22d001f8f48f2d4abd35",
+      "topics": [
+        {
+          "id": "s-sport-measurement-decision-models",
+          "domain": "运动科学",
+          "label": "从单一指标转向决策模型",
+          "summary": "负荷监控、备战建模和跳跃测试讨论都要求把项目约束、原始分量与可修正误差纳入决策，避免用一个总分或比值替代能力解释。",
+          "confidence": "中",
+          "confidence_reason": "多个项目实践信号相互独立，EUR讨论补充了比值分母波动和原始成绩方向问题，但不是干预比较。",
+          "item_ids": ["d67a16977831","manual-buchheit-20261208-match-running-metrics","manual-training-science-20261211-olympic-performance","18d709b8599e","08ddd8dfad72"],
+          "summary_refs": ["manual-buchheit-20261208-match-running-metrics","18d709b8599e","08ddd8dfad72"]
+        },
+        {
+          "id": "s-health-rehab-stage-criteria",
+          "domain": "运动健康",
+          "label": "康复进阶需误差阈值与阶段门槛",
+          "summary": "SCAT6重复测试与ACL术后开链伸膝讨论共同指向：复训和加量应预先定义可靠变化、症状反应、活动度和肌力控制门槛，而非任意小波动或固定周数。",
+          "confidence": "中",
+          "confidence_reason": "一项研究解读提供重复性数据，一项专家圆桌给出可执行进阶标准；证据类型不同但决策问题互补。",
+          "item_ids": ["8bee501a4d22","b52fadb4d21f"],
+          "summary_refs": ["8bee501a4d22","b52fadb4d21f"]
+        },
+        {
+          "id": "s-ai-local-browser-data-tools",
+          "domain": "AI",
+          "label": "本地数据应用可审查化",
+          "summary": "Datasette正扩展为本地模型、Agent、API、迁移、认证和内容构建组成的数据应用栈；最新站点案例把转录、数据库与网页生成做成可重建链路。",
+          "confidence": "高",
+          "confidence_reason": "多个独立版本与作者演示覆盖查询、迁移、认证和内容构建，代码及数据仓库可直接检查。",
+          "item_ids": ["f85627619834","a5f4f3db4ff7","manual-simon-20261210-sqlite-migrations","10a8066c7528","7945d83fb147","630bf4340110","05efa4d4d0c6","3767ebdca3f4","115ec7a0cef8","24a6f1047467","5602dab25467"],
+          "summary_refs": ["3767ebdca3f4","115ec7a0cef8","5602dab25467"]
+        },
+        {
+          "id": "s-ai-evaluation-metric-integrity",
+          "domain": "AI",
+          "label": "AI评测与采用指标需要口径审计",
+          "summary": "基准轨迹案例与Hugging Face下载量口径变化显示，模型评测和采用度指标都会被环境、评分器、缓存与计数规则显著改变。",
+          "confidence": "中",
+          "confidence_reason": "两项独立分析分别提供基准重复运行波动和平台计数阶跃证据，但都不是对所有榜单或项目的系统审计。",
+          "item_ids": ["259b49d0f833","93b7b9317566"],
+          "summary_refs": ["259b49d0f833","93b7b9317566"]
+        },
+        {
+          "id": "s-ai-capability-governance-controls",
+          "domain": "AI",
+          "label": "前沿能力治理落到可执行控制",
+          "summary": "前沿AI治理正落到风险干预、法案监管和模型能力限制；Anthropic限制预训练研究的新政策同时暴露安全减速与开放研究能力集中之间的冲突。",
+          "confidence": "中",
+          "confidence_reason": "两项存续政策材料与Anthropic官方政策及独立研究者评论形成多层证据，但净风险效果尚无公开实测。",
+          "item_ids": ["9aaa3714ce73","8f147ba9fed4","6cca9118be0c"],
+          "summary_refs": ["9aaa3714ce73","8f147ba9fed4","6cca9118be0c"]
+        }
+      ],
+      "remove_topic_ids": []
+    }
+  }
+}
