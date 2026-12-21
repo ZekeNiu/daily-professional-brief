@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-20T01:55:07.586840+00:00",
+  "checked_at": "2026-12-21T02:01:40.803720+00:00",
   "total": 88,
-  "feeds_connected": 50,
+  "feeds_connected": 52,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -557,7 +557,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://gabbettperformance.com.au/feed/",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "hrv4training",
@@ -726,7 +726,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://feeds.resonaterecordings.com/jospt",
-      "recent_items": 1
+      "recent_items": 0
     },
     {
       "id": "physio-network",
@@ -791,7 +791,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.painscience.com/rss.xml",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "clinical-edge",
@@ -921,7 +921,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://huggingface.co/blog/feed.xml",
-      "recent_items": 22
+      "recent_items": 21
     },
     {
       "id": "openai",
@@ -1088,8 +1088,8 @@
       "kind": "专业作者",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://importai.substack.com/feed",
       "recent_items": 0
     },
     {
@@ -1101,9 +1101,9 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://thesequence.substack.com/feed",
+      "recent_items": 9
     },
     {
       "id": "allenai",
@@ -1127,7 +1127,7 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "unavailable",
+      "status": "homepage_only",
       "feed_url": null,
       "recent_items": 0
     },
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 5
+      "recent_items": 3
     },
     {
       "id": "reddit-ml",
