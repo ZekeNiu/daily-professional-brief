@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-22T03:55:28.973837+00:00",
+  "checked_at": "2026-12-23T03:19:02.434916+00:00",
   "total": 88,
-  "feeds_connected": 49,
+  "feeds_connected": 50,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -43,7 +43,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://www.mysportscience.com/blog-feed.xml",
-      "recent_items": 1
+      "recent_items": 0
     },
     {
       "id": "yann-le-meur",
@@ -492,7 +492,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://simplifaster.com/feed/",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "complementary-training",
@@ -596,7 +596,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.hawkindynamics.com/blog/rss.xml",
-      "recent_items": 0
+      "recent_items": 1
     },
     {
       "id": "vald",
@@ -882,7 +882,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://latent.space/feed",
-      "recent_items": 20
+      "recent_items": 19
     },
     {
       "id": "nathan-lambert",
@@ -921,7 +921,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://huggingface.co/blog/feed.xml",
-      "recent_items": 21
+      "recent_items": 20
     },
     {
       "id": "openai",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 38
+      "recent_items": 39
     },
     {
       "id": "anthropic",
@@ -958,9 +958,9 @@
       "kind": "官方团队",
       "platform": "公开发布",
       "language": "en",
-      "status": "homepage_only",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "recent_items": 9
     },
     {
       "id": "google-ai",
@@ -973,7 +973,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "recent_items": 18
+      "recent_items": 16
     },
     {
       "id": "microsoft-research",
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 2
+      "recent_items": 3
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 5
+      "recent_items": 4
     },
     {
       "id": "reddit-ml",
