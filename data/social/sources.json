@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T03:19:02.434916+00:00",
+  "checked_at": "2026-12-24T03:14:32.990190+00:00",
   "total": 88,
   "feeds_connected": 50,
   "sources": [
@@ -492,7 +492,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://simplifaster.com/feed/",
-      "recent_items": 1
+      "recent_items": 0
     },
     {
       "id": "complementary-training",
@@ -713,7 +713,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blogs.bmj.com/bjsm/feed/",
-      "recent_items": 3
+      "recent_items": 5
     },
     {
       "id": "jospt-insights",
@@ -791,7 +791,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.painscience.com/rss.xml",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "clinical-edge",
@@ -921,7 +921,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://huggingface.co/blog/feed.xml",
-      "recent_items": 20
+      "recent_items": 15
     },
     {
       "id": "openai",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 39
+      "recent_items": 34
     },
     {
       "id": "anthropic",
@@ -960,7 +960,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://deepmind.google/blog/rss.xml",
-      "recent_items": 9
+      "recent_items": 8
     },
     {
       "id": "google-ai",
@@ -973,7 +973,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "recent_items": 16
+      "recent_items": 14
     },
     {
       "id": "microsoft-research",
@@ -999,7 +999,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.github.com/feed/",
-      "recent_items": 10
+      "recent_items": 8
     },
     {
       "id": "langchain",
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 3
+      "recent_items": 4
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 4
+      "recent_items": 3
     },
     {
       "id": "reddit-ml",
