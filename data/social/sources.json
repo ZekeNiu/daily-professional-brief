@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-25T03:04:42.827687+00:00",
+  "checked_at": "2026-12-26T02:58:50.338582+00:00",
   "total": 88,
-  "feeds_connected": 50,
+  "feeds_connected": 49,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -43,7 +43,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://www.mysportscience.com/blog-feed.xml",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "yann-le-meur",
@@ -81,7 +81,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://rss.libsyn.com/shows/139580/destinations/872954.xml",
-      "recent_items": 1
+      "recent_items": 0
     },
     {
       "id": "stuart-mcmillan",
@@ -383,7 +383,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://eugeneyan.com/rss/",
-      "recent_items": 1
+      "recent_items": 0
     },
     {
       "id": "chip-huyen",
@@ -434,7 +434,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://magazine.sebastianraschka.com/feed",
-      "recent_items": 4
+      "recent_items": 3
     },
     {
       "id": "jeremy-howard",
@@ -882,7 +882,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://latent.space/feed",
-      "recent_items": 20
+      "recent_items": 18
     },
     {
       "id": "nathan-lambert",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 33
+      "recent_items": 32
     },
     {
       "id": "anthropic",
@@ -958,9 +958,9 @@
       "kind": "官方团队",
       "platform": "公开发布",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "recent_items": 6
+      "status": "homepage_only",
+      "feed_url": null,
+      "recent_items": 0
     },
     {
       "id": "google-ai",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 28
+      "recent_items": 29
     },
     {
       "id": "bair",
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 4
+      "recent_items": 3
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 2
+      "recent_items": 6
     },
     {
       "id": "reddit-ml",
