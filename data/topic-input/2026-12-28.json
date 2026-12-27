@@ -1,0 +1,254 @@
+{
+  "version": 3,
+  "date": "2026-12-28",
+  "channels": {
+    "journal": {
+      "start": "2026-11-29",
+      "end": "2026-12-28",
+      "source_fingerprint": "92a2fe6f670951f7ea4d54de89e4466f04634ac7a3b1de600ccdea3cd64d2143",
+      "mode": "incremental",
+      "total_records": 150,
+      "delta_count": 8,
+      "historical_unassigned_count": 96,
+      "records": [],
+      "previous_topics": [
+        {
+          "id": "j-sport-measurement-construct-validity",
+          "domain": "运动科学",
+          "label": "现场测量必须验证任务与有效数据率",
+          "member_count": 12,
+          "latest_date": "2026-12-21"
+        },
+        {
+          "id": "j-sport-load-monitoring-context",
+          "domain": "运动科学",
+          "label": "负荷监测需结合训练结构与个体反应",
+          "member_count": 6,
+          "latest_date": "2026-12-15"
+        },
+        {
+          "id": "j-sport-resistance-load-rules",
+          "domain": "运动科学",
+          "label": "力量训练工具的目标分工",
+          "member_count": 7,
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "j-sport-training-transfer-task-match",
+          "domain": "运动科学",
+          "label": "训练迁移取决于任务匹配",
+          "member_count": 5,
+          "latest_date": "2026-12-21"
+        },
+        {
+          "id": "j-health-targeted-exercise-clinical-increment",
+          "domain": "运动健康",
+          "label": "靶向训练的机制与临床增量分离",
+          "member_count": 6,
+          "latest_date": "2026-12-15"
+        },
+        {
+          "id": "j-health-ai-exercise-prescription-gap",
+          "domain": "运动健康",
+          "label": "AI运动处方仍弱于专家设计",
+          "member_count": 2,
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "j-ai-evaluation-realism",
+          "domain": "AI",
+          "label": "评测需要恢复真实互动条件",
+          "member_count": 2,
+          "latest_date": "2026-12-04"
+        },
+        {
+          "id": "j-health-recovery-trajectory-rts",
+          "domain": "运动健康",
+          "label": "重返运动需连续恢复轨迹",
+          "member_count": 3,
+          "latest_date": "2026-12-21"
+        },
+        {
+          "id": "j-ai-coding-assistant-rollout",
+          "domain": "AI",
+          "label": "Agent入口与组织路由统一化",
+          "member_count": 3,
+          "latest_date": "2026-12-21"
+        }
+      ],
+      "affected_topics": [
+        {
+          "id": "j-sport-pape-individual-timing",
+          "domain": "运动科学",
+          "label": "急性激活窗口的个体校准",
+          "surviving_ids": [
+            "0bf4c1c33bde",
+            "3587e85f1cbf",
+            "42e70ef4e73a"
+          ],
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-sport-acute-nutrition-repeatability",
+          "domain": "运动科学",
+          "label": "急性营养效应的可重复性",
+          "surviving_ids": [
+            "998b9e4bfd6f",
+            "e2d26a7b4a54",
+            "d5e9cea35783",
+            "ef8820ded6d7"
+          ],
+          "latest_date": "2026-12-21"
+        },
+        {
+          "id": "j-health-cardiopulmonary-program-design",
+          "domain": "运动健康",
+          "label": "心肺康复的时机与组成",
+          "surviving_ids": [
+            "6a6eb571bb86",
+            "00f47539f4aa",
+            "b8cc5d93e78b"
+          ],
+          "latest_date": "2026-12-21"
+        },
+        {
+          "id": "j-health-aging-function-surrogate-gap",
+          "domain": "运动健康",
+          "label": "老龄训练的功能与替代终点分离",
+          "surviving_ids": [
+            "091efa7d482a",
+            "89e70b2d14b1",
+            "60bea1a87114",
+            "7fe303dd045c"
+          ],
+          "latest_date": "2026-12-07"
+        },
+        {
+          "id": "j-health-individualized-assessment-validity",
+          "domain": "运动健康",
+          "label": "康复测量需验证任务与个体适配",
+          "surviving_ids": [
+            "3ff37aba78d4",
+            "b732e9291778",
+            "5f41321e8777"
+          ],
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-ai-scientific-retrieval-workflow",
+          "domain": "AI",
+          "label": "科研AI进入可验证分子任务",
+          "surviving_ids": [
+            "4816f202c85e",
+            "4009cd96dd72",
+            "f3b98ebd5cc3"
+          ],
+          "latest_date": "2026-12-12"
+        },
+        {
+          "id": "j-ai-agent-harness-systems",
+          "domain": "AI",
+          "label": "模型与Harness解耦调用",
+          "surviving_ids": [
+            "e47775e88855",
+            "d46886757902",
+            "e472e806ce23",
+            "7f739fb545a5"
+          ],
+          "latest_date": "2026-12-14"
+        },
+        {
+          "id": "j-ai-open-training-provenance",
+          "domain": "AI",
+          "label": "开放模型的数据与训练谱系",
+          "surviving_ids": [
+            "413991a54afc",
+            "a514b6fef054",
+            "1d00314f0e05"
+          ],
+          "latest_date": "2026-12-11"
+        },
+        {
+          "id": "j-ai-agent-evaluation-operations",
+          "domain": "AI",
+          "label": "Agent评测成为持续工程系统",
+          "surviving_ids": [
+            "f58d010746db",
+            "9ba5e1c52923",
+            "b8a2251eb2c0",
+            "88f5bfc0a828"
+          ],
+          "latest_date": "2026-12-21"
+        },
+        {
+          "id": "j-ai-cyber-defense-cycle",
+          "domain": "AI",
+          "label": "AI压缩漏洞发现与防护周期",
+          "surviving_ids": [
+            "ed1489c8631c",
+            "4f74d0be6288"
+          ],
+          "latest_date": "2026-12-09"
+        },
+        {
+          "id": "j-ai-physical-world-models",
+          "domain": "AI",
+          "label": "物理AI向流式感知与边缘策略推进",
+          "surviving_ids": [
+            "f5eaa0b6171e",
+            "4d233fcb8e86"
+          ],
+          "latest_date": "2026-12-05"
+        },
+        {
+          "id": "j-health-acl-feedback-proxy-limits",
+          "domain": "运动健康",
+          "label": "ACL动作反馈不等于能力恢复",
+          "surviving_ids": [
+            "b17f31e22ea5",
+            "5556be545c46"
+          ],
+          "latest_date": "2026-12-21"
+        }
+      ],
+      "historical_columns": [
+        "id",
+        "domain",
+        "title"
+      ]
+    },
+    "social": {
+      "start": "2026-12-15",
+      "end": "2026-12-28",
+      "source_fingerprint": "fd791270ca2802c6c1f1fab2a9180bb00dbeda0d9c7d4de52d45d7389bc97f6d",
+      "mode": "incremental",
+      "total_records": 317,
+      "delta_count": 152,
+      "historical_unassigned_count": 161,
+      "records": [],
+      "previous_topics": [
+        {
+          "id": "s-health-rehab-stage-criteria",
+          "domain": "运动健康",
+          "label": "康复进阶需误差阈值与阶段门槛",
+          "member_count": 2,
+          "latest_date": "2026-12-17"
+        },
+        {
+          "id": "s-ai-evaluation-metric-integrity",
+          "domain": "AI",
+          "label": "AI评测与采用指标需要口径审计",
+          "member_count": 2,
+          "latest_date": "2026-12-17"
+        }
+      ],
+      "affected_topics": [],
+      "historical_columns": [
+        "id",
+        "domain",
+        "title"
+      ]
+    }
+  },
+  "last_full_date": "2026-12-15"
+}

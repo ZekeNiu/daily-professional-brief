@@ -1,0 +1,1 @@
+[{"id":"s-ai-evaluation-metric-integrity","domain":"AI","label":"AI评测与采用指标需要口径审计","summary":"基准轨迹案例与Hugging Face下载量口径变化显示，模型评测和采用度指标都会被环境、评分器、缓存与计数规则显著改变。","confidence":"中","confidence_reason":"两项独立分析分别提供基准重复运行波动和平台计数阶跃证据，但都不是对所有榜单或项目的系统审计。","item_ids":["259b49d0f833","93b7b9317566"],"summary_refs":["259b49d0f833","93b7b9317566"]}]
