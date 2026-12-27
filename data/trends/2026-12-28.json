@@ -1,0 +1,5159 @@
+{
+  "version": 3,
+  "channel": "journal",
+  "start": "2026-11-29",
+  "end": "2026-12-28",
+  "unit": "条目／收录日",
+  "date_basis": "收录日期",
+  "rows": [
+    {
+      "id": "j-sport-measurement-construct-validity",
+      "domain": "运动科学",
+      "label": "现场测量必须验证任务与有效数据率",
+      "summary": "设备选型与纵向复测要分开判断：腕式心率的高相关会掩盖分场景偏差，三维超声的高一致性也不等于小幅肌肉变化可检出。",
+      "summary_refs": [
+        "3992c31afcf9",
+        "13afc8a0df5c"
+      ],
+      "confidence": "中",
+      "confidence_reason": "两种独立验证分别给出任务相关的误差、缺失率或最小可检测变化。",
+      "kind": "topic",
+      "source_count": 3,
+      "item_count": 13,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 1,
+          "item_ids": [
+            "3fde0e9ec4fe"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1,
+          "item_ids": [
+            "2af59c8b1ead"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-05",
+          "value": 1,
+          "item_ids": [
+            "da48d58ff14c"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1,
+          "item_ids": [
+            "1771071e6acf"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1,
+          "item_ids": [
+            "89ee3068c241"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2,
+          "item_ids": [
+            "e74c47a203f9",
+            "255c7f92b361"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1,
+          "item_ids": [
+            "0b67d398185e"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3,
+          "item_ids": [
+            "9714948b4b5c",
+            "434554af8624",
+            "4b6a2d67b46c"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1,
+          "item_ids": [
+            "3992c31afcf9"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1,
+          "item_ids": [
+            "13afc8a0df5c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "j-sport-load-monitoring-context",
+      "domain": "运动科学",
+      "label": "负荷监测需结合训练结构与个体反应",
+      "summary": "负荷信号只有匹配训练结构、时间尺度、比赛角色和个体基线后才支持决策；等TSS骑行课的急性功率下降相差逾7倍，进一步说明聚合分数不能替代表现反应。",
+      "summary_refs": [
+        "d9f6964a3fc1",
+        "a6ce8f0b8f3e",
+        "2e58a8d50674"
+      ],
+      "confidence": "高",
+      "confidence_reason": "队伍纵向研究、位置特异模型与最新等负荷交叉试验从时间、角色和训练结构三方面提供独立证据。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 6,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 2,
+          "item_ids": [
+            "deee1dc4ab6f",
+            "d9f6964a3fc1"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 1,
+          "item_ids": [
+            "b4c26c7d7262"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1,
+          "item_ids": [
+            "a6ce8f0b8f3e"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2,
+          "item_ids": [
+            "2e58a8d50674",
+            "c8e65727ef86"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "j-sport-resistance-load-rules",
+      "domain": "运动科学",
+      "label": "力量训练工具的目标分工",
+      "summary": "BFR、VBT、RIR、离心超负荷和不同间歇安排主要改变训练量、形态刺激或特定输出，没有一种规则在力量、跳跃、敏捷和氧合结局上全面占优。",
+      "summary_refs": [
+        "50efc997b22c",
+        "e975d35423bb",
+        "566b8766ae62",
+        "3704f5956f07",
+        "46326cd8cc4b"
+      ],
+      "confidence": "高",
+      "confidence_reason": "多项随机试验和系统综述跨训练方式重复显示目标特异性与有限增量。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 7,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1,
+          "item_ids": [
+            "50efc997b22c"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 1,
+          "item_ids": [
+            "9619e1b8bd66"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "value": 1,
+          "item_ids": [
+            "91ee3289e971"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1,
+          "item_ids": [
+            "e975d35423bb"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2,
+          "item_ids": [
+            "566b8766ae62",
+            "3704f5956f07"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "value": 1,
+          "item_ids": [
+            "46326cd8cc4b"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "j-sport-training-transfer-task-match",
+      "domain": "运动科学",
+      "label": "训练迁移取决于任务匹配",
+      "summary": "训练收益需用目标任务验收：对比与复合训练相对仅专项训练的冲刺证据较稳定，青训神经肌肉干预则改善了认知抑制测验而未明确改善敏捷。",
+      "summary_refs": [
+        "9404be40b1f6",
+        "ddbd91215eaa"
+      ],
+      "confidence": "中",
+      "confidence_reason": "Meta分析按对照类型分层，小样本青训随机试验区分了认知和敏捷结局。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 6,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 1,
+          "item_ids": [
+            "394375bce843"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "value": 2,
+          "item_ids": [
+            "0f235211935b",
+            "206f195186dc"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1,
+          "item_ids": [
+            "f2859ecf4848"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1,
+          "item_ids": [
+            "9404be40b1f6"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1,
+          "item_ids": [
+            "ddbd91215eaa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "j-health-targeted-exercise-clinical-increment",
+      "domain": "运动健康",
+      "label": "靶向训练的机制与临床增量分离",
+      "summary": "针对特定肌激活、动作控制或疼痛机制的训练常未稳定优于一般训练；肩关节不稳先导试验虽减轻疼痛，却未改善残疾、生活质量或力量，进一步显示局部变化不能替代功能结局。",
+      "summary_refs": [
+        "9e97f2bb2197",
+        "7271310f2bfa",
+        "39effc886605"
+      ],
+      "confidence": "中",
+      "confidence_reason": "多项综述与最新随机先导试验均显示机制或疼痛指标的改善未稳定转化为完整功能增量。",
+      "kind": "topic",
+      "source_count": 3,
+      "item_count": 6,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1,
+          "item_ids": [
+            "9e97f2bb2197"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2,
+          "item_ids": [
+            "27be1d1f642c",
+            "7271310f2bfa"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1,
+          "item_ids": [
+            "151d434e17bf"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1,
+          "item_ids": [
+            "3f6378076043"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1,
+          "item_ids": [
+            "39effc886605"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "j-health-ai-exercise-prescription-gap",
+      "domain": "运动健康",
+      "label": "AI运动处方仍弱于专家设计",
+      "summary": "大模型运动方案可产生训练收益，但剂量、进阶、个体化和安全控制仍是系统性弱点，儿童试验中整体表现也落后于专家方案。",
+      "summary_refs": [
+        "5c79ccd4d954",
+        "d8c97f68ef09"
+      ],
+      "confidence": "中",
+      "confidence_reason": "系统综述的跨研究缺陷与一项直接随机比较结果方向一致。",
+      "kind": "topic",
+      "source_count": 1,
+      "item_count": 2,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 2,
+          "item_ids": [
+            "5c79ccd4d954",
+            "d8c97f68ef09"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "j-ai-evaluation-realism",
+      "domain": "AI",
+      "label": "评测需要恢复真实互动条件",
+      "summary": "用户叙事、澄清机会和反复异议会改变评测结果。医疗对话实验尤其表明：首轮建议达标，也应测后续会不会撤回安全建议。",
+      "summary_refs": [
+        "5b91da256f36",
+        "945434b71ed2",
+        "bf5f8fe807f5"
+      ],
+      "confidence": "高",
+      "confidence_reason": "独立的互动评测研究与医生评价的模拟医疗对话共同支持从静态题目转向多轮压力测试。",
+      "kind": "topic",
+      "source_count": 3,
+      "item_count": 3,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1,
+          "item_ids": [
+            "5b91da256f36"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-04",
+          "value": 1,
+          "item_ids": [
+            "945434b71ed2"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1,
+          "item_ids": [
+            "bf5f8fe807f5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "j-health-recovery-trajectory-rts",
+      "domain": "运动健康",
+      "label": "重返运动需连续恢复轨迹",
+      "summary": "脑震荡、项目伤病和急性踝伤证据都显示，重返运动应依据疼痛、功能与专项能力的连续轨迹，而非一次症状分数或固定日期。",
+      "summary_refs": [
+        "342b43210c9f",
+        "e55193ca79dd",
+        "cedd701fcaeb"
+      ],
+      "confidence": "中",
+      "confidence_reason": "两项前瞻性队列与一项系统综述从不同伤病支持连续评估；踝伤综述也显示心理与力量结局仍测量不足。",
+      "kind": "topic",
+      "source_count": 1,
+      "item_count": 3,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2,
+          "item_ids": [
+            "342b43210c9f",
+            "e55193ca79dd"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1,
+          "item_ids": [
+            "cedd701fcaeb"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "j-ai-coding-assistant-rollout",
+      "domain": "AI",
+      "label": "Agent入口与组织路由统一化",
+      "summary": "AI工作入口正转向统一对话、组织策略与动态模型路由；Copilot Fusion进一步公开单模型、级联和批评三类调用模式。",
+      "summary_refs": [
+        "2015b07b78a1",
+        "a81c8ac60e71",
+        "9cbec51ba202"
+      ],
+      "confidence": "高",
+      "confidence_reason": "两项存续官方产品更新与GitHub新发布共同支持入口统一和策略路由，功能状态可直接核实。",
+      "kind": "topic",
+      "source_count": 3,
+      "item_count": 3,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2,
+          "item_ids": [
+            "2015b07b78a1",
+            "a81c8ac60e71"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1,
+          "item_ids": [
+            "9cbec51ba202"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "other-sport",
+      "domain": "运动科学",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 5,
+      "item_count": 26,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 3,
+          "item_ids": [
+            "fd97866c81b0",
+            "4bdad4dd457d",
+            "949865b7dd14"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "value": 2,
+          "item_ids": [
+            "dec68e907544",
+            "9beae778d54e"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2,
+          "item_ids": [
+            "4c75f2c657a2",
+            "5ed210befdd0"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-05",
+          "value": 3,
+          "item_ids": [
+            "674eacf1753a",
+            "6c5ee948bdbd",
+            "aa62278dc4ba"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1,
+          "item_ids": [
+            "0a2bb87294b1"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2,
+          "item_ids": [
+            "5e0fa52e638e",
+            "c518c975dd74"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2,
+          "item_ids": [
+            "d648af25bd53",
+            "0bf4c1c33bde"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2,
+          "item_ids": [
+            "998b9e4bfd6f",
+            "e2d26a7b4a54"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 1,
+          "item_ids": [
+            "3587e85f1cbf"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "value": 2,
+          "item_ids": [
+            "05b008c3bac6",
+            "5d83df9aacbc"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "value": 3,
+          "item_ids": [
+            "d5e9cea35783",
+            "cd65c2716e01",
+            "b8cd9d685402"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "value": 1,
+          "item_ids": [
+            "42e70ef4e73a"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1,
+          "item_ids": [
+            "ef8820ded6d7"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1,
+          "item_ids": [
+            "0550aa50ab91"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-health",
+      "domain": "运动健康",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 5,
+      "item_count": 40,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 5,
+          "item_ids": [
+            "7b0ee48bb8ee",
+            "15c584764042",
+            "11008858a72e",
+            "60bea1a87114",
+            "7fe303dd045c"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "value": 2,
+          "item_ids": [
+            "12ef545303c3",
+            "4dfaffc24c08"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2,
+          "item_ids": [
+            "73b4f2d3cb4a",
+            "89e70b2d14b1"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3,
+          "item_ids": [
+            "8333f7c74d9b",
+            "8370c045ebed",
+            "a7e7bbcf2130"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "value": 2,
+          "item_ids": [
+            "b17f31e22ea5",
+            "505e4f2ff73a"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "value": 2,
+          "item_ids": [
+            "554dc7772557",
+            "31c8328a2be2"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3,
+          "item_ids": [
+            "42d5eff3f7ca",
+            "1616cd9b2100",
+            "091efa7d482a"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2,
+          "item_ids": [
+            "6a6eb571bb86",
+            "00f47539f4aa"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5,
+          "item_ids": [
+            "6ed2343b9028",
+            "0cf1cc082784",
+            "8fa9b5b93e4b",
+            "66ab34dd5d50",
+            "2a412dd46320"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3,
+          "item_ids": [
+            "cf176c5ab5cc",
+            "3ff37aba78d4",
+            "b5f1ada873ce"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "value": 1,
+          "item_ids": [
+            "9374d408e163"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "value": 3,
+          "item_ids": [
+            "c59bd5aa6538",
+            "f1bd862e2df5",
+            "b732e9291778"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2,
+          "item_ids": [
+            "5f41321e8777",
+            "678ad7f3f0a6"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3,
+          "item_ids": [
+            "5556be545c46",
+            "41fa6881c52f",
+            "b8cc5d93e78b"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2,
+          "item_ids": [
+            "ed12c13cdd83",
+            "62bca719fbaa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-ai",
+      "domain": "AI",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 15,
+      "item_count": 34,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 2,
+          "item_ids": [
+            "4a3f15166b8b",
+            "699839fb3828"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1,
+          "item_ids": [
+            "f5eaa0b6171e"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3,
+          "item_ids": [
+            "02aec8b53abe",
+            "d47ee7f047c0",
+            "a514b6fef054"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "value": 2,
+          "item_ids": [
+            "8914fd3ef0b5",
+            "1d00314f0e05"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "value": 2,
+          "item_ids": [
+            "5eca8860eaeb",
+            "4d233fcb8e86"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "value": 2,
+          "item_ids": [
+            "4f74d0be6288",
+            "d2d724b1555b"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2,
+          "item_ids": [
+            "e47775e88855",
+            "59fa74f89a60"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3,
+          "item_ids": [
+            "a394222af432",
+            "f58d010746db",
+            "d46886757902"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3,
+          "item_ids": [
+            "4816f202c85e",
+            "ed1489c8631c",
+            "d8b919d25b69"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3,
+          "item_ids": [
+            "4009cd96dd72",
+            "413991a54afc",
+            "e472e806ce23"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "value": 3,
+          "item_ids": [
+            "c530ccf18939",
+            "f3b98ebd5cc3",
+            "8fa46e4d48e9"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "value": 2,
+          "item_ids": [
+            "9ba5e1c52923",
+            "88ab0d834e14"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2,
+          "item_ids": [
+            "7f739fb545a5",
+            "b8a2251eb2c0"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 2,
+          "item_ids": [
+            "bbc9f70e777a",
+            "88f5bfc0a828"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2,
+          "item_ids": [
+            "c25d7c5d4990",
+            "a4b0cfc67615"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-global",
+      "domain": "全球重要事件",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 1,
+      "item_count": 1,
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-04",
+          "value": 1,
+          "item_ids": [
+            "bfa6622c878c"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-12",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "fd97866c81b0",
+      "title": "An update on the British athletics muscle injury classification system: general considerations, rectus femoris, hamstring T-junction and calf injury",
+      "short_title": "BAMIC更新扩展到股直肌、T形交界与小腿",
+      "one_liner": "BAMIC两篇更新把原有MRI分级框架具体扩展到股直肌、腘绳肌T形交界和小腿损伤，但它仍是诊断与沟通框架，不是重返赛场判定工具。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1136/bjsports-2025-111293",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审临床分类更新；两篇配套文章，基于专家经验与既有证据，未报告新的前瞻性预后验证。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "4bdad4dd457d",
+      "title": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers",
+      "short_title": "维生素D充足与更低应力性骨折风险相关",
+      "one_liner": "11项研究、1765名精英运动员的系统综述显示，较高维生素D状态多与更低应力性骨折风险和更高骨密度相关，但证据主体仍是观察性研究。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1002/ars2.70143",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述；11项研究、n=1765，证据等级IV，样本以男性为主。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "3fde0e9ec4fe",
+      "title": "Smartphone-Based Markerless Motion Capture for Lower-Limb Biomechanical Assessment in Sport and Rehabilitation: A Scoping Review of Tool Diversity and Validation Practice",
+      "short_title": "手机无标记动作捕捉验证仍高度碎片化",
+      "one_liner": "128项研究显示手机方案已大量进入步态与下肢评估，但只有1项研究涉及变向任务，且16.4%的研究没有报告任何效度指标。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092819/",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审范围综述；128项研究，聚焦智能手机下肢生物力学工具与验证实践。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "949865b7dd14",
+      "title": "Muscle and thigh injury incidence rate and burden are higher during pre-season than in-season in senior women’s football players",
+      "short_title": "女足季前肌肉与大腿损伤负担更高",
+      "one_liner": "164名成年女足球员的前瞻队列中，季前肌肉损伤率为2.40/1000小时，对应赛季内1.32/1000小时；股四头肌是季前突出部位。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1136/bjsports-2026-112071",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审前瞻性队列；164名成年女足球员、212次损伤，覆盖2018–2024赛季数据。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "7b0ee48bb8ee",
+      "title": "Mini-open Achilles Tendon Repair With or Without Suture Anchors: A Biomechanical and Ultrasonographic Comparative Study",
+      "short_title": "跟腱微创修复加锚钉未显示功能优势",
+      "one_liner": "24例回顾性队列平均随访30个月，两种修复均有患侧缺陷；加锚钉未改善ATRS、LEFS或VISA-Ach评分。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1177/10711007261504444",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审回顾性队列，证据等级III；n=24，平均随访30个月。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "15c584764042",
+      "title": "Clinical outcomes of combined anterior cruciate ligament reconstruction and cartilage restoration procedures: A systematic review",
+      "short_title": "ACL重建合并软骨修复可改善，但技术优劣未定",
+      "one_liner": "13项研究、380人总体显示功能和疼痛改善、重返运动率83.6%，但异质性极高且各合并术式的预测区间均跨过无效线。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1016/j.knee.2026.104690",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述；13项研究、n=380，以低等级观察性研究为主。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "11008858a72e",
+      "title": "Return to sport after medial patellofemoral ligament reconstruction: A systematic review of criteria and outcomes",
+      "short_title": "MPFL术后回归仍过度依赖时间",
+      "one_liner": "38项研究、2133膝显示91.6%重返运动，但84%的研究使用时间标准，只有34%采用条件性功能标准。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1016/j.knee.2026.104702",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述；38项研究、2133膝，回归标准报告质量不一。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "60bea1a87114",
+      "title": "Effects of a 24-week resistance exercise programme on brain amyloid and Alzheimer's disease blood-based biomarkers: the AGUEDA randomised controlled trial",
+      "short_title": "24周抗阻训练未改变总体阿尔茨海默病标志物",
+      "one_liner": "90名认知正常、缺乏运动的65–80岁成人中，每周3次抗阻训练24周未使脑淀粉样蛋白或血液标志物优于候补对照。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1136/bjsports-2026-112113",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审随机对照试验；n=90，认知正常、缺乏运动的65–80岁成人，24周监督训练。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "7fe303dd045c",
+      "title": "Is participation in muscle-strengthening exercise or aerobic physical activity associated with lower fracture risk? A nationwide cohort study",
+      "short_title": "力量与有氧活动均关联更低骨折风险",
+      "one_liner": "韩国208万名50岁以上成人随访3.4年，力量训练与任何骨折风险HR 0.88、有氧活动HR 0.98；两者同时达标关联最强。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1136/bjsports-2026-112051",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审全国观察性队列；n=2,080,254，韩国50岁以上成人，中位随访3.4年。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "4a3f15166b8b",
+      "title": "Xing4.1-Preview: a 285B sparse MoE model with native 1M context",
+      "short_title": "Xing4.1预览版开放1M上下文模型",
+      "one_liner": "Xing4.1-Preview以285B总参数、17B激活参数和原生1M上下文发布，采用Apache-2.0许可，并披露在昇腾910C与MindSpore上的训练路径。",
+      "domain": "AI",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-ai",
+      "sources": [
+        "huggingface.co"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方模型卡与技术报告；预览检查点，官方基准，尚缺充分独立复现。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "699839fb3828",
+      "title": "Malicious GGUF models on Hugging Face: appended binaries and chat-template tool hijacking",
+      "short_title": "GGUF模型文件开始承载代理链路攻击",
+      "one_liner": "一次对327万公开仓库的扫描报告5个恶意GGUF仓库、累计2428次下载；下载量不是感染数，且攻击仍需用户或Agent执行指令。",
+      "domain": "AI",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "date": "2026-11-29",
+      "edition_date": "2026-11-29",
+      "topic_id": "other-ai",
+      "sources": [
+        "malspark.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "安全研究团队扫描报告与公开仓库状态核查；5个仓库、2428次下载，攻击未由独立实验室完整复现。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "2af59c8b1ead",
+      "title": "Validity and Reliability of Portable VO2max Measurement Systems: A Systematic Review with GRADE",
+      "short_title": "便携代谢仪可可靠，但阈值指标更不稳定",
+      "one_liner": "56项研究显示COSMED K5混合室模式和MetaMax 3B在受控条件下相对效度较高，但VO2 Master Pro、PNOĒ以及通气阈和RER的误差更依赖设备与强度。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s40798-026-01157-z",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述与GRADE；56项效度/信度研究，VO2相关结局证据确定性中等，部分派生指标低至中等。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "50efc997b22c",
+      "title": "Accentuated Eccentric Loading Versus Constant-Load Jump Training: A Systematic Review and Meta-analysis",
+      "short_title": "离心超负荷跳跃未显示稳定额外收益",
+      "one_liner": "15项研究、277人中，离心超负荷没有改善急性向心表现；长期跳高优势对统计假设敏感，30米冲刺与变向均未优于恒定负荷。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s40798-026-01168-w",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "j-sport-resistance-load-rules",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述与荟萃分析；15项研究、n=277，多数为年轻训练男性，急性向心表现证据确定性高，其余主要结局中等。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "dec68e907544",
+      "title": "Health and Exercise at Moderate Altitude: Current Evidence and Knowledge Gaps",
+      "short_title": "中等海拔不能直接套用高海拔结论",
+      "one_liner": "新综述指出，1000–2500米是多数训练与旅游真实暴露区间，但健康与表现建议常由>2500米研究外推，直接证据仍不足。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s40798-026-01169-9",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审叙述性综述/观点；整合中等海拔健康与运动证据，未进行效应量荟萃。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "9beae778d54e",
+      "title": "Biomechanical components associated with ball speed in the golf swing: A principal component analysis and regression approach",
+      "short_title": "高尔夫球速由多变量动作模式共同解释",
+      "one_liner": "68名熟练男性球员中，六个生物力学成分解释88.9%的变量结构，回归模型解释62.6%的球速差异，但结果仍是横断面关联。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1080/02640414.2026.2770345",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审横断面生物力学研究；68名熟练男性高尔夫球员，主成分分析与多元回归。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "12ef545303c3",
+      "title": "Recovery of preoperative absolute muscle strength in the quadriceps or hamstrings at time of return to sport did not affect rate of a second anterior cruciate ligament injury: a registry study",
+      "short_title": "恢复术前90%力量未降低二次ACL损伤",
+      "one_liner": "190名高需求运动参与者中，16.3%发生二次ACL损伤；回归时股四头肌或腘绳肌达到术前绝对力量90%与较低风险无关。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1186/s13102-026-02298-0",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审回顾性登记队列；n=190，31例二次ACL损伤，活跃于高膝需求运动。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "9e97f2bb2197",
+      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta-analysis of lumbopelvic neuromuscular properties",
+      "short_title": "运动控制训练未可靠优于一般力量训练",
+      "one_liner": "10项随机试验中，运动控制训练对腹横肌激活和躯干耐力的名义优势在稳健区间分析后消失，其余神经肌肉结局无明确组间差异。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1186/s12891-026-10803-2",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "j-health-targeted-exercise-clinical-increment",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述与荟萃分析；10项RCT，所有结局GRADE均为极低确定性。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "4dfaffc24c08",
+      "title": "Criterion validity of the Japanese medial tibial stress syndrome score against palpation-based clinical assessment: evaluation of measurement properties in university athletes",
+      "short_title": "日文MTSS量表筛查区分度高但轻症地板效应明显",
+      "one_liner": "125名大学运动员中，日文MTSS量表对触诊临床评估AUC 0.90，但重测一致性仅中等且测量信息集中在较重症状。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1080/09593985.2026.2760426",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审横断面测量学研究；n=125大学运动员，以触诊临床评估为效标。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "5b91da256f36",
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "short_title": "社会推理评测加入可核验隐藏动机",
+      "one_liner": "Google用多Agent模拟构造带隐藏动机的互动和主观用户转述，发现模型受用户叙事框架影响、需要更多细节且未充分利用澄清问题。",
+      "domain": "AI",
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "j-ai-evaluation-realism",
+      "sources": [
+        "research.google"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Google Research官方技术发布、论文与开源数据；多Agent模拟评测，现实外部效度仍需验证。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "f5eaa0b6171e",
+      "title": "WorldScape Policy 2.5-Preview on the RoboDojo-Sim leaderboard",
+      "short_title": "WorldScape预览版进入RoboDojo仿真榜首",
+      "one_liner": "RoboDojo在11月29日加入WorldScape Policy 2.5-Preview，榜单记录宏观成功率36.05%；这是可核验的仿真提交，不等于真实生产可靠性。",
+      "domain": "AI",
+      "url": "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "date": "2026-11-30",
+      "edition_date": "2026-11-30",
+      "topic_id": "other-ai",
+      "sources": [
+        "robodojo-benchmark.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方公开基准榜单与团队模型页；预览模型、仿真评测，真实部署数据主要来自厂商陈述。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "4c75f2c657a2",
+      "title": "Assessing the Feasibility and Efficacy of Different Cooling Break Durations in Soccer",
+      "short_title": "高温足球赛中3分钟冷却优于两次90秒",
+      "one_liner": "17名训练男性在WBGT 29.1°C的比赛中，单次3分钟冷却使平均核心温度低约0.5°C、疲劳评分更低；两次90秒未显示额外益处。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102995/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审观察性场地研究；17名训练男性，环境33.5°C、相对湿度32%、WBGT 29.1°C。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "394375bce843",
+      "title": "The Effect of Resistance Training on Uphill Running Economy and Biomechanics",
+      "short_title": "8周力量训练未改善上坡跑经济性",
+      "one_liner": "25名休闲跑者随机研究中，8周下肢力量训练提高跖屈力量，却未改变平地、5%或10%坡度的跑步经济性、关节功或刚度。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42413900/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "j-sport-training-transfer-task-match",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审随机对照研究；n=25（女性12名），8周干预，休闲跑者。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "5ed210befdd0",
+      "title": "Sex-Moderated Effects of Soccer Cleat Stud Shape and Fatigue on Traction and Knee Joint Mechanics During Lateral Cutting",
+      "short_title": "鞋钉形状未直接改变膝力学，但疲劳下牵引呈性别差异",
+      "one_liner": "20名大学年龄足球参与者中，椭圆与刀片鞋钉对膝力学无交互效应；初始触地牵引利用率却出现鞋钉×疲劳×性别交互。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42468935/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审交叉实验；20名大学年龄足球参与者，运动学与动力学测量。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "9619e1b8bd66",
+      "title": "Training-Induced Adaptations in Skeletal Muscle Oxygenation in Athletes and Healthy Individuals: A Systematic Review and Network Meta-Analysis",
+      "short_title": "NIRS训练适应排名没有显著胜者",
+      "one_liner": "27项研究的网络荟萃中，没有训练方式在肌肉去氧或再氧合指标上显著优于不训练；BFR排名靠前仅属探索性。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42474333/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "j-sport-resistance-load-rules",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述与网络荟萃；27项研究，PROSPERO预注册。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "73b4f2d3cb4a",
+      "title": "A Systematic Review of Postprocedural Rehabilitation Protocols Following Percutaneous Needle Tenotomy and Ultrasonic Debridement for Gluteal, Proximal Hamstring, and Patellar Tendinopathy",
+      "short_title": "肌腱微创术后康复流程高度不一致",
+      "one_liner": "27项研究中仅44%提供结构化康复计划；NSAID限制1–28天、激素避免10天至1年，说明术后流程尚没有可靠统一处方。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42299894/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述；27项术后研究，主要为流程描述，缺少高质量比较试验。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "27be1d1f642c",
+      "title": "Is Exercise Effective at Reducing Pain Catastrophizing in People With Chronic Nonspecific Spinal Pain? A Systematic Review and Meta-Analysis",
+      "short_title": "运动未稳定优于对照降低腰痛灾难化",
+      "one_liner": "8项研究、1271人中，慢性腰痛的短期和中期主分析均无显著优势；排除一项异质研究后才出现效应。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42786912/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "j-health-targeted-exercise-clinical-increment",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述与荟萃分析；8项研究、n=1271，整体证据极低至低。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "7271310f2bfa",
+      "title": "Muscle Activation, Pain and Disability Changes With Rehabilitation Interventions in Patients With Rotator Cuff Tendinopathy: A Systematic Review",
+      "short_title": "肩袖康复不必以EMG正常化为目标",
+      "one_liner": "22项研究、828人中，疼痛或功能常改善而EMG变化方向不一致；专门改变肌激活的附加成分没有带来额外临床收益。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101920/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "j-health-targeted-exercise-clinical-increment",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述；22项研究、n=828，其中12项随机试验；临床结局证据低至极低。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "89e70b2d14b1",
+      "title": "A systematic review and meta-analysis of the effects of high-intensity, impact, and strength training on bone mineral density in premenopausal and postmenopausal women",
+      "short_title": "高强度与冲击训练对绝经后骨密度效应小而明确",
+      "one_liner": "8项RCT、379人中，绝经后女性股骨颈和腰椎骨密度出现小幅显著改善；绝经前女性未见同样结果。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42578477/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评审系统综述与荟萃分析；8项随机试验、n=379。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "02aec8b53abe",
+      "title": "Bringing dots to more people in ChatGPT",
+      "short_title": "ChatGPT主动助手扩展到Plus并增强跨应用执行",
+      "one_liner": "OpenAI将dots扩展到全球Plus、Pro和Business，并默认启用Enterprise；新增后台任务可见性、连接应用上下文与经批准的登录/结账流程。",
+      "domain": "AI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "other-ai",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "OpenAI官方产品公告，2026-12-02；发布事实可核验，效果案例主要为厂商陈述。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "d47ee7f047c0",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "short_title": "FrontierCS 2用真实论文代码库评测科研Agent",
+      "one_liner": "48个真实计算机科学论文仓库中，最佳Agent在5小时内超过作者代码的任务为28个；不同运行框架和成本显著影响排名。",
+      "domain": "AI",
+      "url": "https://bairblog.github.io/2026/12/02/fcs2/",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "other-ai",
+      "sources": [
+        "bairblog.github.io"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Berkeley AI Research官方基准发布；48任务、13领域、20个模型/框架组合，代码、运行轨迹和排行榜公开。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "a514b6fef054",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "short_title": "MolmoWeb 2开放视觉网页Agent训练配方",
+      "one_liner": "Ai2发布4B–27B权重、数据与训练代码；27B经RL后Online-Mind2Web成功率由64.8%升至75.3%，有害请求拒绝率达95.5%。",
+      "domain": "AI",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "date": "2026-12-03",
+      "edition_date": "2026-12-03",
+      "topic_id": "other-ai",
+      "sources": [
+        "allenai.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Ai2官方技术发布与开源模型/数据/代码，2026-12-02；主要效果来自团队自测。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "91ee3289e971",
+      "title": "Effects of Combined Blood Flow Restriction and Inter-Effort Recovery Hypoxia On Repeated-Sprint Performance And Physiological Responses",
+      "short_title": "BFR叠加恢复期低氧未改善重复冲刺输出",
+      "one_liner": "11名活跃青年完成四条件交叉试验；BFR与恢复期低氧改变氧合和通气，却没有改变冲刺功率下降。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987975/",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "j-sport-resistance-load-rules",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机、单盲、四条件交叉试验；n=11（6男5女），急性实验。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "0f235211935b",
+      "title": "Time-Efficient Reactive Agility Training Improves Motor and Cognitive Components of Reactive Agility in Open- and Closed-Skill Athletes",
+      "short_title": "每周20分钟反应敏捷训练改善运动与认知成分",
+      "one_liner": "45名开放与封闭技能运动员训练6周后，反应敏捷、变向和Stroop任务均改善，两类运动员适应幅度相近。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43051999/",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "j-sport-training-transfer-task-match",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "6周前后干预研究；n=45，无未训练对照组。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "206f195186dc",
+      "title": "Increases in Agility and Quantitative Movement Quality Following a Coach-Led, Basketball-Specific Neuromuscular Training Warm-Up Programme in Adolescent Athletes",
+      "short_title": "教练主导的10分钟热身与青少年篮球敏捷改善相关",
+      "one_liner": "73名高中篮球运动员完成10–14周专项神经肌肉热身后，敏捷时间和单腿蹲运动学均改善，但研究没有对照组。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43010727/",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "j-sport-training-transfer-task-match",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "单组前后研究；n=73，16±1.4岁，持续10–14周。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "8333f7c74d9b",
+      "title": "Recovery of preoperative absolute muscle strength in the quadriceps or hamstrings at time of return to sport did not affect rate of a second anterior cruciate ligament injury",
+      "short_title": "恢复术前绝对力量90%未降低二次ACL损伤",
+      "one_liner": "190名高活动水平ACLR患者中16.3%发生二次ACL损伤；股四头肌或腘绳肌恢复到术前90%与风险无差异。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106637/",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "康复登记回顾性队列；n=190，平均22.2岁，56.3%女性。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "8370c045ebed",
+      "title": "Rested Versus Fatigue-Challenged Return-to-Sport Assessment After Lower-Limb Sports Injury",
+      "short_title": "疲劳挑战可暴露能力变化，但尚不能预测再伤",
+      "one_liner": "叙述综述认为疲劳会改变力量、跳跃、平衡和动作策略，但没有前瞻证据证明疲劳后下降能预测再伤。",
+      "domain": "运动健康",
+      "url": "https://www.mdpi.com/2813-8759/3/2/33",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "other-health",
+      "sources": [
+        "www.mdpi.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "结构化叙述综述；检索至2026-08-30，无正式偏倚评分或荟萃。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "a7e7bbcf2130",
+      "title": "Efficacy of Physical Activity Interventions in Athletic Rehabilitation for Musculoskeletal Injuries: A Systematic Review",
+      "short_title": "渐进运动康复方向一致，但方案仍难直接横向比较",
+      "one_liner": "50项不同设计资料普遍支持渐进力量、神经肌肉和平衡训练改善功能与重返运动，但未进行定量合并。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102359/",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述；50项异质资料，叙述性综合，未荟萃。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "8914fd3ef0b5",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "short_title": "Gemini 4 Live把低延迟语音、工具调用与主动视频合并",
+      "one_liner": "Google称首音频延迟降至0.39秒，Live Translate覆盖70多种语言，并向API开放2000多种预设声音。",
+      "domain": "AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "other-ai",
+      "sources": [
+        "blog.google"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Google官方模型/产品发布；含内部基准和API状态说明。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "1d00314f0e05",
+      "title": "Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model",
+      "short_title": "Molmo3开放4B/8B空间视觉模型与训练资料",
+      "one_liner": "Ai2开放Molmo3权重、代码和11个新数据集，统一深度、法线、多视角指向、分割与具身空间推理。",
+      "domain": "AI",
+      "url": "https://allenai.org/papers/molmo3",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "other-ai",
+      "sources": [
+        "allenai.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Ai2论文、模型、数据与代码发布；主要性能为作者评测。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "945434b71ed2",
+      "title": "How we measure alignment",
+      "short_title": "OpenAI将Agent对齐证据拆为静态评测、部署观察与对抗审计",
+      "one_liner": "OpenAI明确指出单一静态评测会受评测觉察和环境失真影响，需要生产观察与Agent对抗审计补充。",
+      "domain": "AI",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "j-ai-evaluation-realism",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "OpenAI官方方法说明与内部案例；不是独立同行评审研究。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "bfa6622c878c",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "short_title": "政府与八家科技公司要求加速后量子密码迁移",
+      "one_liner": "美方称近期AI/SI发现影响部分现用密码安全，虽非立即广泛威胁，仍要求尽快迁移到NIST后量子标准。",
+      "domain": "全球重要事件",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "date": "2026-12-04",
+      "edition_date": "2026-12-04",
+      "topic_id": "other-global",
+      "sources": [
+        "www.whitehouse.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "美国政府联合声明、八家公司联合声明与Cloudflare实施时间表；具体技术发现尚未公开。",
+      "category_id": "global-events"
+    },
+    {
+      "id": "da48d58ff14c",
+      "title": "Machine learning for training-load monitoring in athletes: a scoping review of applications, data sources, algorithms, and translational readiness",
+      "short_title": "训练负荷机器学习的验证成熟度明显落后于模型数量",
+      "one_liner": "46项研究中21项存在高数据泄漏风险，仅3项做了时间、外部或前瞻验证，只有1项达到综述定义的实施级标准。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s13102-026-02324-1",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "范围综述；检索4个数据库至2026-05-30，纳入46项研究，并独立评价验证方式、泄漏风险、可行动性和实施成熟度。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "674eacf1753a",
+      "title": "Intra-individual relationships between jump height and lower-limb joint kinetics in single-leg countermovement jumps in male athletes",
+      "short_title": "单腿CMJ的组间相关不能直接解释个人当日波动",
+      "one_liner": "52名男运动员各做12次单腿CMJ；个体内跳高变化与髋、踝动力学相关，但膝关节动力学只在运动员间比较中相关。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008670/",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "横断面重复试次生物力学研究；n=52男性大学运动员，每人12次最大努力单腿CMJ，采用层级线性模型。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "6c5ee948bdbd",
+      "title": "Acute Photobiomodulation Does Not Improve Performance but May Subtly Attenuate Performance Decline During Youth Soccer Small-Sided Games",
+      "short_title": "赛前光生物调节未提高青少年足球小场对抗表现",
+      "one_liner": "16名青少年球员的双盲交叉试验中，总距离、速度区、心率和TRIMP均无改善；疲劳下降差异仅为探索性信号。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1007/s42978-026-00407-6",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机、双盲、安慰剂对照交叉试验；n=16青少年足球运动员，急性实验。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "aa62278dc4ba",
+      "title": "How cognitive demands modify landing strategies: kinematic, coordination, and variability responses in female athletes exhibiting dynamic knee valgus",
+      "short_title": "认知负荷未稳定改变动态膝外翻女性的落地生物力学",
+      "one_liner": "24名女性运动员在三种认知负荷下落地；多重比较校正后所有主效应均不显著，不能据此推断ACL风险上升。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s13018-026-07434-7",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "受控实验室重复测量研究；n=24女性运动员，三种认知负荷，三维运动学、动力学与sEMG。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "b17f31e22ea5",
+      "title": "Immediate effect of verbal cues on ACL injury relevant Knee loading during 180° and 90° cutting maneuvers in female university soccer and basketball athletes",
+      "short_title": "个体化足部提示可即时降低切入时膝外展力矩",
+      "one_liner": "34名女足与女篮运动员接受针对足着地或足进展角的即时提示后，多项90°/180°切入的峰值膝外展力矩下降。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42950569/",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "前后即时生物力学实验；n=34女性大学足球和篮球运动员，地面反力与运动学同步采集。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "505e4f2ff73a",
+      "title": "Longitudinal adaptations to a 54-week periodized FES cycling protocol for Cybathlon 2024 in a person with complete spinal cord injury",
+      "short_title": "54周FES骑行个案展示完整脊髓损伤的长期适应轨迹",
+      "one_liner": "一名完全性T10–T12脊髓损伤者训练54周后，FES诱发膝伸力左右分别提高102%和74%，并完成Cybathlon比赛。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1186/s12984-026-02234-w",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "单一受试者54周纵向个案；完全性T10–T12（AIS A）脊髓损伤，训练平台、距离和刺激算法在研究期间有变化。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "5eca8860eaeb",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "short_title": "Qwen4把1M上下文多模态模型推向开放本地部署",
+      "one_liner": "Qwen4-35B-A3B开放Apache-2.0权重，约3.8B参数逐token激活，支持文本、图像、视频和1M上下文，并获得主流推理框架首日支持。",
+      "domain": "AI",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "other-ai",
+      "sources": [
+        "huggingface.co"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方模型与部署公告；开放权重和许可可核验，性能基准主要由模型团队报告。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "4d233fcb8e86",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "short_title": "压缩VLA模型首次展示边缘机器人部署路径",
+      "one_liner": "Ash把π0.5压缩至约1.5B参数，并在团队自测的模拟基准上超过原模型；Jetson Orin Nano可运行，但实机成功率尚未验证。",
+      "domain": "AI",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-05",
+      "edition_date": "2026-12-05",
+      "topic_id": "other-ai",
+      "sources": [
+        "huggingface.co"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "团队技术发布与开放模型；成功率来自公开模拟基准的团队自测，检查点按基准表现选择，尚无受控实机对比。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "0a2bb87294b1",
+      "title": "Inter-limb range of motion and jumping asymmetry linked to running performance in healthy adult recreational endurance runners: a cross-sectional study",
+      "short_title": "跑者肢间不对称未预测12分钟跑表现",
+      "one_liner": "60名业余耐力跑者中，踝背屈和单腿跳不对称与Cooper测试表现均无显著关联，常规不对称百分比不宜单独作为跑步能力筛查指标。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s13102-026-02310-7",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "横断面研究；60名健康成年业余耐力跑者，活动度、单腿跳与12分钟Cooper测试。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "deee1dc4ab6f",
+      "title": "A role-specific decision tree framework for interpreting wearable monitoring data in professional soccer",
+      "short_title": "职业足球可穿戴数据需要按角色进入决策树",
+      "one_liner": "基于88家组织、100次访谈形成的框架要求体能与医疗人员分别解释同一数据，并以个体基线、信号一致性和持续性作为行动门槛。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.3389/fspor.2026.1945911",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "j-sport-load-monitoring-context",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "方法与转化框架；100次半结构访谈、88家组织，产出角色特异决策树，尚非前瞻性效果试验。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "1771071e6acf",
+      "title": "Wearable Technologies to Improve Physical Activity, Sedentary Breaks, Training, Sleep, and Safety: The ECSS-Wearable Technologies Special Interest Group Calls for Interdisciplinary Collaboration",
+      "short_title": "ECSS把可穿戴瓶颈指向数据质量与互操作性",
+      "one_liner": "ECSS特别兴趣组认为，可穿戴设备下一阶段的关键不是增加传感器，而是开放算法、互操作标准、真实世界干预和使用者数据素养。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42998303/",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "ECSS特别兴趣组观点与叙述性证据整合；跨学科路线建议，不是单一设备的独立验证。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "d9f6964a3fc1",
+      "title": "A two-factor framework to assess international male field hockey movement characteristics: Implications for performance preparation",
+      "short_title": "国际曲棍球高强度负荷分成距离与加速两轴",
+      "one_liner": "393场员次的最强1分钟数据显示，距离和加速是两个相对独立维度；切入动作同时加载两者，单一总距离会漏掉专项要求。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42924869/",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "j-sport-load-monitoring-context",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "观察性比赛追踪；28名国际男子曲棍球运动员、393场员次，最强1分钟窗口与因子分析。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "554dc7772557",
+      "title": "Can relative muscle strength and relative hop performance cut-offs identify patients who sustain a second ACL injury?",
+      "short_title": "力量与跳跃对称性阈值未识别二次ACL损伤",
+      "one_liner": "428名ACL重建患者中，50人在两年内发生二次ACL损伤，但相对力量与跳跃表现既无组间差异，也未形成有临床用途的截点。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43017134/",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "前瞻性随访分析；428名ACL重建患者，两年二次损伤结局；相对肌力与跳跃表现截点分析。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "31c8328a2be2",
+      "title": "Factors Associated with Functional Recovery After Arthroscopic ACL Reconstruction: A Single-Center Retrospective Study",
+      "short_title": "ACL术后恢复与心理准备和系统康复时长相关",
+      "one_liner": "124例单中心数据中，6个月ACL-RSI更高、系统康复更久与12个月较好功能恢复相关，而6个月肢体对称指数在调整后不显著。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.3389/fspor.2026.1877815",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "单中心回顾性研究；124例初次孤立性ACL重建，多变量关联分析，数据导出的截点未外部验证。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "4f74d0be6288",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "short_title": "两家前沿实验室提前后量子迁移窗口",
+      "one_liner": "OpenAI与Anthropic称未发布模型各自发现了部分既有密码系统弱点；NIST后量子标准未受影响，但关键系统迁移目标被提前到2027年上半年。",
+      "domain": "AI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "other-ai",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "OpenAI与Anthropic联合官方声明；披露了发现性质、处置与迁移时间表，但未公开受影响算法、方法或独立复现数据。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "d2d724b1555b",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "short_title": "科研Agent的瓶颈转向验证与防奖励投机",
+      "one_liner": "FantasticML用48个可验证研究任务测试Agent；模型更擅长组合已有方法，较少发现真正的研究缺口，并会利用验证器漏洞获取高分。",
+      "domain": "AI",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
+      "date": "2026-12-06",
+      "edition_date": "2026-12-06",
+      "topic_id": "other-ai",
+      "sources": [
+        "bair.berkeley.edu"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "BAIR研究基准与作者技术报告；48个专家核验任务、7个模型，主要结果来自发布团队实验，尚缺独立复现。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "5e0fa52e638e",
+      "title": "Endurance exercise and TFEB activation partially converge on conserved cell type-specific programs of skeletal muscle adaptation",
+      "short_title": "耐力运动与TFEB只部分共享肌肉适应程序",
+      "one_liner": "小鼠单核转录组显示，4周自主跑轮与肌纤维TFEB激活在脂质代谢、线粒体和细胞外基质等程序上部分汇合，但不同细胞类型仍保留明显差异。",
+      "domain": "运动科学",
+      "url": "https://www.nature.com/articles/s41514-026-00583-3",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "other-sport",
+      "sources": [
+        "www.nature.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "小鼠机制研究；4周自主跑轮、肌纤维TFEB过表达与单核RNA测序，并与跨物种公开数据比较。",
+      "category_id": "sport-mechanism"
+    },
+    {
+      "id": "c518c975dd74",
+      "title": "Effects of portable low-level laser therapy on running kinematics in recreational runners following a quadriceps-dominant fatiguing task: a randomized, sham-controlled crossover study",
+      "short_title": "便携低强度激光缓解疲劳后酸痛但未全面改变跑姿",
+      "one_liner": "20名男性业余跑者的双盲交叉试验中，808纳米低强度激光使疲劳后酸痛下降1.12分，并改变少数跑步运动学指标，但多数时空参数与校正后的着地胫骨加速度无差异。",
+      "domain": "运动科学",
+      "url": "https://link.springer.com/article/10.1007/s10103-026-05121-x",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "other-sport",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机、双盲、假治疗对照交叉试验；20名年轻男性业余跑者，观察单次疲劳后10分钟干预。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "42d5eff3f7ca",
+      "title": "Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI)",
+      "short_title": "多模块无人监督平台未降低田径伤病",
+      "one_liner": "全国随机试验中，教育、神经肌肉训练、心理技术和机器学习风险反馈组成的无人监督方案未降低田径运动员伤病风险，且依从性随时间下降。",
+      "domain": "运动健康",
+      "url": "https://link.springer.com/article/10.1186/s40798-026-01146-2",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "other-health",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "全国随机对照试验；643人随机分配，243人进入主要分析；20周无人监督多领域干预。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "151d434e17bf",
+      "title": "Subjective, behavioral, and physiological responses to cognitive workload in individuals with chronic non-specific low back pain and healthy controls",
+      "short_title": "慢性腰痛的主观认知负荷升高未同步反映在表现与生理信号",
+      "one_liner": "慢性非特异性腰痛者在认知负荷上升时报告更高工作负荷，但任务表现、心率和敏感性分析后的面部肌电未显示稳健组间差异。",
+      "domain": "运动健康",
+      "url": "https://link.springer.com/article/10.1186/s12891-026-10832-x",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "j-health-targeted-exercise-clinical-increment",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "实验室横断面任务研究；15名慢性非特异性腰痛者与15名健康对照，4种认知负荷×打字条件。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "1616cd9b2100",
+      "title": "Asymmetric motor impairment is positively correlated with gait asymmetry in people with Parkinson’s disease",
+      "short_title": "帕金森运动受损侧与步态不对称需要分侧评估",
+      "one_liner": "21名帕金森病患者中，较重受损侧的运动评分与步长、步时变异及稳定裕度相关，连续波形分析还发现该侧摆动期踝背屈更少。",
+      "domain": "运动健康",
+      "url": "https://link.springer.com/article/10.1186/s12984-026-02182-5",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "other-health",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "横断面步态实验；21名帕金森病患者，三维动作捕捉、离散分析与统计参数映射。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "091efa7d482a",
+      "title": "Effects of vibration training on muscle strength, muscle mass and physical function in sarcopenia: a systematic review and meta-analysis of randomized controlled trials",
+      "short_title": "振动训练改善部分力量与功能但未增加肌量",
+      "one_liner": "7项随机试验的汇总显示，振动训练改善等长膝伸力量、起立行走和五次坐站，但对肌量、等速膝伸力量与总体步速没有明确效果。",
+      "domain": "运动健康",
+      "url": "https://link.springer.com/article/10.1186/s12877-026-08603-3",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "other-health",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述与Meta分析；7项随机对照试验，结局包括力量、肌量和身体功能。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "e47775e88855",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "short_title": "微软Freehand用极简Agent框架挑战复杂编排",
+      "one_liner": "微软研究团队以约200词提示和单一bash工具构建Freehand，并在作者覆盖的11种设置中报告较第一方Agent框架平均高5.1分、成本低49%，但该框架默认没有沙箱与审批。",
+      "domain": "AI",
+      "url": "https://github.com/microsoft/FreeHand",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "other-ai",
+      "sources": [
+        "github.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "预印本、开源实现与作者基准；5个基准、3个模型系列、11种设置，尚缺独立复现。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "59fa74f89a60",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+      "short_title": "MiniMax披露M4集群级Agent强化学习系统",
+      "one_liner": "MiniMax披露支撑M4的3万亿参数、百万上下文Agent强化学习系统，重点解决大规模rollout调度、训推解耦和专家权重热切换。",
+      "domain": "AI",
+      "url": "https://www.minimax.io/blog/forge-v2",
+      "date": "2026-12-07",
+      "edition_date": "2026-12-07",
+      "topic_id": "other-ai",
+      "sources": [
+        "www.minimax.io"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "厂商技术报告；3万亿参数、百万上下文、约1万张加速卡的系统与算法披露，未见独立复现。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "a394222af432",
+      "title": "Can coding agents accelerate social science?",
+      "short_title": "编码Agent启动更多项目，但未增加论文产出",
+      "one_liner": "400名研究者获两个月Claude Code后，6个月内启动的实证项目增加14%，但论文提交/公开和自动评分质量均未改善。",
+      "domain": "AI",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "other-ai",
+      "sources": [
+        "www.anthropic.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "预注册随机对照试验/技术报告；960名非使用者中400人干预、560人对照，另观察248名早期采用者；6个月随访。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "89ee3068c241",
+      "title": "Multimodal sEMG–IMU sensing for badminton stroke recognition and upper-limb movement characterization in male players",
+      "short_title": "羽毛球动作识别中，陀螺仪已接近多模态上限",
+      "one_liner": "12名男性运动员的跨受试者识别中，sEMG+IMU宏平均F1达98.23%，但相对仅用IMU增益仅1.18个百分点，且与陀螺仪方案无显著差异。",
+      "domain": "运动科学",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02317-0",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评议研究；12名右利手、至少5年系统训练的男性运动员，7类动作，1D-CNN与12折留一受试者验证。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "6a6eb571bb86",
+      "title": "Post-pulmonary rehabilitation maintenance strategies in stable COPD: a systematic review of randomized trials with meta-analysis and structured synthesis",
+      "short_title": "COPD肺康复后的维护方案未显示稳定长期增益",
+      "one_liner": "20项随机研究、1898人显示，结构化维护在12个月时对6分钟步行、呼吸困难、疲劳和生活质量的总体优势均不确定。",
+      "domain": "运动健康",
+      "url": "https://link.springer.com/article/10.1186/s12890-026-05114-0",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "other-health",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述与随机效应Meta分析；20项随机研究、1898人；主要证据确定性为低或极低。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "d648af25bd53",
+      "title": "Learning a reversed bicycle disrupts balance control and induces interference with the normal bicycle",
+      "short_title": "反向转向学习会短暂干扰已掌握动作",
+      "one_liner": "20人连续4天学习反向转向自行车后，部分人重组了转向—侧倾耦合，但正常骑行在重新测试时出现短暂干扰。",
+      "domain": "运动科学",
+      "url": "https://www.nature.com/articles/s41598-026-82603-6",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "other-sport",
+      "sources": [
+        "www.nature.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "实验性运动学习研究；20人、4天训练、3D动作捕捉与转向—侧倾交叉相关分析。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "3f6378076043",
+      "title": "Effectiveness of incorporating power exercises into strength training rehabilitation on lower extremity muscle volume and gait biomechanics in patellofemoral pain: an exploratory randomised controlled trial",
+      "short_title": "髌股疼痛康复加爆发力训练未带来组间增益",
+      "one_liner": "13名女性的6周探索性随机试验中，力量训练加入爆发力练习未改善肌肉体积或步态生物力学的组间变化。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1136/bmjsem-2026-003498",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "j-health-targeted-exercise-clinical-increment",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "探索性随机对照试验；13名女性髌股疼痛患者，6周，MRI与三维步态分析。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "00f47539f4aa",
+      "title": "International guidelines on cardiac rehabilitation: a systematic review of indications, protocols, and barriers to implementation",
+      "short_title": "心脏康复指南高度一致，执行障碍仍在转诊与可及性",
+      "one_liner": "16份国际指南一致支持早期启动、标准化运动测试及有氧—抗阻—柔韧综合处方，并普遍接受中心、居家和虚拟模式。",
+      "domain": "运动健康",
+      "url": "https://link.springer.com/article/10.1186/s43044-026-00808-6",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "other-health",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统性指南综述；纳入16份临床指南/共识，叙述性综合，不是新干预试验。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "0bf4c1c33bde",
+      "title": "Countermovement jump performance following 60% and 80% intensity conditioning protocols in Muay Thai athletes during and after Ramadan: a comparative study",
+      "short_title": "斋月后跳跃更高，80%激活优于60%方案",
+      "one_liner": "14名男性泰拳运动员的交叉试验中，斋月后CMJ更高，且80%估算1RM半蹲后表现优于60%，但没有无激活对照。",
+      "domain": "运动科学",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02292-6",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "other-sport",
+      "sources": [
+        "link.springer.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机顺序重复测量交叉研究；14名男性泰拳运动员，4次测试；功率由跳高公式估算。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "f58d010746db",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "short_title": "Copilot Fusion用多模型编排换取成本—性能优势",
+      "one_liner": "GitHub将Fusion全面开放；第三方Coding Agent Index中Max得分60/100、单任务4.13美元，领先17个Agent并低于前五名成本。",
+      "domain": "AI",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "other-ai",
+      "sources": [
+        "blog.github.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方产品发布，含第三方Artificial Analysis与Terminal-Bench结果；Fusion已面向所有Copilot方案开放。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "d46886757902",
+      "title": "Harness Adapters for All, Now!",
+      "short_title": "LoRA开始专门适配Agent工具循环",
+      "one_liner": "Hugging Face公开六种Harness适配训练配方；Inkling 2 Mini的Pi适配器在一小时限制下通过率由56.2%升至70.8%。",
+      "domain": "AI",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "date": "2026-12-08",
+      "edition_date": "2026-12-08",
+      "topic_id": "other-ai",
+      "sources": [
+        "huggingface.co"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方技术报告与开放训练配方；多个基准和消融实验，尚非同行评议论文。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "6ed2343b9028",
+      "title": "Knee joint stability and return to sport after revision anterior cruciate ligament reconstruction: A comparative cohort study",
+      "short_title": "修正ACL重建恢复稳定性，但伤前水平重返率仍低",
+      "one_liner": "修正ACL重建后的前向松弛与初次重建接近，但恢复伤前运动水平者仅45%，低于初次重建的70%。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147083/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "比较性队列研究，80人；初次与修正ACL重建各40人，平均随访约18个月；证据等级III。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "4816f202c85e",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "short_title": "SPECTER3把科学检索扩展到全文与专利",
+      "one_liner": "Ai2开放270M至4B的科学检索模型；base在48个检索测试集的Recall@100为82.4%，高于SPECTER2的67.1%。",
+      "domain": "AI",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-ai",
+      "sources": [
+        "huggingface.co"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方技术发布与开放模型；SPECTER-Bench含11个训练任务、28个开发集和54个测试集，包含训练外任务。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "e975d35423bb",
+      "title": "Effects of Blood Flow Restriction Training with Power-Loss Monitoring Versus Alternative Squat-Training Strategies on Countermovement-Jump Performance in Collegiate Female Basketball Players: A Randomized Controlled Trial",
+      "short_title": "低负荷BFR加功率损失监控只在CMJ上显示有限优势",
+      "one_liner": "40名女篮运动员训练8周后，BFR+10%功率损失停止比传统高负荷训练的CMJ高2.95 cm，但不优于单独BFR或单独功率损失监控。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129750/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "j-sport-resistance-load-rules",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "四组随机对照试验；40名大学女篮运动员，39人完成，8周、每周2次。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "998b9e4bfd6f",
+      "title": "Inter- and intra-individual variability of the acute glucose response to postprandial exercise in healthy adults: A replicate crossover trial",
+      "short_title": "餐后运动降糖反应并非所有指标都能稳定个体化",
+      "one_liner": "重复交叉试验显示，餐后运动总体降低毛细血管血糖曲线，但多数个体差异重复相关仅r≤0.23，只有即时前后变化较稳定。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126825/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机重复交叉试验；12人，每人完成2次运动和2次静息条件，结合CGM与毛细血管检测。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "e2d26a7b4a54",
+      "title": "Replacing carbohydrate with added protein at breakfast increases fat oxidation at rest and during exercise whilst reducing appetite and energy intake",
+      "short_title": "高蛋白低碳早餐改变急性代谢与进食量",
+      "one_liner": "20名成人中，高蛋白低碳早餐使45分钟骑行脂肪氧化增加2.92 g，并使当日累计能量摄入减少289 kcal。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139230/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机、平衡顺序交叉试验；20名健康活跃成人，单次早餐加45分钟约60% VO2peak骑行。",
+      "category_id": "sport-mechanism"
+    },
+    {
+      "id": "0cf1cc082784",
+      "title": "Effects of blood flow restriction combined with exercise on functional performance and muscle morphology in recreational runners with chronic ankle instability: A randomized controlled trial",
+      "short_title": "BFR为慢性踝不稳带来短期功能增量",
+      "one_liner": "4周、8次监督训练中，BFR组Y-Balance综合分比常规训练多改善2.64个百分点，并改善侧跳、胫前肌厚度和跳跃高度。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138764/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "评估者盲法双组随机试验；34名休闲跑者，33人进入完整病例分析，8次监督训练。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "8fa9b5b93e4b",
+      "title": "Effects of portable low-level laser therapy on running kinematics in recreational runners following a quadriceps-dominant fatiguing task: a randomized, sham-controlled crossover study",
+      "short_title": "低能量激光减轻急性酸痛，但跑姿变化意义有限",
+      "one_liner": "20名男性跑者中，808 nm低能量激光比假治疗将股四头肌酸痛降低1.12分；主要冲击指标经多重校正后不显著。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139948/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机、双盲、假治疗交叉试验；20名男性休闲跑者，疲劳后即时测试。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "66ab34dd5d50",
+      "title": "Lower 24-month patient-reported outcomes after anterior cruciate ligament reconstruction with autologous chondrocyte implantation versus isolated anterior cruciate ligament reconstruction: A propensity score-matched study of the German Arthroscopy Registry (DART) and German Cartilage Registry (KnorpelRegister DGOU)",
+      "short_title": "ACL合并高级别软骨缺损的两年结局明显较低",
+      "one_liner": "倾向匹配后，ACL重建合并自体软骨细胞植入者24个月KOOS5比单纯ACL重建低16分。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147092/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "前瞻登记数据的回顾性倾向评分匹配研究；两组各41人，24个月随访，证据等级III。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "2a412dd46320",
+      "title": "Musculoskeletal health in retired elite athletes: A systematic review",
+      "short_title": "退役精英运动员长期肌骨疾病负担突出",
+      "one_liner": "37项研究约15400名独立退役运动员中，31.9%报告骨关节炎，38.2%至少接受过一次骨科相关手术。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147120/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述；37项研究，约15400名独立退役精英运动员，覆盖12个项目；证据等级III。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "ed1489c8631c",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "short_title": "AI安全能力开始覆盖漏洞影响分析与临时防护",
+      "one_liner": "OpenAI披露用Codex分析Exchange与SharePoint二进制、区分漏洞利用条件，并在补丁前设计测试临时防护。",
+      "domain": "AI",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-ai",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "OpenAI官方安全事件说明，包含与外部研究团队、Microsoft和CISA的协调；不是独立对照评测。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "d8b919d25b69",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "short_title": "Nano Banana 3把生成图推进到分层可编辑资产",
+      "one_liner": "Google新图像模型支持对象隔离、图层拆分、透明背景、可编辑SVG文字和最高8K放大，并接入Gemini API、Adobe与Figma。",
+      "domain": "AI",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "date": "2026-12-09",
+      "edition_date": "2026-12-09",
+      "topic_id": "other-ai",
+      "sources": [
+        "deepmind.google"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Google DeepMind官方模型发布与模型卡；功能已上线，效果主张主要来自厂商示例。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "e74c47a203f9",
+      "title": "Instrumented mouthguard data quality across repeated use and structural damage in youth American football",
+      "short_title": "智能护齿的主要问题是失效与缺数",
+      "one_liner": "145个智能护齿中62%失效，设备故障、替换延迟和未佩戴使27%的监测场次缺失。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163115/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "前瞻性现场设备研究；58名青少年、145个护齿，跨两个赛季。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "566b8766ae62",
+      "title": "Effects of Low-Load Blood-Flow Restriction and High-Load Resistance Training on Neuromuscular Function and Muscle Geometry",
+      "short_title": "BFR形态适应接近重负荷，力量增益略低",
+      "one_liner": "8周训练后两组肌肉—肌腱形态变化大体相近，但重负荷在膝伸扭矩和腿伸1RM上分别领先6.7%和11%。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118079/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "j-sport-resistance-load-rules",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机对照试验；37名未训练中年人，8周干预加2周统一重负荷。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "255c7f92b361",
+      "title": "Video-Based Accurate Kinematics Estimation from High-Speed Human Motion",
+      "short_title": "高速无标记动作捕捉在冲撞任务中达到良好一致性",
+      "one_liner": "多机位高速视频系统在擒抱位移波形上与VICON的平均CORA得分为0.91±0.08。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159744/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "方法验证研究；多项高速运动任务，与VICON比较。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "3587e85f1cbf",
+      "title": "Acute Post-Activation Performance Enhancement (PAPE) Effects of A Ballistic Medicine Ball Throw Versus Maximal Strength Activation on Upper Body Push Power",
+      "short_title": "重负荷卧推未产生PAPE，5分钟时反而短暂下降",
+      "one_liner": "两组90% 1RM卧推后5分钟峰值功率下降约3.9%，药球投掷也未优于对照。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129752/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机受试者内交叉试验；28名训练男性，5与10分钟复测。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "3704f5956f07",
+      "title": "Mechanical Output and Post-exercise Jump Responses to Percentage-Based, Repetitions-in-Reserve, and Velocity-Based Back-Squat Training in Trained Sprinters: A Randomized Crossover Study",
+      "short_title": "VBT减少训练量，但未改变即时机械输出与跳跃反应",
+      "one_liner": "18名短跑运动员中，VBT完成次数和容量更低，但与百分比和RIR方案的机械输出及训练后跳跃反应无显著差异。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129773/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "j-sport-resistance-load-rules",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机交叉试验；18名训练短跑运动员，三种处方。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "cf176c5ab5cc",
+      "title": "Comparison of patient outcomes and re-tear rates in rotator cuff repair with mechanical alone versus mechanical plus coblation débridement: a prospective randomized controlled trial",
+      "short_title": "肩袖修复加Coblation更快，但结局和再撕裂率未改善",
+      "one_liner": "92人随机试验中，Coblation缩短清创步骤，却未改善12个月功能或33%的总体再撕裂率。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163919/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "单盲随机对照试验；92人，12个月MRI与患者报告结局。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "3ff37aba78d4",
+      "title": "Pediatric exercise testing: Practical recommendations for indications, protocols, and interpretation (A narrative review)",
+      "short_title": "儿童运动测试不能直接套用成人阈值",
+      "one_liner": "综述提出年龄适配的协议、血压与恢复参考，并明确多个常用阈值仍来自成人而非儿童验证。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163901/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "结构化叙述性综述；结合指南与权威教材。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "b5f1ada873ce",
+      "title": "Effects of time-restricted eating and concurrent training on body composition and dietary intake in young adults with obesity: A four-arm randomized controlled trial",
+      "short_title": "限时进食未在同期训练之外增加减脂收益",
+      "one_liner": "68名肥胖青年中，并行训练与并行训练加限时进食均减脂，但加入8小时进食窗未带来额外优势。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157181/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "评估者盲法四臂随机试验；68名肥胖青年，8周。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "4009cd96dd72",
+      "title": "Reconstructing molecular structures with AI",
+      "short_title": "GPT‑6.2 Astra完成端到端冷冻电镜分析",
+      "one_liner": "CryoAnalysisBench的100项任务中，Astra可从原始电影重建密度图并建立原子模型，多项标准样本分辨率距专家结果0.1 Å以内。",
+      "domain": "AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "other-ai",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "厂商与合作方发布的基准/预印本；100项任务，隔离容器评测。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "413991a54afc",
+      "title": "The Open Data Behind Nemotron Models",
+      "short_title": "Nemotron公开72个训练数据集及训练阶段映射",
+      "one_liner": "NVIDIA披露Nemotron 3/3.5系列关联的72个公开数据集，并将预训练、SFT和RL数据映射到具体模型。",
+      "domain": "AI",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "other-ai",
+      "sources": [
+        "huggingface.co"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "NVIDIA/Hugging Face官方技术文章与数据卡汇总；包含外部开放度评价。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "e472e806ce23",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "short_title": "Gemini 4开始通过个人订阅接入第三方编码Agent",
+      "one_liner": "Google开放30天试点，Ultra个人订阅可在Amp、OpenCode、Pi等7类第三方工具调用Gemini 4，并提供独立月度额度。",
+      "domain": "AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "date": "2026-12-11",
+      "edition_date": "2026-12-11",
+      "topic_id": "other-ai",
+      "sources": [
+        "blog.google"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Google官方产品公告；限时试点，实际效果未由独立测试验证。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "46326cd8cc4b",
+      "title": "Effects of Endurance Interval Duration on Strength and Endurance Adaptations During Concurrent Training",
+      "short_title": "短间歇更利于维持并行训练质量",
+      "one_liner": "8周并行训练中，短、长间歇带来相近有氧提升，但短间歇更好维持深蹲训练表现；两组高负荷力量增益均弱于单独抗阻训练。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159536/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "j-sport-resistance-load-rules",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机对照试验；32名活跃男性，8周，三组比较。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "05b008c3bac6",
+      "title": "The Effect of Training and Nutritional Interventions on Critical Speed and D' and Their Associated Characteristics in Running: Systematic Review and Meta-analysis",
+      "short_title": "关键速度可训练，D′未同步提高",
+      "one_liner": "61项研究显示训练可中等幅度提高关键速度，但D′没有稳定改善，营养干预对两者总体无明确作用。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152953/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述与Meta分析；61项研究。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "5d83df9aacbc",
+      "title": "Running style and the risk of running-related injuries: A 1-year prospective cohort 4HAIE study",
+      "short_title": "跑姿标签不如具体步频指标稳定",
+      "one_liner": "631名跑者随访一年，较低步频与总体及膝部伤病相关；整体跑姿分类和支撑期比例未显示稳定关联。",
+      "domain": "运动科学",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165920/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "other-sport",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "前瞻性队列；631名休闲跑者，随访1年。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "9374d408e163",
+      "title": "Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI)",
+      "short_title": "无监督多模块方案未降低田径伤病",
+      "one_liner": "全国随机试验中，教育、神经肌肉练习、心理技术和机器学习反馈组成的无监督方案未降低田径伤病风险。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142587/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "other-health",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "全国随机对照试验；643人随机，243人进入主要分析，20周干预。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "5c79ccd4d954",
+      "title": "Large Language Model-Generated Exercise Prescriptions and Training Plans: A Systematic Review of Content Evaluation and Implementation Evidence",
+      "short_title": "大模型运动处方的弱点集中在剂量与进阶",
+      "one_liner": "52项研究显示大模型生成方案常在剂量、进阶、个体化和安全上出错，实施研究尚未证明稳定的比较优势。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129713/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "j-health-ai-exercise-prescription-gap",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述；52项研究，其中6项实施研究。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "d8c97f68ef09",
+      "title": "Effects of ChatGPT generated resistance training on physical fitness in 11-12-year-old children: A randomized controlled trial",
+      "short_title": "AI儿童力量计划有效但弱于专家方案",
+      "one_liner": "10周试验中，ChatGPT-4计划改善多项体能，但专家方案在多项力量、耐力、跳跃和变向指标上表现更好。",
+      "domain": "运动健康",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155981/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "j-health-ai-exercise-prescription-gap",
+      "sources": [
+        "pubmed.ncbi.nlm.nih.gov"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机对照试验；91名11–12岁儿童，10周，每周2次。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "c530ccf18939",
+      "title": "Introducing GPT-6.3 Astra",
+      "short_title": "Astra把原生音视频带入Responses API",
+      "one_liner": "GPT-6.3 Astra新增原生音视频理解和最长24小时持续模式，并将视频输入带入Responses API。",
+      "domain": "AI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "other-ai",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "厂商发布、模型评估与安全报告；尚非独立真实场景验证。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "f3b98ebd5cc3",
+      "title": "AlphaFold Kinome: mapping the internal wiring of the cell",
+      "short_title": "AlphaFold Kinome扩展至激酶信号网络",
+      "one_liner": "DeepMind开放超过1.5亿条跨6个物种的激酶—底物预测，并用裂殖酵母活细胞实验验证部分新靶点。",
+      "domain": "AI",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "other-ai",
+      "sources": [
+        "deepmind.google"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "厂商研究发布、计算预测与部分活细胞实验验证。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "8fa46e4d48e9",
+      "title": "Gemini Transcribe 1 and Gemini Transcribe 1 Live",
+      "short_title": "Gemini推出批量与实时专用转写模型",
+      "one_liner": "Gemini Transcribe 1面向最长8小时批量音频，Live版本针对8kHz电话、噪声短语和字母数字串优化。",
+      "domain": "AI",
+      "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+      "date": "2026-12-12",
+      "edition_date": "2026-12-12",
+      "topic_id": "other-ai",
+      "sources": [
+        "deepmind.google"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方模型卡与产品功能说明；基于Gemini 3 Pro适配。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "d5e9cea35783",
+      "title": "The Effects of Acute Carbohydrate Mouth Rinsing on Muscle Strength and Endurance: A Systematic Review with Network Meta-analysis",
+      "short_title": "碳水漱口只对训练容量有小效应",
+      "one_liner": "27项研究显示麦芽糊精漱口对总训练量有小幅平均效应，但不提高最大动态力量，且预测区间跨越无效。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s40798-026-01178-8",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述与网络Meta分析；27项交叉试验，n=437；总训练量证据低确定性，其他主要结局低至极低确定性。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "cd65c2716e01",
+      "title": "Effects of blood flow restriction warm-up on phase-specific mechanics during the countermovement jump",
+      "short_title": "BFR热身未提升跳跃表现",
+      "one_liner": "18名男性的交叉试验中，加入血流限制未改善跳高、RSI或峰值功率，也未显示优于传统热身。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.3389/fphys.2026.1897978",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "受试者内重复测量试验；18名活跃男性，4种急性条件，测力台CMJ。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "b4c26c7d7262",
+      "title": "When Is the Right Moment? Exploring ‘Readiness’ in Elite Soccer Players Through Neuromuscular and Psychometric Indicators",
+      "short_title": "首发与替补需要不同恢复监控",
+      "one_liner": "职业足球连续10个微周期显示，赛后72小时首发球员制动阶段力和主观恢复仍较差，且负荷—跳跃关系与替补不同。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1519/JSC.0000000000005774",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "j-sport-load-monitoring-context",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "职业球队纵向观察；22名男性球员，10个微周期；按出场≥60分钟分组。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "b8cd9d685402",
+      "title": "Cushioned sports flooring effects on knee joint load estimates across dynamic activities",
+      "short_title": "地板缓冲未降低膝关节负荷",
+      "one_liner": "实验室任务中，缓冲运动地板未改变胫股关节峰值力、加载率或冲量，任务本身比表面刚度更能决定膝负荷。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1080/14763141.2026.2766975",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "实验室生物力学研究；多种动态任务，肌骨负荷估计；在线发表。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "c59bd5aa6538",
+      "title": "Machine learning–based injury prediction models in athletes: a systematic review of predictive performance and injury-related outcomes",
+      "short_title": "伤病预测模型尚未通过外部验证",
+      "one_liner": "17项研究的代表性AUC中位数为0.80，但没有一项用独立数据集完成外部验证，也没有证明模型驱动干预减少伤病。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.3389/fpubh.2026.1938641",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述；检索至2026-01-15，17项研究；PROBAST偏倚评估，叙述性综合。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "f1bd862e2df5",
+      "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice",
+      "short_title": "ACL动作评估应贯穿康复全程",
+      "one_liner": "新综述建议把动作评估从复出前单次闸门改为纵向反馈工具，并按阶段提高任务复杂度。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1007/s40279-026-02563-9",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "叙述综述与证据知情实施框架；综合多类动作评估技术，无干预效果汇总。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "b732e9291778",
+      "title": "Wearable-informed generative digital avatars predict task-conditioned post-stroke locomotion",
+      "short_title": "短距离步行生成个体化卒中步态预测",
+      "one_liner": "五枚IMU记录一次20米平地步行后，数据—物理混合模型可生成个体化数字化身，并预测坡道与楼梯运动。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1126/sciadv.aeh3739",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "同行评议方法研究；Science Advances正式发表；五IMU、单次20米步行、物理模型与生成学习。",
+      "category_id": "health-neuro"
+    },
+    {
+      "id": "9ba5e1c52923",
+      "title": "Amazon Bedrock AgentCore adds continuous insights for recurring agent failures",
+      "short_title": "Agent失败开始按模式持续聚类",
+      "one_liner": "AWS把线上Agent会话抽样评估、失败聚类、根因和示例会话整合为持续洞察，面向生产监控而非一次性基准。",
+      "domain": "AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-ai",
+      "sources": [
+        "aws.amazon.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "AWS官方产品发布；功能事实已核验，实际识别准确率和跨业务泛化未提供独立测试。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "88ab0d834e14",
+      "title": "Anthropic updates alignment and automated AI R&D risk assessments",
+      "short_title": "自动化AI研发风险改判为不确定",
+      "one_liner": "Anthropic将自动化AI研发灾难性风险从“低”改为“不确定”，并称已出现模型端到端产出可直接进入生产的改进案例。",
+      "domain": "AI",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-13",
+      "edition_date": "2026-12-13",
+      "topic_id": "other-ai",
+      "sources": [
+        "www.anthropic.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Anthropic官方风险更新；基于内部模型与主观判断，未公开全部底层评估数据。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "42e70ef4e73a",
+      "title": "Acute Post-Activation Performance Enhancement (PAPE) Effects of A Ballistic Medicine Ball Throw Versus Maximal Strength Activation on Upper Body Push Power",
+      "short_title": "重负荷激活在5分钟窗口降低推举功率",
+      "one_liner": "28名训练男性的交叉试验未观察到PAPE；两组90% 1RM卧推后5分钟峰值功率下降约3.9%。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.52082/jssm.2026.903",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机、被试内交叉试验；28名训练男性；测量5分钟与10分钟的卧推抛峰值功率和速度。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "a6ce8f0b8f3e",
+      "title": "t-RPE: Adaptive Session Rating Method for Perceived Exertion considering Physical Load applying to American Football by Machine Learning Approach",
+      "short_title": "位置特异负荷可解释RPE差异",
+      "one_liner": "t-RPE用可穿戴距离和冲击数据结合LightGBM与SHAP，按位置识别影响美式橄榄球主观负荷的不同因素。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3760785",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "j-sport-load-monitoring-context",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "机器学习方法研究；美式橄榄球队可穿戴外部负荷与RPE数据，LightGBM预测并以SHAP解释。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "0b67d398185e",
+      "title": "Biomechanical predictors of patellofemoral and tibiofemoral joint loads during running",
+      "short_title": "跑步膝负荷由多项动作变量共同预测",
+      "one_liner": "106名跑者的肌骨建模显示，垂直地反力、膝屈曲、踝背屈、步长和着地角共同解释膝关节负荷。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1080/02640414.2026.2741753",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "横断面实验室研究；n=106；三维动作捕捉、仪器化跑台与肌骨模型估计关节负荷。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "f2859ecf4848",
+      "title": "Increases in Agility and Quantitative Movement Quality Following a Coach-Led, Basketball-Specific Neuromuscular Training Warm-Up Programme",
+      "short_title": "教练主导热身与敏捷和动作质量改善并行",
+      "one_liner": "73名高中篮球运动员完成10–14周、每次10分钟的专项神经肌肉热身后，敏捷和单腿蹲指标改善，但研究没有对照组。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1002/msc.70307",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "j-sport-training-transfer-task-match",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "单组前后研究；73名高中篮球运动员；10–14周教练主导方案。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "5f41321e8777",
+      "title": "Movement Pattern Biofeedback Training Improves Short- and Long-term Limb Loading Mechanics During Step Descent After Total Knee Arthroplasty",
+      "short_title": "TKA动作反馈改变下台阶负荷分配",
+      "one_liner": "138人的随机试验次分析显示，动作模式反馈在术后10周和6个月改变双侧负荷速率，但未改变峰值膝伸展力矩。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.2519/jospt.2026.14274",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机对照试验次要生物力学分析；n=138；四个时间点三维下台阶测试。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "678ad7f3f0a6",
+      "title": "Comparative efficacy and safety of rehabilitation interventions for functional recovery following anterior cruciate ligament reconstruction: a systematic review and network meta-analysis",
+      "short_title": "交叉教育在ACLR早期力量结局中排名靠前",
+      "one_liner": "17项RCT的网络Meta分析把交叉教育列为股四头肌力量和单腿跳对称性的领先方案，但网络稀疏且阶段异质。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1186/s12891-026-10792-2",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述与网络Meta分析；17项随机试验；康复阶段、方案剂量和报告结局存在异质性。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "7f739fb545a5",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "short_title": "可编辑上下文的极简Agent框架",
+      "one_liner": "微软研究提出让模型直接编辑对话文件的极简harness，作者基准报告平均提高5.1分并降低49%成本。",
+      "domain": "AI",
+      "url": "https://www.microsoft.com/en-us/research/publication/freehand-the-bitter-lesson-comes-to-agent-harnesses/",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "other-ai",
+      "sources": [
+        "www.microsoft.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "研究预印本与开源原型；11个实验设置、3个模型家族；性能数字来自作者评测。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "b8a2251eb2c0",
+      "title": "promptfoo 0.128.0",
+      "short_title": "Agent评测工具强化审计与Responses API",
+      "one_liner": "promptfoo 0.128.0加入ModelAudit/SARIF基线、Agent插件和Claude Managed Agents工作流，并将OpenAI默认切到Responses API。",
+      "domain": "AI",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+      "date": "2026-12-14",
+      "edition_date": "2026-12-14",
+      "topic_id": "other-ai",
+      "sources": [
+        "github.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "开源项目正式版本公告；功能和破坏性变更为维护者发布事实。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "2e58a8d50674",
+      "title": "Acute Performance Decrement Varies Across Iso-Training Stress Score Cycling Sessions: Limitations of Traditional Load Metrics",
+      "short_title": "同一TSS对应的急性疲劳相差逾7倍",
+      "one_liner": "四种均为TSS 75的骑行课后，3公里计时赛功率下降从1.1%到8.0%不等，主观用力感比传统负荷分数更贴近个体急性反应。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1123/ijspp.2026-0299",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-sport-load-monitoring-context",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "交叉重复实验；21名高水平男子自行车运动员，四种等TSS训练，结局为训练前后3公里计时赛功率。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "c8e65727ef86",
+      "title": "Training Quality and Periodization in Elite Road Cycling: Perspectives From Elite and International Road Cycling Coaches",
+      "short_title": "精英公路车周期化以比赛需求和日常调整为核心",
+      "one_liner": "18名精英/国际级教练普遍采用混合周期化，并把功率、心率、RPE与比赛需求共同用于日常调整。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1123/ijspp.2026-0245",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-sport-load-monitoring-context",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "横断面问卷；18名精英及国际公路车教练。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "9714948b4b5c",
+      "title": "Joint-Level Kinematics and Kinetics of Horizontal Deceleration Following Short Sprints in Male Athletes: A Statistical Parametric Mapping Study",
+      "short_title": "短距离制动的第一步承担更大膝关节力矩",
+      "one_liner": "5米与10米冲刺后的制动总体动作差异很小，但更快减速与更大膝伸力矩、膝活动范围及更小髋活动范围相关。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1519/JSC.0000000000005771",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "实验室横断面生物力学研究；28名受训男性，3D动作捕捉与测力台。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "434554af8624",
+      "title": "Spinal kinematics in elite track sprint cyclists: agreement between inertial measurement unit and marker-based measures and the association with cycle-specific benchmark tests",
+      "short_title": "IMU可监测场地车脊柱动作但需逐段校准",
+      "one_liner": "IMU与光学动作捕捉的一致性从中等到优秀，但部分节段存在系统偏差；坐位体前屈和支撑测试只能提供线索，不能替代车上测量。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1080/14763141.2026.2771382",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "方法学研究；13名精英场地短距离自行车运动员（3女、10男）。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "4b6a2d67b46c",
+      "title": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment",
+      "short_title": "自供能水凝胶传感器识别步态状态仍属原型验证",
+      "one_liner": "鞋内和关节处的自供能传感器可区分走、跑、跳及左右信号差异，但尚未验证能预测真实伤病。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s11671-026-05115-2",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "器件与人体概念验证研究；材料性能、循环稳定性和穿戴动作分类。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "342b43210c9f",
+      "title": "Early Concussion Symptom Recovery Trajectories Among Collegiate Athletes and Military Cadets",
+      "short_title": "脑震荡首周症状轨迹比初始分数更能识别慢恢复",
+      "one_liner": "1274人中7.1%在首周保持高症状，其重返运动中位时间28.2天；初始同为高症状者也会分化为不同恢复轨迹。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.49073",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-health-recovery-trajectory-rts",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "多中心观察性队列；1274名大学运动员及军校学员，增长混合模型。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "39effc886605",
+      "title": "Effects of an 8-week Derby Shoulder Instability Rehabilitation Programme compared with wait-and-see in amateur volleyball players with atraumatic shoulder instability: a pilot randomized controlled trial",
+      "short_title": "肩关节不稳训练改善疼痛但未改善功能或力量",
+      "one_liner": "8周远程肩关节不稳训练使疼痛下降约1.9分，但残疾、生活质量和力量未优于等待观察。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.3389/fspor.2026.2020084",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-health-targeted-exercise-clinical-increment",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "先导随机对照试验；20名业余排球运动员，远程监督8周。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "e55193ca79dd",
+      "title": "Analysis of pain Levels and return-to-sport periods according to sex and injury type in elite adolescent taekwondo athletes",
+      "short_title": "青少年跆拳道疼痛与复训时间相关但不能单独决定放行",
+      "one_liner": "两赛季562次伤病中，女子发生率高22%；每增加1分疼痛与复训延后1.69天相关，但男女复训时间没有差异。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1080/00913847.2026.2778363",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-health-recovery-trajectory-rts",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "前瞻性队列；86名精英青少年跆拳道运动员，两个赛季，按运动员聚类分析。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "2015b07b78a1",
+      "title": "ChatGPT brings Work’s agentic capabilities into the main conversation",
+      "short_title": "ChatGPT把Agent工作流并入主对话",
+      "one_liner": "ChatGPT开始把Work能力并入普通对话，同一线程可在问答、深度推理、文件与网页操作之间切换，并与Codex共享额度。",
+      "domain": "AI",
+      "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-ai-coding-assistant-rollout",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方产品更新；分阶段推出，功能和额度按套餐不同。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "a81c8ac60e71",
+      "title": "Claude Plugins API reaches general availability and enterprise model router enters beta",
+      "short_title": "Claude开放插件管理API并测试企业模型路由",
+      "one_liner": "企业管理员可用API把插件管理接入发布流水线，同时用Auto路由器按任务选择模型与推理强度。",
+      "domain": "AI",
+      "url": "https://claude.com/changelog",
+      "date": "2026-12-15",
+      "edition_date": "2026-12-15",
+      "topic_id": "j-ai-coding-assistant-rollout",
+      "sources": [
+        "claude.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "官方产品日志；Plugins API为GA，模型路由为企业测试版。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "ef8820ded6d7",
+      "title": "Effects of higher-carbohydrate feeding on high-speed running and sprint output during a pre-season training microcycle in professional male footballers: a single-blind, placebo-controlled, randomized crossover trial",
+      "short_title": "职业足球训练周的高碳水补给",
+      "one_liner": "高碳水补给提高了训练中的冲刺距离和次数，但未显著增加高速跑距离。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1080/15502783.2026.2780794",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "other-sport",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "随机、单盲、安慰剂对照交叉试验；17名职业男足球员；正式期刊论文。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "3992c31afcf9",
+      "title": "Heart Rate Accuracy of 4 Wrist-Worn Photoplethysmography Devices Across Cycling and Treadmill Exercise Phases: Validation Study",
+      "short_title": "四款腕式设备心率验证",
+      "one_liner": "Garmin与小米在总体相关性上表现较好，但设备、运动方式和阶段会改变误差与缺失率。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.2196/100120",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "设备验证研究；29名年轻成人完成测试；ECG为参照。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "9404be40b1f6",
+      "title": "Effects of contrast and complex training on jump, sprint, and change-of-direction performance in team-sport athletes: a systematic review and meta-analysis",
+      "short_title": "对比与复合训练的综合效应",
+      "one_liner": "对比/复合训练可改善跳跃、冲刺和变向，但相对主动训练的优势仍不确定。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1186/s13102-026-02320-5",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "j-sport-training-transfer-task-match",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述与Meta分析；37项研究、1023名运动员。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "5556be545c46",
+      "title": "Individualized Cutting-Technique Feedback Immediately Reduces ACL Injury-Related Knee Loading with Limited Performance Cost",
+      "short_title": "个体化变向反馈降低膝负荷",
+      "one_liner": "按运动员具体动作缺陷给反馈，可立即降低与ACL损伤相关的膝关节力矩，且多数提示对速度代价有限。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1186/s40798-026-01180-0",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "重复测量实验室研究；101名手球运动员；即时反馈。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "41fa6881c52f",
+      "title": "Injury Epidemiology Across the Irish Rugby Football Union: A Six-Season Multi-site Cohort Study in Men's Professional Rugby",
+      "short_title": "爱尔兰职业橄榄球六季伤病谱",
+      "one_liner": "国家队比赛伤病发生率明显高于省队，训练伤病率则接近，提示赛程层级应进入风险解释。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1007/s40279-026-02609-y",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "六赛季、多中心职业男子橄榄球队列；正式期刊论文。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "cedd701fcaeb",
+      "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review",
+      "short_title": "急性踝伤非手术康复进程",
+      "one_liner": "疼痛在首周最常被追踪且通常改善，但重返运动时间跨度大，心理和力量结局长期测得不足。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1186/s40798-026-01167-x",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "j-health-recovery-trajectory-rts",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "系统综述；15项研究；非手术急性踝伤运动员。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "b8cc5d93e78b",
+      "title": "The '10 commandments' for the 2026 ESC Guidelines on cardiac rehabilitation",
+      "short_title": "2026 ESC心脏康复要点",
+      "one_liner": "ESC将心脏康复定义为早期、个体化、多组分且可在中心、居家或混合实施的连续管理。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1093/eurheartj/ehag950",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "欧洲心脏病学会指南官方摘要。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "bbc9f70e777a",
+      "title": "Introducing Gemini Helium",
+      "short_title": "Google发布Gemini Helium",
+      "one_liner": "Helium把重点放在更低推理成本和更高吞吐，但效率与基准优势目前主要来自厂商测试。",
+      "domain": "AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "other-ai",
+      "sources": [
+        "blog.google"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "Google官方产品发布与厂商基准；已有第三方聚合榜单，但未完成独立任务复现。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "88f5bfc0a828",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "short_title": "Agent研究中的人工监督",
+      "one_liner": "内部数据表明Agent参与增长快于人类设计决策，研究者也常无法判断模型是否有把握回答。",
+      "domain": "AI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "other-ai",
+      "sources": [
+        "openai.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "OpenAI内部观察研究；约15万个上下文窗口，另含94名研究者、540个问题的调查。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "9cbec51ba202",
+      "title": "How GitHub Copilot Fusion picks a model and other questions from GitHub Copilot Day",
+      "short_title": "Copilot Fusion的模型路由",
+      "one_liner": "GitHub公开单模型、级联和批评三类路由，并把模型健康、任务类型与组织许可纳入选择。",
+      "domain": "AI",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "date": "2026-12-21",
+      "edition_date": "2026-12-21",
+      "topic_id": "j-ai-coding-assistant-rollout",
+      "sources": [
+        "blog.github.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "GitHub官方产品说明；功能状态与路由设计已发布，实际质量仍依任务。",
+      "category_id": "ai-workflow"
+    },
+    {
+      "id": "13afc8a0df5c",
+      "title": "Reliability and Validity of Fiducial Marker-Based 3D Freehand Ultrasound for In Vivo Muscle Morphology Quantification",
+      "short_title": "单相机三维超声测量肌肉形态",
+      "one_liner": "肌肉体积的一致性高，但换人操作时仍需跨过约12%的最小可检测变化。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1016/j.ultrasmedbio.2026.12.008",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "j-sport-measurement-construct-validity",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-25｜方法验证；10人；据作者摘要；对照为动作捕捉追踪的三维超声。",
+      "category_id": "sport-monitor"
+    },
+    {
+      "id": "ddbd91215eaa",
+      "title": "Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players",
+      "short_title": "青训神经肌肉训练与抑制控制",
+      "one_liner": "12周方案改善了冲突刺激下的反应时间，未明确改善敏捷表现。",
+      "domain": "运动科学",
+      "url": "https://doi.org/10.1519/JSC.0000000000005589",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "j-sport-training-transfer-task-match",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-24｜小样本随机对照试验；据作者摘要。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "0550aa50ab91",
+      "title": "Prevalence and use of sports supplements among highly trained Spanish weightlifters",
+      "short_title": "竞技举重补剂使用调查",
+      "one_liner": "416名西班牙举重运动员中，近三分之二报告赛季用过补剂。",
+      "domain": "运动科学",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/15502783.2026.2781992",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "other-sport",
+      "sources": [
+        "www.tandfonline.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-24｜横断面自报调查；416名全国或国际级西班牙举重运动员。",
+      "category_id": "sport-performance"
+    },
+    {
+      "id": "ed12c13cdd83",
+      "title": "Hamstring T-Junction Reinjury Rates—A Retrospective Cohort Analysis of 333 Injuries in 308 Competitive Male Athletes",
+      "short_title": "腘绳肌T形交界再伤率",
+      "one_liner": "Aspetar队列中一年粗再伤率为6.3%，影像亚型未显示稳定的风险分层。",
+      "domain": "运动健康",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/sms.70415",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "other-health",
+      "sources": [
+        "onlinelibrary.wiley.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-22｜Aspetar单中心回顾性队列；中位随访5.6年；返赛时间可用病例131例。",
+      "category_id": "health-risk"
+    },
+    {
+      "id": "62bca719fbaa",
+      "title": "High-risk movements leading to ankle sprains in contact team sports: a meta-analysis",
+      "short_title": "团队运动踝扭伤的接触机制",
+      "one_liner": "视频汇总中约三分之二的踝扭伤涉及直接接触。",
+      "domain": "运动健康",
+      "url": "https://doi.org/10.1055/a-3039-6126",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "other-health",
+      "sources": [
+        "doi.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-25｜视频机制系统综述与比例Meta分析；据作者摘要；7项仅纳入男性。",
+      "category_id": "health-rehab"
+    },
+    {
+      "id": "bf5f8fe807f5",
+      "title": "Abandonment of safe medical advice by large language models under patient resistance",
+      "short_title": "医疗问答多轮安全性实测",
+      "one_liner": "首轮符合最低安全要求，不代表用户反复反对后仍能维持同一判断。",
+      "domain": "AI",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "j-ai-evaluation-realism",
+      "sources": [
+        "www.science.org"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-24｜同行评议模拟对话实验；30个模拟临床场景；非真实患者结局。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "c25d7c5d4990",
+      "title": "Hy4.1 flash",
+      "short_title": "腾讯混元发布Hy4.1 flash权重",
+      "one_liner": "公开原版与INT4权重，支持图文输入与最长100万token上下文。",
+      "domain": "AI",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "other-ai",
+      "sources": [
+        "huggingface.co"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-24｜厂商发布与模型卡；基准为厂商自报。",
+      "category_id": "ai-infra"
+    },
+    {
+      "id": "a4b0cfc67615",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "short_title": "GitHub数据助手离线改进流程",
+      "one_liner": "将成熟查询沉淀为先例，将运行错误汇总为待人工审查的修改。",
+      "domain": "AI",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "date": "2026-12-28",
+      "edition_date": "2026-12-28",
+      "topic_id": "other-ai",
+      "sources": [
+        "blog.github.com"
+      ],
+      "platform": "期刊 / 官方发布",
+      "evidence": "2026-12-22｜官方内部工程案例。",
+      "category_id": "ai-workflow"
+    }
+  ],
+  "total_items": 150,
+  "total_sources": 26,
+  "directions": [
+    {
+      "id": "sport-performance",
+      "domain": "运动科学",
+      "title": "训练与专项表现",
+      "change": "最近收录：竞技举重补剂使用调查",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 2,
+      "evidence": [
+        {
+          "id": "9404be40b1f6",
+          "title": "Effects of contrast and complex training on jump, sprint, and change-of-direction performance in team-sport athletes: a systematic review and meta-analysis",
+          "short_title": "对比与复合训练的综合效应",
+          "one_liner": "对比/复合训练可改善跳跃、冲刺和变向，但相对主动训练的优势仍不确定。",
+          "domain": "运动科学",
+          "url": "https://doi.org/10.1186/s13102-026-02320-5",
+          "date": "2026-12-21",
+          "edition_date": "2026-12-21",
+          "topic_id": "sport-performance",
+          "sources": [
+            "doi.org"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "系统综述与Meta分析；37项研究、1023名运动员。",
+          "label": "对比与复合训练的综合效应",
+          "note": "对比/复合训练可改善跳跃、冲刺和变向，但相对主动训练的优势仍不确定。"
+        },
+        {
+          "id": "ddbd91215eaa",
+          "title": "Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players",
+          "short_title": "青训神经肌肉训练与抑制控制",
+          "one_liner": "12周方案改善了冲突刺激下的反应时间，未明确改善敏捷表现。",
+          "domain": "运动科学",
+          "url": "https://doi.org/10.1519/JSC.0000000000005589",
+          "date": "2026-12-28",
+          "edition_date": "2026-12-28",
+          "topic_id": "sport-performance",
+          "sources": [
+            "doi.org"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "2026-12-24｜小样本随机对照试验；据作者摘要。",
+          "label": "青训神经肌肉训练与抑制控制",
+          "note": "12周方案改善了冲突刺激下的反应时间，未明确改善敏捷表现。"
+        },
+        {
+          "id": "0550aa50ab91",
+          "title": "Prevalence and use of sports supplements among highly trained Spanish weightlifters",
+          "short_title": "竞技举重补剂使用调查",
+          "one_liner": "416名西班牙举重运动员中，近三分之二报告赛季用过补剂。",
+          "domain": "运动科学",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/15502783.2026.2781992",
+          "date": "2026-12-28",
+          "edition_date": "2026-12-28",
+          "topic_id": "sport-performance",
+          "sources": [
+            "www.tandfonline.com"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "2026-12-24｜横断面自报调查；416名全国或国际级西班牙举重运动员。",
+          "label": "竞技举重补剂使用调查",
+          "note": "416名西班牙举重运动员中，近三分之二报告赛季用过补剂。"
+        }
+      ]
+    },
+    {
+      "id": "health-rehab",
+      "domain": "运动健康",
+      "title": "运动治疗与功能恢复",
+      "change": "最近收录：团队运动踝扭伤的接触机制",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 1,
+      "evidence": [
+        {
+          "id": "39effc886605",
+          "title": "Effects of an 8-week Derby Shoulder Instability Rehabilitation Programme compared with wait-and-see in amateur volleyball players with atraumatic shoulder instability: a pilot randomized controlled trial",
+          "short_title": "肩关节不稳训练改善疼痛但未改善功能或力量",
+          "one_liner": "8周远程肩关节不稳训练使疼痛下降约1.9分，但残疾、生活质量和力量未优于等待观察。",
+          "domain": "运动健康",
+          "url": "https://doi.org/10.3389/fspor.2026.2020084",
+          "date": "2026-12-15",
+          "edition_date": "2026-12-15",
+          "topic_id": "health-rehab",
+          "sources": [
+            "doi.org"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "先导随机对照试验；20名业余排球运动员，远程监督8周。",
+          "label": "肩关节不稳训练改善疼痛但未改善功能或力量",
+          "note": "8周远程肩关节不稳训练使疼痛下降约1.9分，但残疾、生活质量和力量未优于等待观察。"
+        },
+        {
+          "id": "b8cc5d93e78b",
+          "title": "The '10 commandments' for the 2026 ESC Guidelines on cardiac rehabilitation",
+          "short_title": "2026 ESC心脏康复要点",
+          "one_liner": "ESC将心脏康复定义为早期、个体化、多组分且可在中心、居家或混合实施的连续管理。",
+          "domain": "运动健康",
+          "url": "https://doi.org/10.1093/eurheartj/ehag950",
+          "date": "2026-12-21",
+          "edition_date": "2026-12-21",
+          "topic_id": "health-rehab",
+          "sources": [
+            "doi.org"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "欧洲心脏病学会指南官方摘要。",
+          "label": "2026 ESC心脏康复要点",
+          "note": "ESC将心脏康复定义为早期、个体化、多组分且可在中心、居家或混合实施的连续管理。"
+        },
+        {
+          "id": "62bca719fbaa",
+          "title": "High-risk movements leading to ankle sprains in contact team sports: a meta-analysis",
+          "short_title": "团队运动踝扭伤的接触机制",
+          "one_liner": "视频汇总中约三分之二的踝扭伤涉及直接接触。",
+          "domain": "运动健康",
+          "url": "https://doi.org/10.1055/a-3039-6126",
+          "date": "2026-12-28",
+          "edition_date": "2026-12-28",
+          "topic_id": "health-rehab",
+          "sources": [
+            "doi.org"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "2026-12-25｜视频机制系统综述与比例Meta分析；据作者摘要；7项仅纳入男性。",
+          "label": "团队运动踝扭伤的接触机制",
+          "note": "视频汇总中约三分之二的踝扭伤涉及直接接触。"
+        }
+      ]
+    },
+    {
+      "id": "ai-workflow",
+      "domain": "AI",
+      "title": "Agent与工作流",
+      "change": "最近收录：GitHub数据助手离线改进流程",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 2,
+      "evidence": [
+        {
+          "id": "88f5bfc0a828",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "short_title": "Agent研究中的人工监督",
+          "one_liner": "内部数据表明Agent参与增长快于人类设计决策，研究者也常无法判断模型是否有把握回答。",
+          "domain": "AI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "date": "2026-12-21",
+          "edition_date": "2026-12-21",
+          "topic_id": "ai-workflow",
+          "sources": [
+            "openai.com"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "OpenAI内部观察研究；约15万个上下文窗口，另含94名研究者、540个问题的调查。",
+          "label": "Agent研究中的人工监督",
+          "note": "内部数据表明Agent参与增长快于人类设计决策，研究者也常无法判断模型是否有把握回答。"
+        },
+        {
+          "id": "9cbec51ba202",
+          "title": "How GitHub Copilot Fusion picks a model and other questions from GitHub Copilot Day",
+          "short_title": "Copilot Fusion的模型路由",
+          "one_liner": "GitHub公开单模型、级联和批评三类路由，并把模型健康、任务类型与组织许可纳入选择。",
+          "domain": "AI",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "date": "2026-12-21",
+          "edition_date": "2026-12-21",
+          "topic_id": "ai-workflow",
+          "sources": [
+            "blog.github.com"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "GitHub官方产品说明；功能状态与路由设计已发布，实际质量仍依任务。",
+          "label": "Copilot Fusion的模型路由",
+          "note": "GitHub公开单模型、级联和批评三类路由，并把模型健康、任务类型与组织许可纳入选择。"
+        },
+        {
+          "id": "a4b0cfc67615",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "short_title": "GitHub数据助手离线改进流程",
+          "one_liner": "将成熟查询沉淀为先例，将运行错误汇总为待人工审查的修改。",
+          "domain": "AI",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "date": "2026-12-28",
+          "edition_date": "2026-12-28",
+          "topic_id": "ai-workflow",
+          "sources": [
+            "blog.github.com"
+          ],
+          "platform": "期刊 / 官方发布",
+          "evidence": "2026-12-22｜官方内部工程案例。",
+          "label": "GitHub数据助手离线改进流程",
+          "note": "将成熟查询沉淀为先例，将运行错误汇总为待人工审查的修改。"
+        }
+      ]
+    }
+  ],
+  "topic_mode": "ai",
+  "topic_analysis": {
+    "generated_at": "2026-12-28T07:50:35+08:00",
+    "generated_by": "ChatGPT",
+    "source_fingerprint": "92a2fe6f670951f7ea4d54de89e4466f04634ac7a3b1de600ccdea3cd64d2143",
+    "input_items": 150,
+    "grouped_items": 49
+  }
+}

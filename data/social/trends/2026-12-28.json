@@ -1,0 +1,5808 @@
+{
+  "version": 3,
+  "start": "2026-12-15",
+  "end": "2026-12-28",
+  "as_of": "2026-12-28T07:49:36+08:00",
+  "unit": "来源数／日",
+  "rows": [
+    {
+      "id": "s-health-rehab-stage-criteria",
+      "domain": "运动健康",
+      "label": "康复进阶需误差阈值与阶段门槛",
+      "summary": "SCAT6重复测试与ACL术后开链伸膝讨论共同指向：复训和加量应预先定义可靠变化、症状反应、活动度和肌力控制门槛，而非任意小波动或固定周数。",
+      "summary_refs": [
+        "8bee501a4d22",
+        "b52fadb4d21f"
+      ],
+      "confidence": "中",
+      "confidence_reason": "一项研究解读提供重复性数据，一项专家圆桌给出可执行进阶标准；证据类型不同但决策问题互补。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 2,
+      "points": [
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 2,
+          "item_ids": [
+            "8bee501a4d22",
+            "b52fadb4d21f"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "s-ai-evaluation-metric-integrity",
+      "domain": "AI",
+      "label": "AI评测与采用指标需要口径审计",
+      "summary": "基准轨迹案例与Hugging Face下载量口径变化显示，模型评测和采用度指标都会被环境、评分器、缓存与计数规则显著改变。",
+      "summary_refs": [
+        "259b49d0f833",
+        "93b7b9317566"
+      ],
+      "confidence": "中",
+      "confidence_reason": "两项独立分析分别提供基准重复运行波动和平台计数阶跃证据，但都不是对所有榜单或项目的系统审计。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 2,
+      "points": [
+        {
+          "date": "2026-12-15",
+          "value": 1,
+          "item_ids": [
+            "93b7b9317566"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1,
+          "item_ids": [
+            "259b49d0f833"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "s-ai-on-device-capability-and-speed",
+      "domain": "AI",
+      "label": "端侧模型分开验证能力与速度",
+      "summary": "Epoch AI用固定内存级别比较开放模型能力追赶，Liquid AI用固定量化模型和设备比较解码吞吐；采购或部署时需要同时测真实任务成功率和本机时延。",
+      "summary_refs": [
+        "67626c11204e",
+        "45cdc552181d"
+      ],
+      "confidence": "中",
+      "confidence_reason": "独立纵向能力分析和厂商受控吞吐测试测的是不同维度；两者不是同设备同任务的联合验证。",
+      "kind": "topic",
+      "source_count": 2,
+      "item_count": 2,
+      "points": [
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 1,
+          "item_ids": [
+            "67626c11204e"
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 1,
+          "item_ids": [
+            "45cdc552181d"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "other-sport",
+      "domain": "运动科学",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 4,
+      "item_count": 6,
+      "points": [
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1,
+          "item_ids": [
+            "08ddd8dfad72"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-19",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1,
+          "item_ids": [
+            "69cb25618b3d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1,
+          "item_ids": [
+            "0a6ecbeab3ff"
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2,
+          "item_ids": [
+            "3c16869f8053",
+            "afbadc5dfbee",
+            "ea18078f237d"
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "other-health",
+      "domain": "运动健康",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 3,
+      "item_count": 8,
+      "points": [
+        {
+          "date": "2026-12-15",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1,
+          "item_ids": [
+            "7e36aa861267"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "value": 2,
+          "item_ids": [
+            "0c991253238a",
+            "517069464381"
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "value": 1,
+          "item_ids": [
+            "b75c27ddf0c1",
+            "cfdf015470c2"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1,
+          "item_ids": [
+            "7bf5ff44fc60"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1,
+          "item_ids": [
+            "9cec97f81bdf",
+            "f47337cca0de"
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0,
+          "item_ids": []
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "other-ai",
+      "domain": "AI",
+      "label": "其他已收录内容",
+      "kind": "other",
+      "source_count": 17,
+      "item_count": 297,
+      "points": [
+        {
+          "date": "2026-12-15",
+          "value": 10,
+          "item_ids": [
+            "024cf6265e72",
+            "07658956d3a4",
+            "1e8315f87eba",
+            "200e237cc99b",
+            "23c056fae314",
+            "297804c941d4",
+            "33f75fa8623c",
+            "3c95f633be4c",
+            "444452028338",
+            "46472ac689c1",
+            "4e8d7ac29fe6",
+            "4f4689a617c3",
+            "59dbfea343ca",
+            "59e40aadf791",
+            "6685671f76e6",
+            "6dee9d87e9d0",
+            "87e7a6e715d4",
+            "8ab900543df3",
+            "8ebac720af30",
+            "974ad9b2839a",
+            "a0cfdadf2edb",
+            "a40257016a32",
+            "a83e276b86e0",
+            "b0322f4778df",
+            "b0ddd4a0b8bb",
+            "b8d15c129b89",
+            "bfa939b7875d",
+            "d5a662685b13",
+            "db0dc8bb8f48",
+            "fcf3e63993eb"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "value": 11,
+          "item_ids": [
+            "0c7a714110cc",
+            "1cf0eb372d8c",
+            "21f8014500f7",
+            "2216db65db91",
+            "2af6d9bc912c",
+            "470c3da240f3",
+            "4e15380ee7ce",
+            "50bfa2bd2347",
+            "536af9dac69e",
+            "53713dc45b5b",
+            "54c34293906c",
+            "603302508d06",
+            "620dd4cd8a62",
+            "82ab631d80af",
+            "846835537df5",
+            "9c71f68cbb51",
+            "9fa48004a38e",
+            "a1bd67d34520",
+            "a7a8d60a7c5c",
+            "a97f5886210b",
+            "abad2c9a071b",
+            "b15104217f6b",
+            "b274f631b750",
+            "b4df39cab1b6",
+            "b9e09e746230",
+            "c4885579cb69",
+            "c6f69cb6981c",
+            "c7656f70e51f",
+            "c876e3b0ceac",
+            "ca8f61438090",
+            "cc41896e390f",
+            "d2da92231939",
+            "e77b64fd4326",
+            "e86aae62215a",
+            "f32437f6f03e",
+            "f37ec12bed0b"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "value": 11,
+          "item_ids": [
+            "0c113c906900",
+            "10080d6db9ea",
+            "11481bebd086",
+            "12cae74910fe",
+            "137ac446390a",
+            "1986f8ffe774",
+            "1fad00c95fe3",
+            "2bd16db4d55b",
+            "2d3017ceadd9",
+            "32376f983eb9",
+            "32453bff6b1f",
+            "41ca1e71c1d1",
+            "426d0015ac99",
+            "4afc952489ae",
+            "4cebee8e00bf",
+            "59bc889e8b95",
+            "5a15cc44fd84",
+            "5f24f6e7a3de",
+            "624afa75f327",
+            "75ff4be922ef",
+            "891ad5fb702b",
+            "9ad839d5f9db",
+            "9c77a1b5e0b6",
+            "a63494d4114b",
+            "a9e79e8ade0e",
+            "aca19848d698",
+            "b71cb315eaae",
+            "c0869021a44a",
+            "c81a3d17ff63",
+            "d1d50c1b2152",
+            "d5c838ae7e38",
+            "ebb129f77073",
+            "fba9e285dd4a",
+            "fddf7091f40a",
+            "feec7e60f78d"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "value": 8,
+          "item_ids": [
+            "0a47a8499f4a",
+            "0d16f53d6c60",
+            "11f9faa2f1c4",
+            "26040c66e29c",
+            "2a314de7e867",
+            "30bc467cf00a",
+            "3ca93efdfa3c",
+            "48eb9704d67b",
+            "4b512fbdde87",
+            "51686469a15d",
+            "52b6042a70b3",
+            "59a3bc9939b0",
+            "5bd559d36208",
+            "5de56de2333f",
+            "63f263801f73",
+            "69748ed58227",
+            "699859a80f98",
+            "78f8c504bb7b",
+            "872a8b929c87",
+            "87588e29dd02",
+            "88243b2551bd",
+            "88f5bfc0a828",
+            "8b3ab1cf5945",
+            "8efcf5fc5553",
+            "9cbec51ba202",
+            "bfb1dfb3f52a",
+            "c8b759bbf902",
+            "cafa28babd98",
+            "d83a856607b5",
+            "d86e6e3d4c18",
+            "da9054b3f62c",
+            "ee706ac25855"
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "value": 8,
+          "item_ids": [
+            "0e5303179f5d",
+            "25836cce9a58",
+            "29cedc996d6b",
+            "3005dde8875e",
+            "3fbbf264c926",
+            "4f3661a59557",
+            "55b3f1296662",
+            "59056a2989d4",
+            "6cca9118be0c",
+            "76dc10d40f2d",
+            "7d7402a027ce",
+            "9ea9505149d7",
+            "b1c03b9bed69",
+            "bbc9f70e777a",
+            "c50fa09f8278",
+            "cf7ad4575844",
+            "ee19b82cd6a2"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "value": 4,
+          "item_ids": [
+            "0f8047de9bc1",
+            "2218827a1628",
+            "40dbc6805744",
+            "470abb04cc9e",
+            "4b6ecefbf709",
+            "5602dab25467",
+            "8033923ccfba",
+            "9d394577f74c",
+            "c12de9076797",
+            "c26f7d3e6897",
+            "ca8408e7a9ad",
+            "cc478f145964",
+            "da8a37e0b497",
+            "df3f1c3407cb",
+            "edbf63b3fd03",
+            "f0549ebd4165",
+            "f95c494cabb3"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "value": 6,
+          "item_ids": [
+            "13aad0967948",
+            "213bca223e06",
+            "3169128af1fe",
+            "446ffdd3202a",
+            "521b7c3410a3",
+            "7686e777aa82",
+            "79d306b5c915",
+            "7bcfd617ed67",
+            "827c0f61c116",
+            "8d12fe1fc953",
+            "9935b53850ac",
+            "a9086646dc5b",
+            "af35c1304047",
+            "c574967a80bb",
+            "cc6ba3c13bfe",
+            "cfe41e9e26c3",
+            "e88e5e82a221"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "value": 14,
+          "item_ids": [
+            "04e7e5b6aba9",
+            "059b7d5ce117",
+            "0f399b13de9c",
+            "13078f3733cd",
+            "1a072e66fbee",
+            "1afe433fb07a",
+            "2a519ed88fc7",
+            "39302ac4f7a8",
+            "405742c61e44",
+            "45befbe68c0d",
+            "52890464b930",
+            "55fe23636d63",
+            "577ac14dea9f",
+            "5ad1cb5d3570",
+            "5ddd5270ceb6",
+            "62aa6e81b73a",
+            "65c006e260da",
+            "72c47037205f",
+            "7eca088c428a",
+            "89dc34891259",
+            "8ebce5f7b4b9",
+            "91260d76f9b4",
+            "96f349ad0804",
+            "a7b0c6bc3d1f",
+            "ad492d4204cd",
+            "b39a1e6e406b",
+            "bb3c2220d977",
+            "bcb138e27759",
+            "c8166988990c",
+            "cb48398d1c16",
+            "e3ea89c4bf9d",
+            "e8db166bbdc7",
+            "eb55644d0a03",
+            "eb66117cfee6",
+            "ee5146fb7842",
+            "f0d10c283149",
+            "f4ae65540302",
+            "f5337ab11f2e",
+            "fa3810a23f36"
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "value": 7,
+          "item_ids": [
+            "09b27102f9e3",
+            "09e764d8e7ce",
+            "0f2acb62b22c",
+            "148fd44a5fe8",
+            "2a03949e4e0f",
+            "2ae7c46b54e4",
+            "2d2efed37874",
+            "36d618c69cd2",
+            "46d51ece768b",
+            "485b3725f878",
+            "4a827bcadd8a",
+            "4fab33da7871",
+            "50cf734ff598",
+            "550296f038b4",
+            "79988871afb7",
+            "7c825765ca73",
+            "a4b0cfc67615",
+            "a56637d79907",
+            "a58c9b0e9cd2",
+            "a7b3b58dee71",
+            "af53844d772c",
+            "afa020f7a8d7",
+            "c05100c725de",
+            "c25c9f08a594",
+            "db8f5fb3347f",
+            "fde318c80e4b"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "value": 6,
+          "item_ids": [
+            "1145bfc2dea8",
+            "12e811458950",
+            "179e6b4e3609",
+            "19f0ba09d928",
+            "1c4b60d213cd",
+            "250a16bd94ba",
+            "321eef2bbd01",
+            "41fd6a2e054c",
+            "61805c940f9a",
+            "69a6d715fbac",
+            "7c874882b5df",
+            "93de8f907fd0",
+            "9cddf07a7ee1",
+            "af2e248fe0da",
+            "bd04b8f812a4",
+            "cbb475468980",
+            "e32aeafb7689",
+            "fd9eeb21f7a3"
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "value": 5,
+          "item_ids": [
+            "0428b21985f9",
+            "0e22d903f4b1",
+            "1b0bba24314f",
+            "1d41c523953f",
+            "33d9d3006601",
+            "490f2373087c",
+            "592f923e56cd",
+            "6808078777b5",
+            "843362e7220d",
+            "8fa5dc654745",
+            "977dd5f6b313",
+            "ab31e03bd1d2",
+            "b965f9d40fd9",
+            "ec9a6489eabe",
+            "f5edce44daa7"
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "value": 4,
+          "item_ids": [
+            "039e875e65cd",
+            "078cd90cd4ef",
+            "091d0a2c504d",
+            "107e4e7a7b92",
+            "581a940e6abd",
+            "6632e3fb3c53",
+            "6cd86eead6df",
+            "73c102af9ecd",
+            "9b7469600348",
+            "cd7e939efe95",
+            "d09fa87d493b",
+            "e08f68b6135e",
+            "eddff2dabc4b",
+            "f675255282e7"
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "value": 1,
+          "item_ids": [
+            "63ff82b1c011"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0,
+          "item_ids": []
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "024cf6265e72",
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "07658956d3a4",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "1e8315f87eba",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "200e237cc99b",
+      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+      "url": "https://www.qbitai.com/2026/12/517263.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "23c056fae314",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "297804c941d4",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "33f75fa8623c",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "3c95f633be4c",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "444452028338",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "46472ac689c1",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "4e8d7ac29fe6",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "4f4689a617c3",
+      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+      "url": "https://www.qbitai.com/2026/12/517305.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "59dbfea343ca",
+      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+      "url": "https://www.qbitai.com/2026/12/517316.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "59e40aadf791",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Microsoft Research"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "6685671f76e6",
+      "title": "国产超节点，“旗舰”来了！",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "6dee9d87e9d0",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "87e7a6e715d4",
+      "title": "The Sequence Knowledge - Issue #993: Decision Models: Inside Jev and the System One Thesis",
+      "url": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-993",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8ab900543df3",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8ebac720af30",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "93b7b9317566",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "s-ai-evaluation-metric-integrity",
+      "sources": [
+        "Nathan Lambert / Interconnects"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "974ad9b2839a",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "a0cfdadf2edb",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "a40257016a32",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "a83e276b86e0",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "b0322f4778df",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "b0ddd4a0b8bb",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "b8d15c129b89",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "bfa939b7875d",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "d5a662685b13",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "db0dc8bb8f48",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "fcf3e63993eb",
+      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "url": "https://www.qbitai.com/2026/12/517293.html",
+      "date": "2026-12-15",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "0c7a714110cc",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "1cf0eb372d8c",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "21f8014500f7",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "2216db65db91",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "2af6d9bc912c",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "470c3da240f3",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "4e15380ee7ce",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "50bfa2bd2347",
+      "title": "The Sequence Learning Loop - Issue #994: Last Week in AI: Where Should the Next GPU-Second Go?",
+      "url": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-832",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "536af9dac69e",
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "url": "https://sspai.com/post/118379",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "53713dc45b5b",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "54c34293906c",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "603302508d06",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "620dd4cd8a62",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "82ab631d80af",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "846835537df5",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "9c71f68cbb51",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "9fa48004a38e",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "a1bd67d34520",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "a7a8d60a7c5c",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "a97f5886210b",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "abad2c9a071b",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "b15104217f6b",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "b274f631b750",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "b4df39cab1b6",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "b9e09e746230",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "c4885579cb69",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "c6f69cb6981c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c7656f70e51f",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c876e3b0ceac",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "ca8f61438090",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-16T10:12:13.118936+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "cc41896e390f",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "d2da92231939",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "e77b64fd4326",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "e86aae62215a",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "f32437f6f03e",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "f37ec12bed0b",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "date": "2026-12-16",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-16T10:12:13.118936+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "08ddd8dfad72",
+      "title": "Time To Retire The EUR?",
+      "url": "https://www.scienceforsport.com/time-to-retire-the-eur",
+      "date": "2026-12-17",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Science for Sport"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "sport-speed"
+    },
+    {
+      "id": "0c113c906900",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "10080d6db9ea",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "11481bebd086",
+      "title": "The Sequence Opinion - Issue #995: How Much Data Is in Two Words?",
+      "url": "https://thesequence.substack.com/p/the-sequence-opinion-issue-995-how",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "12cae74910fe",
+      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+      "url": "https://www.qbitai.com/2026/12/517698.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "137ac446390a",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "1986f8ffe774",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "1fad00c95fe3",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "259b49d0f833",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "s-ai-evaluation-metric-integrity",
+      "sources": [
+        "Hamel Husain"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "2bd16db4d55b",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "2d3017ceadd9",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "32376f983eb9",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "32453bff6b1f",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "url": "https://sspai.com/post/120876",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "41ca1e71c1d1",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "426d0015ac99",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "4afc952489ae",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "4cebee8e00bf",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "59bc889e8b95",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "5a15cc44fd84",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "5f24f6e7a3de",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "624afa75f327",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "75ff4be922ef",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "7e36aa861267",
+      "title": "Weight Loss In Hip and Knee Osteoarthritis: Have GLP-1-RAs Changed The Game?",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/17/weight-loss-in-hip-and-knee-osteoarthritis-have-glp-1-ras-changed-the-game",
+      "date": "2026-12-17",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-pain"
+    },
+    {
+      "id": "891ad5fb702b",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8bee501a4d22",
+      "title": "How Reliable Is the SCAT6® Over Time? Evidence From Professional Hockey Players",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/17/how-reliable-is-the-scat6-over-time-evidence-from-professional-hockey-players",
+      "date": "2026-12-17",
+      "domain": "运动健康",
+      "topic_id": "s-health-rehab-stage-criteria",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "9ad839d5f9db",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "9c77a1b5e0b6",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "a63494d4114b",
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "url": "https://www.qbitai.com/2026/12/517693.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "a9e79e8ade0e",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "aca19848d698",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "b52fadb4d21f",
+      "title": "When Can I Start Open Chain Knee Extensions After ACL Reconstruction?",
+      "url": "https://mikereinold.com/when-can-i-start-open-chain-knee-extensions-after-acl-reconstruction",
+      "date": "2026-12-17",
+      "domain": "运动健康",
+      "topic_id": "s-health-rehab-stage-criteria",
+      "sources": [
+        "Mike Reinold"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-rtp"
+    },
+    {
+      "id": "b71cb315eaae",
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "url": "https://sspai.com/post/120090",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c0869021a44a",
+      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+      "url": "https://www.qbitai.com/2026/12/517687.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c81a3d17ff63",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "d1d50c1b2152",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-17T03:14:50.341615+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "d5c838ae7e38",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "ebb129f77073",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "fba9e285dd4a",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "fddf7091f40a",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "feec7e60f78d",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+      "date": "2026-12-17",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-17T03:14:50.341615+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "0a47a8499f4a",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "0c991253238a",
+      "title": "Does fascial release therapy work? Because it sure can hurt! [4m]",
+      "url": "https://www.painscience.com/blog/does-fascial-release-therapy-work.html",
+      "date": "2026-12-18",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "Paul Ingraham / PainScience"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-pain"
+    },
+    {
+      "id": "0d16f53d6c60",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "11f9faa2f1c4",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "26040c66e29c",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "2a314de7e867",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "30bc467cf00a",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "3ca93efdfa3c",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "48eb9704d67b",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "4b512fbdde87",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "51686469a15d",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "517069464381",
+      "title": "Quadriceps Tendon Ruptures in Adolescents",
+      "url": "https://www.sportsinjurybulletin.com/diagnose-treat/quadriceps-tendon-ruptures-in-adolescents",
+      "date": "2026-12-18",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "Sports Injury Bulletin"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-rtp"
+    },
+    {
+      "id": "52b6042a70b3",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "59a3bc9939b0",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "5bd559d36208",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "5de56de2333f",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "63f263801f73",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "69748ed58227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "699859a80f98",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-18T02:18:07.995612+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "78f8c504bb7b",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "872a8b929c87",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "87588e29dd02",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "88243b2551bd",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "88f5bfc0a828",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "8b3ab1cf5945",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8efcf5fc5553",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "9cbec51ba202",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "bfb1dfb3f52a",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c8b759bbf902",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "cafa28babd98",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "d83a856607b5",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "d86e6e3d4c18",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "url": "https://www.qbitai.com/2026/12/517852.html",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "da9054b3f62c",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "ee706ac25855",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-18",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-18T02:18:07.995612+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "0e5303179f5d",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "25836cce9a58",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "29cedc996d6b",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "3005dde8875e",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "3fbbf264c926",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Sebastian Raschka"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "4f3661a59557",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "55b3f1296662",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "59056a2989d4",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "6cca9118be0c",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Nathan Lambert / Interconnects"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "76dc10d40f2d",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "7d7402a027ce",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "9ea9505149d7",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "b1c03b9bed69",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "b75c27ddf0c1",
+      "title": "Assessing and Managing In-Season Proximal Hamstring Tendinopathy",
+      "url": "https://www.sportsinjurybulletin.com/diagnose-treat/assessing-and-managing-in-season-proximal-hamstring-tendinopathy",
+      "date": "2026-12-19",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "Sports Injury Bulletin"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-pain"
+    },
+    {
+      "id": "bbc9f70e777a",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-19T02:08:25.332963+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c50fa09f8278",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "cf7ad4575844",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "cfdf015470c2",
+      "title": "The Readiness Puzzle Part 1: Grip Strength",
+      "url": "https://www.sportsinjurybulletin.com/improve/the-readiness-puzzle-part-1-grip-strength",
+      "date": "2026-12-19",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "Sports Injury Bulletin"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-19T02:08:25.332963+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "ee19b82cd6a2",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "date": "2026-12-19",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "0f8047de9bc1",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "2218827a1628",
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "40dbc6805744",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "470abb04cc9e",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "4b6ecefbf709",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "5602dab25467",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8033923ccfba",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "9d394577f74c",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c12de9076797",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c26f7d3e6897",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "ca8408e7a9ad",
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "cc478f145964",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "da8a37e0b497",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "df3f1c3407cb",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "edbf63b3fd03",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-20T01:55:07.586840+00:00",
+      "last_seen": "2026-12-20T01:55:07.586840+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "f0549ebd4165",
+      "title": "The Sequence Radar - Issue 996: The Week AI Stopped Waiting for Us",
+      "url": "https://thesequence.substack.com/p/the-sequence-radar-the-week-ai-stopped",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "f95c494cabb3",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "date": "2026-12-20",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "13aad0967948",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "213bca223e06",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "url": "https://www.qbitai.com/2026/12/518311.html",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "3169128af1fe",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "url": "https://sspai.com/post/121121",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "446ffdd3202a",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "521b7c3410a3",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "7686e777aa82",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "79d306b5c915",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "7bcfd617ed67",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "827c0f61c116",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "url": "https://www.qbitai.com/2026/12/518337.html",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "8d12fe1fc953",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "9935b53850ac",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "a9086646dc5b",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "url": "https://www.qbitai.com/2026/12/518369.html",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "af35c1304047",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "c574967a80bb",
+      "title": "The Sequence Chat - Issue 997: Goodfire’s Eric Ho Talks About Mechanistic Interpretability, Neuron Atlas and Technical Alignment",
+      "url": "https://thesequence.substack.com/p/the-sequence-chat-issue-997-goodfires",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "cc6ba3c13bfe",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "cfe41e9e26c3",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-21T02:01:40.803720+00:00",
+      "last_seen": "2026-12-21T02:01:40.803720+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "e88e5e82a221",
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "url": "https://www.qbitai.com/2026/12/518294.html",
+      "date": "2026-12-21",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "04e7e5b6aba9",
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "059b7d5ce117",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "0f399b13de9c",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "url": "https://sspai.com/post/121210",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "13078f3733cd",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "url": "https://www.qbitai.com/2026/12/518576.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "1a072e66fbee",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Sebastian Raschka"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "1afe433fb07a",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Sebastian Raschka"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "2a519ed88fc7",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "39302ac4f7a8",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "405742c61e44",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "45befbe68c0d",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "52890464b930",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "55fe23636d63",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "577ac14dea9f",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "5ad1cb5d3570",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "5ddd5270ceb6",
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "url": "https://sspai.com/post/121051",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "62aa6e81b73a",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "65c006e260da",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "67626c11204e",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "s-ai-on-device-capability-and-speed",
+      "sources": [
+        "Hugging Face"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "72c47037205f",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "7eca088c428a",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "89dc34891259",
+      "title": "The Sequence Knowledge - Issue #998: Decision Models: One Input, a Hundred Decisions",
+      "url": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-998",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8ebce5f7b4b9",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "91260d76f9b4",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "96f349ad0804",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "a7b0c6bc3d1f",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "ad492d4204cd",
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "b39a1e6e406b",
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Ethan Mollick"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "bb3c2220d977",
+      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+      "url": "https://www.qbitai.com/2026/12/518687.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "bcb138e27759",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c8166988990c",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Berkeley AI Research"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "cb48398d1c16",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "e3ea89c4bf9d",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "url": "https://www.qbitai.com/2026/12/518584.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "e8db166bbdc7",
+      "title": "Learning Continually from Inference Compute",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Berkeley AI Research"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "eb55644d0a03",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "eb66117cfee6",
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "ee5146fb7842",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "f0d10c283149",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "f4ae65540302",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Google AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "f5337ab11f2e",
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "url": "https://sspai.com/post/120416",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "fa3810a23f36",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "date": "2026-12-22",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-22T03:55:28.973837+00:00",
+      "last_seen": "2026-12-22T03:55:28.973837+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "09b27102f9e3",
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "09e764d8e7ce",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "0f2acb62b22c",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "148fd44a5fe8",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "2a03949e4e0f",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "2ae7c46b54e4",
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "2d2efed37874",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "36d618c69cd2",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "46d51ece768b",
+      "title": "The Sequence Learning Loop - Issue #999: Inside Skydive, Gemini and Inkling Interaction, Where the World Can Change Halfway Through an Answer",
+      "url": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-1b7",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "485b3725f878",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "4a827bcadd8a",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "4fab33da7871",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "50cf734ff598",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "550296f038b4",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "69cb25618b3d",
+      "title": "Celebrating the Life of Dr. Peter Mundy",
+      "url": "https://www.hawkindynamics.com/blog/celebrating-the-life-of-dr.-peter-mundy",
+      "date": "2026-12-23",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Hawkin Dynamics"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "79988871afb7",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "7bf5ff44fc60",
+      "title": "The pacemaker that was mistaken for a trigger point [3m]",
+      "url": "https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html",
+      "date": "2026-12-23",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "Paul Ingraham / PainScience"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-pain"
+    },
+    {
+      "id": "7c825765ca73",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "OpenAI"
+      ],
+      "platform": "公开发布",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "a4b0cfc67615",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "GitHub Blog · AI"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "a56637d79907",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "a58c9b0e9cd2",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "a7b3b58dee71",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "af53844d772c",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "afa020f7a8d7",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "url": "https://www.qbitai.com/2026/12/518942.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "c05100c725de",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-23T03:19:02.434916+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "c25c9f08a594",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-23T03:19:02.434916+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "db8f5fb3347f",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "fde318c80e4b",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "date": "2026-12-23",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "0a6ecbeab3ff",
+      "title": "New Blood Lactate Testing Technology?",
+      "url": "https://www.scienceforsport.com/new-blood-lactate-testing-technology",
+      "date": "2026-12-24",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Science for Sport"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "sport-load"
+    },
+    {
+      "id": "1145bfc2dea8",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "12e811458950",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "179e6b4e3609",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "19f0ba09d928",
+      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "url": "https://www.qbitai.com/2026/12/519165.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "1c4b60d213cd",
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "250a16bd94ba",
+      "title": "The Sequence Opinion - Issue #1000: The CUDA Moat Paradox — Why AI could make CUDA more powerful and less defensible.",
+      "url": "https://thesequence.substack.com/p/the-sequence-opinion-issue-1000-the",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "The Sequence"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "321eef2bbd01",
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "url": "https://sspai.com/post/121024",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "41fd6a2e054c",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "61805c940f9a",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "69a6d715fbac",
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "url": "https://www.qbitai.com/2026/12/519293.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "7c874882b5df",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "93de8f907fd0",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "9cddf07a7ee1",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "9cec97f81bdf",
+      "title": "Forward Momentum: A Stakeholder Event Turning Priorities into Action for Movement Across Preconception, Pregnancy and Postpartum.",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/23/forward-momentum-a-stakeholder-event-turning-priorities-into-action-for-movement-across-preconception-pregnancy-and-postpartum",
+      "date": "2026-12-24",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-other"
+    },
+    {
+      "id": "af2e248fe0da",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-24T03:14:32.990190+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "bd04b8f812a4",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "cbb475468980",
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+      "url": "https://sspai.com/post/121384",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "e32aeafb7689",
+      "title": "Claude Code之父自曝已告别命令行",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "f47337cca0de",
+      "title": "Smallest worthwhile effect of anterior cruciate ligament reconstruction",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/23/smallest-worthwhile-effect-of-anterior-cruciate-ligament-reconstruction",
+      "date": "2026-12-24",
+      "domain": "运动健康",
+      "topic_id": "other-health",
+      "sources": [
+        "BJSM Blog"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-24T03:14:32.990190+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "health-rtp"
+    },
+    {
+      "id": "fd9eeb21f7a3",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "date": "2026-12-24",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "0428b21985f9",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "0e22d903f4b1",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "1b0bba24314f",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "1d41c523953f",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-25T03:04:42.827687+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "33d9d3006601",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "3c16869f8053",
+      "title": "Philosophy Behind Agile Periodization: Phenomena, Theories, and Models – Part 3",
+      "url": "https://complementarytraining.com/philosophy-behind-agile-periodization-phenomena-theories-and-models-part-3",
+      "date": "2026-12-25",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Mladen Jovanović / Complementary Training"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "sport-load"
+    },
+    {
+      "id": "490f2373087c",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "592f923e56cd",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "url": "https://sspai.com/post/121513",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "少数派 · AI应用"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "6808078777b5",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "843362e7220d",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "8fa5dc654745",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "977dd5f6b313",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "ab31e03bd1d2",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "afbadc5dfbee",
+      "title": "Should athletes use GLP-1 drugs?",
+      "url": "https://www.mysportscience.com/post/should-athletes-use-glp-1-drugs",
+      "date": "2026-12-25",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Asker Jeukendrup"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "b965f9d40fd9",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "ea18078f237d",
+      "title": "Do we gain weight at Christmas, and does it ever come off?",
+      "url": "https://www.mysportscience.com/post/festive_season_body_weight",
+      "date": "2026-12-25",
+      "domain": "运动科学",
+      "topic_id": "other-sport",
+      "sources": [
+        "Asker Jeukendrup"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-25T03:04:42.827687+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "sport-other"
+    },
+    {
+      "id": "ec9a6489eabe",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "f5edce44daa7",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "date": "2026-12-25",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "039e875e65cd",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "078cd90cd4ef",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "091d0a2c504d",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "107e4e7a7b92",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "581a940e6abd",
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "6632e3fb3c53",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "6cd86eead6df",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Simon Willison"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "73c102af9ecd",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "9b7469600348",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "cd7e939efe95",
+      "title": "2026 Year in Review",
+      "url": "https://eugeneyan.com/writing/2026-review",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Eugene Yan"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "d09fa87d493b",
+      "title": "How to influence your coworker's agents",
+      "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-agent"
+    },
+    {
+      "id": "e08f68b6135e",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-26T02:58:50.338582+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "eddff2dabc4b",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    },
+    {
+      "id": "f675255282e7",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "date": "2026-12-26",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "量子位"
+      ],
+      "platform": "博客",
+      "first_seen": "2026-12-26T02:58:50.338582+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-other"
+    },
+    {
+      "id": "45cdc552181d",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "date": "2026-12-27",
+      "domain": "AI",
+      "topic_id": "s-ai-on-device-capability-and-speed",
+      "sources": [
+        "Hacker News · AI讨论"
+      ],
+      "platform": "社区",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-model"
+    },
+    {
+      "id": "63ff82b1c011",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2",
+      "date": "2026-12-27",
+      "domain": "AI",
+      "topic_id": "other-ai",
+      "sources": [
+        "Latent Space"
+      ],
+      "platform": "通讯",
+      "first_seen": "2026-12-27T02:33:52.521237+00:00",
+      "last_seen": "2026-12-27T02:33:52.521237+00:00",
+      "category_id": "ai-eval"
+    }
+  ],
+  "total_items": 317,
+  "total_sources": 26,
+  "channel": "social",
+  "date_basis": "公开内容发布日期",
+  "directions": [
+    {
+      "id": "sport-other",
+      "domain": "运动科学",
+      "title": "运动科学综合",
+      "change": "最近收录：Do we gain weight at Christmas, and does it ever come off?",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 2,
+      "evidence": [
+        {
+          "id": "69cb25618b3d",
+          "title": "Celebrating the Life of Dr. Peter Mundy",
+          "url": "https://www.hawkindynamics.com/blog/celebrating-the-life-of-dr.-peter-mundy",
+          "date": "2026-12-23",
+          "domain": "运动科学",
+          "topic_id": "sport-other",
+          "sources": [
+            "Hawkin Dynamics"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-23T03:19:02.434916+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "Celebrating the Life of Dr. Peter Mundy",
+          "note": ""
+        },
+        {
+          "id": "afbadc5dfbee",
+          "title": "Should athletes use GLP-1 drugs?",
+          "url": "https://www.mysportscience.com/post/should-athletes-use-glp-1-drugs",
+          "date": "2026-12-25",
+          "domain": "运动科学",
+          "topic_id": "sport-other",
+          "sources": [
+            "Asker Jeukendrup"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-26T02:58:50.338582+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "Should athletes use GLP-1 drugs?",
+          "note": ""
+        },
+        {
+          "id": "ea18078f237d",
+          "title": "Do we gain weight at Christmas, and does it ever come off?",
+          "url": "https://www.mysportscience.com/post/festive_season_body_weight",
+          "date": "2026-12-25",
+          "domain": "运动科学",
+          "topic_id": "sport-other",
+          "sources": [
+            "Asker Jeukendrup"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-25T03:04:42.827687+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "Do we gain weight at Christmas, and does it ever come off?",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "health-pain",
+      "domain": "运动健康",
+      "title": "疼痛、肌腱与组织负荷",
+      "change": "最近收录：The pacemaker that was mistaken for a trigger point [3m]",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 2,
+      "evidence": [
+        {
+          "id": "0c991253238a",
+          "title": "Does fascial release therapy work? Because it sure can hurt! [4m]",
+          "url": "https://www.painscience.com/blog/does-fascial-release-therapy-work.html",
+          "date": "2026-12-18",
+          "domain": "运动健康",
+          "topic_id": "health-pain",
+          "sources": [
+            "Paul Ingraham / PainScience"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-20T01:55:07.586840+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "Does fascial release therapy work? Because it sure can hurt! [4m]",
+          "note": ""
+        },
+        {
+          "id": "b75c27ddf0c1",
+          "title": "Assessing and Managing In-Season Proximal Hamstring Tendinopathy",
+          "url": "https://www.sportsinjurybulletin.com/diagnose-treat/assessing-and-managing-in-season-proximal-hamstring-tendinopathy",
+          "date": "2026-12-19",
+          "domain": "运动健康",
+          "topic_id": "health-pain",
+          "sources": [
+            "Sports Injury Bulletin"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-19T02:08:25.332963+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "Assessing and Managing In-Season Proximal Hamstring Tendinopathy",
+          "note": ""
+        },
+        {
+          "id": "7bf5ff44fc60",
+          "title": "The pacemaker that was mistaken for a trigger point [3m]",
+          "url": "https://www.painscience.com/blog/pacemaker-that-was-mistaken-for-a-trigger-point.html",
+          "date": "2026-12-23",
+          "domain": "运动健康",
+          "topic_id": "health-pain",
+          "sources": [
+            "Paul Ingraham / PainScience"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-24T03:14:32.990190+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "The pacemaker that was mistaken for a trigger point [3m]",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "ai-eval",
+      "domain": "AI",
+      "title": "评测、数据与可靠性",
+      "change": "最近收录：Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "meaning": "",
+      "confidence": "",
+      "confidence_reason": "",
+      "kind": "reading_path",
+      "source_count": 3,
+      "evidence": [
+        {
+          "id": "cd7e939efe95",
+          "title": "2026 Year in Review",
+          "url": "https://eugeneyan.com/writing/2026-review",
+          "date": "2026-12-26",
+          "domain": "AI",
+          "topic_id": "ai-eval",
+          "sources": [
+            "Eugene Yan"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-27T02:33:52.521237+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "2026 Year in Review",
+          "note": ""
+        },
+        {
+          "id": "eddff2dabc4b",
+          "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+          "url": "https://www.qbitai.com/2026/12/519644.html",
+          "date": "2026-12-26",
+          "domain": "AI",
+          "topic_id": "ai-eval",
+          "sources": [
+            "量子位"
+          ],
+          "platform": "博客",
+          "first_seen": "2026-12-27T02:33:52.521237+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+          "note": ""
+        },
+        {
+          "id": "63ff82b1c011",
+          "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+          "url": "https://latent.space/p/goodfire-2",
+          "date": "2026-12-27",
+          "domain": "AI",
+          "topic_id": "ai-eval",
+          "sources": [
+            "Latent Space"
+          ],
+          "platform": "通讯",
+          "first_seen": "2026-12-27T02:33:52.521237+00:00",
+          "last_seen": "2026-12-27T02:33:52.521237+00:00",
+          "label": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "topic_mode": "ai",
+  "topic_analysis": {
+    "generated_at": "2026-12-28T07:50:35+08:00",
+    "generated_by": "ChatGPT",
+    "source_fingerprint": "fd791270ca2802c6c1f1fab2a9180bb00dbeda0d9c7d4de52d45d7389bc97f6d",
+    "input_items": 317,
+    "grouped_items": 6
+  }
+}
