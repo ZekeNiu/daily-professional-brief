@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:50:35+08:00",
+  "channels": {
+    "journal": {
+      "source_fingerprint": "92a2fe6f670951f7ea4d54de89e4466f04634ac7a3b1de600ccdea3cd64d2143",
+      "topics": [
+        {
+          "id": "j-sport-measurement-construct-validity",
+          "domain": "运动科学",
+          "label": "现场测量必须验证任务与有效数据率",
+          "summary": "设备选型与纵向复测要分开判断：腕式心率的高相关会掩盖分场景偏差，三维超声的高一致性也不等于小幅肌肉变化可检出。",
+          "confidence": "中",
+          "confidence_reason": "两种独立验证分别给出任务相关的误差、缺失率或最小可检测变化。",
+          "item_ids": [
+            "3fde0e9ec4fe",
+            "2af59c8b1ead",
+            "da48d58ff14c",
+            "1771071e6acf",
+            "89ee3068c241",
+            "e74c47a203f9",
+            "255c7f92b361",
+            "0b67d398185e",
+            "9714948b4b5c",
+            "434554af8624",
+            "4b6a2d67b46c",
+            "3992c31afcf9",
+            "13afc8a0df5c"
+          ],
+          "summary_refs": [
+            "3992c31afcf9",
+            "13afc8a0df5c"
+          ]
+        },
+        {
+          "id": "j-sport-training-transfer-task-match",
+          "domain": "运动科学",
+          "label": "训练迁移取决于任务匹配",
+          "summary": "训练收益需用目标任务验收：对比与复合训练相对仅专项训练的冲刺证据较稳定，青训神经肌肉干预则改善了认知抑制测验而未明确改善敏捷。",
+          "confidence": "中",
+          "confidence_reason": "Meta分析按对照类型分层，小样本青训随机试验区分了认知和敏捷结局。",
+          "item_ids": [
+            "0f235211935b",
+            "206f195186dc",
+            "394375bce843",
+            "f2859ecf4848",
+            "9404be40b1f6",
+            "ddbd91215eaa"
+          ],
+          "summary_refs": [
+            "9404be40b1f6",
+            "ddbd91215eaa"
+          ]
+        },
+        {
+          "id": "j-ai-evaluation-realism",
+          "domain": "AI",
+          "label": "评测需要恢复真实互动条件",
+          "summary": "用户叙事、澄清机会和反复异议会改变评测结果。医疗对话实验尤其表明：首轮建议达标，也应测后续会不会撤回安全建议。",
+          "confidence": "高",
+          "confidence_reason": "独立的互动评测研究与医生评价的模拟医疗对话共同支持从静态题目转向多轮压力测试。",
+          "item_ids": [
+            "5b91da256f36",
+            "945434b71ed2",
+            "bf5f8fe807f5"
+          ],
+          "summary_refs": [
+            "5b91da256f36",
+            "945434b71ed2",
+            "bf5f8fe807f5"
+          ]
+        }
+      ],
+      "remove_topic_ids": []
+    },
+    "social": {
+      "source_fingerprint": "fd791270ca2802c6c1f1fab2a9180bb00dbeda0d9c7d4de52d45d7389bc97f6d",
+      "topics": [
+        {
+          "id": "s-ai-on-device-capability-and-speed",
+          "domain": "AI",
+          "label": "端侧模型分开验证能力与速度",
+          "summary": "Epoch AI用固定内存级别比较开放模型能力追赶，Liquid AI用固定量化模型和设备比较解码吞吐；采购或部署时需要同时测真实任务成功率和本机时延。",
+          "confidence": "中",
+          "confidence_reason": "独立纵向能力分析和厂商受控吞吐测试测的是不同维度；两者不是同设备同任务的联合验证。",
+          "item_ids": [
+            "67626c11204e",
+            "45cdc552181d"
+          ],
+          "summary_refs": [
+            "67626c11204e",
+            "45cdc552181d"
+          ]
+        }
+      ],
+      "remove_topic_ids": []
+    }
+  }
+}
