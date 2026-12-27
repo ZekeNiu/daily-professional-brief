@@ -156,5 +156,75 @@
     "status": "reported",
     "reviewed_on": "2026-12-21",
     "reason": "进入2026-12-21专业资讯周报社媒热点。"
+  },
+  "https://complementarytraining.com/philosophy-behind-agile-periodization-phenomena-theories-and-models-part-3": {
+    "version": "c49953493d122af351a1",
+    "status": "reported",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "描述、预测和改变表现是三种不同任务，不能共用一个判断。"
+  },
+  "https://www.mysportscience.com/post/should-athletes-use-glp-1-drugs": {
+    "version": "75f008f4908182867339",
+    "status": "reported",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "肥胖治疗研究的体重结果不能回答体重级别项目的表现问题。"
+  },
+  "https://blogs.bmj.com/bjsm/2026/12/23/smallest-worthwhile-effect-of-anterior-cruciate-ligament-reconstruction": {
+    "version": "c09bcaa6e2d26d9ad432",
+    "status": "reported",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "更好的膝功能与更大的返赛机会，在决策者眼里不是同一种收益。"
+  },
+  "https://blogs.bmj.com/bjsm/2026/12/23/forward-momentum-a-stakeholder-event-turning-priorities-into-action-for-movement-across-preconception-pregnancy-and-postpartum": {
+    "version": "863ae3795dc650d35a5d",
+    "status": "reported",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "爱尔兰跨部门讨论把孕产运动支持拆成统一信息、专业能力和转介协作。"
+  },
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+    "version": "5fd8255362fb3fa81cd2",
+    "status": "reported",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "按该机构综合指数，能在48GB笔记本上运行的开放模型平均约11.2个月追平旧前沿分数。"
+  },
+  "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep": {
+    "version": "84987573762a0ad951e5",
+    "status": "reported",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "由代理生成工作流原型，可以把敏感记录留在现成系统，只接管项目支持。"
+  },
+  "https://www.scienceforsport.com/new-blood-lactate-testing-technology": {
+    "version": "ad32386cde33a7a61144",
+    "status": "defer",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2026-12-29",
+    "reason": "通讯索引核对了日期，但正文不可访问，未核实乳酸设备原始验证。"
+  },
+  "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": {
+    "version": "d3f341f8362ebd64cd84",
+    "status": "not_selected",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "原始技术案例已归期刊，不跨栏重复报道。"
+  },
+  "https://sspai.com/post/121513": {
+    "version": "7d12f1a297fc4856b991",
+    "status": "not_selected",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "同一混元版本已采用官方模型卡报道，不重复聚合简讯。"
+  },
+  "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F": {
+    "version": "d251e184ab28c1f73655",
+    "status": "not_selected",
+    "reviewed_on": "2026-12-28",
+    "revisit_on": "2027-01-04",
+    "reason": "同一项Science研究归期刊，不在社媒重复报道。"
   }
 }

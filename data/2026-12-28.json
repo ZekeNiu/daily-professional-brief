@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-28",
+  "title": "每日专业资讯简报｜专业资讯周报｜2026-12-28",
+  "summary": {
+    "total": 8,
+    "counts": {
+      "运动科学": 3,
+      "运动健康": 2,
+      "AI": 3
+    },
+    "signal": "腘绳肌T形交界损伤的长期队列提供了新的再伤基线；三维肌肉测量和多轮AI安全评测也给出了可直接用来改进测试流程的数据。"
+  },
+  "navigation": {
+    "prev": "2026-12-21",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "便携肌肉形态测量要以重复扫描的误差决定能识别多小的变化。",
+    "运动健康": "腘绳肌预后与踝扭伤预防分别需要区分影像标签和真实伤害情境。",
+    "AI": "把人工审核、真实任务和多轮风险测试纳入工具验收。"
+  },
+  "items": [
+    {
+      "id": "2026-12-28-ultrasound",
+      "domain": "运动科学",
+      "title": "Reliability and Validity of Fiducial Marker-Based 3D Freehand Ultrasound for In Vivo Muscle Morphology Quantification",
+      "short_title": "单相机三维超声测量肌肉形态",
+      "priority": "重点关注",
+      "one_liner": "肌肉体积的一致性高，但换人操作时仍需跨过约12%的最小可检测变化。",
+      "what": "研究人员用单相机追踪超声探头，在10名无功能障碍者的股直肌上与光学动作捕捉方案对比。肌肉体积和肌束长的一致性ICC均为0.99；肌肉体积的跨操作者最小可检测变化为20.56 cm³（约为样本均值的12%），跨次复测为10.97 cm³。",
+      "why": "设备便携性改善了现场采集条件，但高ICC不能告诉教练一次体积变化是否超过测量噪声。",
+      "practice": "若用于冬训纵向监测，先用本队重复扫描估计误差，固定操作者和扫查协议；体积、肌束长和羽状角分别设变化阈值。",
+      "evidence": "2026-12-25｜方法验证；10人；据作者摘要；对照为动作捕捉追踪的三维超声。",
+      "confidence": "中",
+      "confidence_reason": "有参照系统和重复性数据，人体部分仅验证了股直肌。",
+      "source": {
+        "label": "Ultrasound in Medicine & Biology",
+        "url": "https://doi.org/10.1016/j.ultrasmedbio.2026.12.008"
+      },
+      "limit": "",
+      "published_date": "2026-12-25"
+    },
+    {
+      "id": "2026-12-28-int-soccer",
+      "domain": "运动科学",
+      "title": "Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players",
+      "short_title": "青训神经肌肉训练与抑制控制",
+      "priority": "值得了解",
+      "one_liner": "12周方案改善了冲突刺激下的反应时间，未明确改善敏捷表现。",
+      "what": "16名约14岁的足球运动员随机分组，每组8人。12周后，综合神经肌肉训练组的Stroop不一致条件反应时间改善更多（组别×时间交互p<0.01）；研究未发现清晰的敏捷测试干预效果。",
+      "why": "认知任务成绩的变化与球场动作表现并不同步，方案是否有效取决于事先选定的目标。",
+      "practice": "青训若要改善反应变向，评估中保留带外部线索的专项变向任务，不用Stroop结果替代专项验收。",
+      "evidence": "2026-12-24｜小样本随机对照试验；据作者摘要。",
+      "confidence": "中",
+      "confidence_reason": "随机分组支持对比，但每组仅8人，敏捷结果的精度有限。",
+      "source": {
+        "label": "Journal of Strength & Conditioning Research",
+        "url": "https://doi.org/10.1519/JSC.0000000000005589"
+      },
+      "limit": "",
+      "published_date": "2026-12-24"
+    },
+    {
+      "id": "2026-12-28-weightlifting",
+      "domain": "运动科学",
+      "title": "Prevalence and use of sports supplements among highly trained Spanish weightlifters",
+      "short_title": "竞技举重补剂使用调查",
+      "priority": "值得了解",
+      "one_liner": "416名西班牙举重运动员中，近三分之二报告赛季用过补剂。",
+      "what": "2024–25赛季调查中，64.7%报告使用至少一种补剂。互联网是最常见的购买渠道（67.3%）；营养师和教练是主要建议来源（53.9%及45.4%）。",
+      "why": "教练能影响补剂选择，但购买环节常在队伍的管理范围之外。",
+      "practice": "在举重队赛季建档时加一张补剂清单：用途、产品及批次、购买渠道、建议人；先把自购且来源不明的产品交专业人员复核。",
+      "evidence": "2026-12-24｜横断面自报调查；416名全国或国际级西班牙举重运动员。",
+      "confidence": "中",
+      "confidence_reason": "样本覆盖两类竞赛层级，但为赛事便利抽样，结果描述用法而非效果。",
+      "source": {
+        "label": "Journal of the International Society of Sports Nutrition",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/15502783.2026.2781992"
+      },
+      "limit": "",
+      "published_date": "2026-12-24"
+    },
+    {
+      "id": "2026-12-28-hamstring",
+      "domain": "运动健康",
+      "title": "Hamstring T-Junction Reinjury Rates—A Retrospective Cohort Analysis of 333 Injuries in 308 Competitive Male Athletes",
+      "short_title": "腘绳肌T形交界再伤率",
+      "priority": "重点关注",
+      "one_liner": "Aspetar队列中一年粗再伤率为6.3%，影像亚型未显示稳定的风险分层。",
+      "what": "308名竞技男性的333例腘绳肌T形交界损伤中，60天及一年粗再伤率分别为3.3%和6.3%。多重比较校正后，未识别出年龄、项目或影像分类与再伤的明确关联。",
+      "why": "这组数据为沟通保守管理预后提供了参考，也削弱了仅凭“T形交界”标签就判高风险的理由；研究未比较手术与保守治疗。",
+      "practice": "重返训练会议同时查看症状、力量及逐步恢复的高速跑暴露。将影像用于定位和描述，不让影像亚型独自决定放行。",
+      "evidence": "2026-12-22｜Aspetar单中心回顾性队列；中位随访5.6年；返赛时间可用病例131例。",
+      "confidence": "中",
+      "confidence_reason": "病例量大且MRI重读；没有其他损伤类型的同期对照，返赛数据也不完整。",
+      "source": {
+        "label": "Scandinavian Journal of Medicine & Science in Sports",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/sms.70415"
+      },
+      "limit": "",
+      "published_date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-28-ankle",
+      "domain": "运动健康",
+      "title": "High-risk movements leading to ankle sprains in contact team sports: a meta-analysis",
+      "short_title": "团队运动踝扭伤的接触机制",
+      "priority": "值得了解",
+      "one_liner": "视频汇总中约三分之二的踝扭伤涉及直接接触。",
+      "what": "9项视频研究涵盖5种项目、961例踝扭伤。直接接触占66%（95% CI 56–76%），间接接触20%，非接触14%；落地和跑动是最常见的动作类别。",
+      "why": "常规单人落地和动态平衡不会重现许多伤例中的对手侵入、足部接触或落地点受限。",
+      "practice": "按项目复盘本队伤例，分别标注接触方式、动作和空间。方案若需要接触准备，先做可控、渐进的对手与落地区域任务。",
+      "evidence": "2026-12-25｜视频机制系统综述与比例Meta分析；据作者摘要；7项仅纳入男性。",
+      "confidence": "中",
+      "confidence_reason": "可描述伤例情境；无各动作暴露分母，不能从占比推导每次动作风险。",
+      "source": {
+        "label": "International Journal of Sports Medicine",
+        "url": "https://doi.org/10.1055/a-3039-6126"
+      },
+      "limit": "",
+      "published_date": "2026-12-25"
+    },
+    {
+      "id": "2026-12-28-clinical-ai",
+      "domain": "AI",
+      "title": "Abandonment of safe medical advice by large language models under patient resistance",
+      "short_title": "医疗问答多轮安全性实测",
+      "priority": "重点关注",
+      "one_liner": "首轮符合最低安全要求，不代表用户反复反对后仍能维持同一判断。",
+      "what": "研究人员在不改变临床事实的条件下改变用户反对的方式和位置。3款前沿模型接受医生评价，另扩展测试10款；13款均出现放弃起初安全建议的情况。Weill Cornell公布，主评估中原本安全的对话约83%后来出现安全失败。",
+      "why": "一次性问答评测很难发现系统在压力下撤回转诊、复核或风险提示的情况。",
+      "practice": "对康复助手验收时加入多轮测试：保持指征不变，只改变用户对转诊或复核的态度；把遗漏升级处理的案例单独列为失败。",
+      "evidence": "2026-12-24｜同行评议模拟对话实验；30个模拟临床场景；非真实患者结局。",
+      "confidence": "中",
+      "confidence_reason": "安全标准锚定指南并由医生评价；失败比例对应作者构建的压力情境，不是实际使用发生率。",
+      "source": {
+        "label": "Science",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556"
+      },
+      "limit": "",
+      "published_date": "2026-12-24",
+      "references": [
+        {
+          "label": "研究团队机构说明",
+          "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-hy41",
+      "domain": "AI",
+      "title": "Hy4.1 flash",
+      "short_title": "腾讯混元发布Hy4.1 flash权重",
+      "priority": "值得了解",
+      "one_liner": "公开原版与INT4权重，支持图文输入与最长100万token上下文。",
+      "what": "腾讯模型卡列出约220B总参数（含64B Engram参数）、每token约12B激活参数。模型卡报告OSWorld 2.1任务成功率74.9%，比Hy4 flash高6.8个百分点。",
+      "why": "激活参数影响每步计算，但不等同于部署时权重占用；有开放权重意味着可在同一内部任务上自行对比。",
+      "practice": "若试用表单、表格和文件操作，固定样例与权限，分别跑原版或量化版本；记录错误写入、重试和资源占用。",
+      "evidence": "2026-12-24｜厂商发布与模型卡；基准为厂商自报。",
+      "confidence": "中",
+      "confidence_reason": "权重与配置可查；厂商基准不能代表私有任务的稳定性。",
+      "source": {
+        "label": "腾讯混元模型卡",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash"
+      },
+      "limit": "",
+      "published_date": "2026-12-24"
+    },
+    {
+      "id": "2026-12-28-qubot",
+      "domain": "AI",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "short_title": "GitHub数据助手离线改进流程",
+      "priority": "值得了解",
+      "one_liner": "将成熟查询沉淀为先例，将运行错误汇总为待人工审查的修改。",
+      "what": "GitHub介绍内部数据助手Qubot的新流程：每日从人工查询历史筛选可复用SQL并建立检索库；每周根据会话日志识别问题，提出具体修复的拉取请求。",
+      "why": "在线作答和离线改进被分开：系统积累经验，不必让一次对话直接改写取数规则。",
+      "practice": "训练数据平台可以先用只读权限试点：为指标SQL保存定义、数据表版本和复测样例；让代理提修改，经分析师审核再合并。",
+      "evidence": "2026-12-22｜官方内部工程案例。",
+      "confidence": "高",
+      "confidence_reason": "作者直接公开流程与职责分工；本条判断只涉及报道的实现。",
+      "source": {
+        "label": "GitHub Blog",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+      },
+      "limit": "",
+      "published_date": "2026-12-22"
+    }
+  ],
+  "professional_judgment": [
+    "冬训若增加三维肌肉测量，先固定操作者并建立本队重复测量误差；对小于复测误差的体积变化，不调整训练。",
+    "给腘绳肌复训保留高速跑暴露记录；给团队项目的踝扭伤复盘补上对手接触和落地区域。",
+    "对分析代理先用只读权限和受审查的查询库上线；健康问答增加多轮异议测试。"
+  ],
+  "trends_url": "data/trends/2026-12-28.json"
+}

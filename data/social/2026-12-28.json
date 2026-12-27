@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-28",
+  "title": "每日专业资讯简报｜专业资讯周报｜2026-12-28",
+  "summary": {
+    "total": 6,
+    "counts": {
+      "运动科学": 2,
+      "运动健康": 2,
+      "AI": 2
+    },
+    "signal": "从测力画像、ACL手术偏好到本地模型选型，本期实用讨论分别给出了验证专项结局、记录个人目标和用真实任务试机的办法。"
+  },
+  "navigation": {
+    "prev": "2026-12-21",
+    "next": null
+  },
+  "section_notes": {
+    "运动科学": "画像指出测试差异，专项任务才检验训练是否改变了表现。",
+    "运动健康": "医疗决策记录运动员自己的获益门槛，服务交付则明确咨询和转介角色。",
+    "AI": "先验证离线能力和低权限原型，再决定哪些数据值得接入。"
+  },
+  "items": [
+    {
+      "id": "2026-12-28-3c16869f8053",
+      "domain": "运动科学",
+      "title": "Philosophy Behind Agile Periodization: Phenomena, Theories, and Models – Part 3",
+      "short_title": "测力画像不能直接开训练处方",
+      "priority": "重点关注",
+      "one_liner": "描述、预测和改变表现是三种不同任务，不能共用一个判断。",
+      "what": "作者以等长大腿中段拉（IMTP）和对抗表现举例：分数可描述差异或预测对抗成功，但体重、位置、技术等也可能解释关系。作者也讨论了力—速度画像给出的所谓失衡。",
+      "why": "这个区分能避免报告把好用的筛选指标自动写成已验证的训练靶点。",
+      "practice": "在个体训练建议里分别标明：测到了什么、为何推测它是短板、用哪个专项结局检验训练是否奏效。",
+      "evidence": "教练方法评论；以例子说明因果推断问题。",
+      "confidence": "中",
+      "confidence_reason": "例子直接适用于队内报告，文章不提供新的干预比较。",
+      "source": {
+        "label": "Mladen Jovanović",
+        "url": "https://complementarytraining.com/philosophy-behind-agile-periodization-phenomena-theories-and-models-part-3"
+      },
+      "limit": "",
+      "published_date": "2026-12-24",
+      "author": "Mladen Jovanović",
+      "platform": "Complementary Training 博客"
+    },
+    {
+      "id": "2026-12-28-afbadc5dfbee",
+      "domain": "运动科学",
+      "title": "Should athletes use GLP-1 drugs?",
+      "short_title": "运动员控重与GLP-1讨论",
+      "priority": "值得了解",
+      "one_liner": "肥胖治疗研究的体重结果不能回答体重级别项目的表现问题。",
+      "what": "作者把一般人群减重试验与运动员实际问题分开，提出能量摄入、碳水补给、蛋白质摄入及胃排空可能改变训练和比赛供能。文中多项机制数据来自静息测量。",
+      "why": "减轻体重并不自动改善功率体重比；如果训练质量下降或补给做不进去，体重下降也可能损害备赛。",
+      "practice": "队内控重讨论同时记录体重变化、训练输出和进食执行情况；药物适应证和使用问题由队医评估。",
+      "evidence": "运动营养专家文章；引用一般人群试验和综述，无新的运动员干预。",
+      "confidence": "中",
+      "confidence_reason": "转述集中在队伍管理的实际问题；未据外部人群数据估计运动成绩。",
+      "source": {
+        "label": "Asker Jeukendrup",
+        "url": "https://www.mysportscience.com/post/should-athletes-use-glp-1-drugs"
+      },
+      "limit": "",
+      "published_date": "2026-12-25",
+      "author": "Asker Jeukendrup",
+      "platform": "mysportscience 博客"
+    },
+    {
+      "id": "2026-12-28-f47337cca0de",
+      "domain": "运动健康",
+      "title": "Smallest worthwhile effect of anterior cruciate ligament reconstruction",
+      "short_title": "ACL重建：患者怎样权衡获益",
+      "priority": "重点关注",
+      "one_liner": "更好的膝功能与更大的返赛机会，在决策者眼里不是同一种收益。",
+      "what": "博客解读澳大利亚92名休闲或竞技运动参与者的情景调查：相对单独康复，认为手术值得的功能额外改善中位数为12%，返赛情景为41%。参与者不限于ACL伤者。",
+      "why": "调查反映的是权衡门槛，不是术后提高幅度；同一人也可能对日常功能和回到原竞技水平有不同要求。",
+      "practice": "会诊时分开问功能目标与返赛目标，用绝对概率和时间代价说明方案，再记录运动员本人愿意接受的交换条件。",
+      "evidence": "作者团队博客；原研究为假设情景中的获益—负担权衡调查。",
+      "confidence": "中",
+      "confidence_reason": "原文有明确样本与情景，但群体中位数不是个体手术指征。",
+      "source": {
+        "label": "BJSM Blog",
+        "url": "https://blogs.bmj.com/bjsm/2026/12/23/smallest-worthwhile-effect-of-anterior-cruciate-ligament-reconstruction"
+      },
+      "limit": "",
+      "published_date": "2026-12-23",
+      "author": "BJSM Blog",
+      "platform": "研究解读博客",
+      "references": [
+        {
+          "label": "原研究",
+          "url": "https://doi.org/10.1016/j.jphys.2026.05.006"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-9cec97f81bdf",
+      "domain": "运动健康",
+      "title": "Forward Momentum: A Stakeholder Event Turning Priorities into Action for Movement Across Preconception, Pregnancy and Postpartum.",
+      "short_title": "孕产运动支持如何落地",
+      "priority": "值得了解",
+      "one_liner": "爱尔兰跨部门讨论把孕产运动支持拆成统一信息、专业能力和转介协作。",
+      "what": "12月23日公开的实施报告总结6月在Ulster University举行的工作坊。25位参与者包括有相关生活经验者、产科团队、物理治疗师、运动从业者等；报告聚焦如何将已有运动指导转换成可持续的服务。",
+      "why": "发布指南与实际得到指导之间存在流程落差；当建议来自多个角色时，谁答复、谁转介应写清。",
+      "practice": "团队可先做一页流程卡，列清日常运动咨询、症状处理与转介的责任角色，并与使用者共同试读。",
+      "evidence": "利益相关方工作坊后续报告；不是新指南或实施效果试验。",
+      "confidence": "低",
+      "confidence_reason": "具体提出实施方向，但未验证服务覆盖或健康结局。",
+      "source": {
+        "label": "Elizabeth Deery 等／BJSM Blog",
+        "url": "https://blogs.bmj.com/bjsm/2026/12/23/forward-momentum-a-stakeholder-event-turning-priorities-into-action-for-movement-across-preconception-pregnancy-and-postpartum"
+      },
+      "limit": "",
+      "published_date": "2026-12-23",
+      "author": "Elizabeth Deery 等／BJSM Blog",
+      "platform": "实施经验博客"
+    },
+    {
+      "id": "2026-12-28-45cdc552181d",
+      "domain": "AI",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "short_title": "可在笔记本运行的开放模型追赶速度",
+      "priority": "值得了解",
+      "one_liner": "按该机构综合指数，能在48GB笔记本上运行的开放模型平均约11.2个月追平旧前沿分数。",
+      "what": "Epoch AI对2024年起的前沿与笔记本级开放权重模型分数作纵向比较，并在一台48GB MacBook Pro上用三个候选跑了一个编码代理任务。",
+      "why": "这一比较提供了离线部署的选型起点，但综合分数并不替代对长上下文、工具权限或特定任务的检验。",
+      "practice": "先选一批适合离线的脚本、脱敏文件或结构化提取任务，对比本机和云端的完成率、耗时及人工复查量。",
+      "evidence": "独立基准纵向分析；附小规模本机实测。",
+      "confidence": "中",
+      "confidence_reason": "分数定义和硬件可查，单项实测不是对所有代理能力的验证。",
+      "source": {
+        "label": "Avery Yen／Epoch AI",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      },
+      "limit": "",
+      "published_date": "2026-12-26",
+      "author": "Avery Yen／Epoch AI",
+      "platform": "独立研究机构分析"
+    },
+    {
+      "id": "2026-12-28-b39a1e6e406b",
+      "domain": "AI",
+      "title": "Machines I Built in My Sleep",
+      "short_title": "用代理搭建低权限教学工具",
+      "priority": "值得了解",
+      "one_liner": "由代理生成工作流原型，可以把敏感记录留在现成系统，只接管项目支持。",
+      "what": "作者让Claude搭建课程工具原型，随后改为只支持学生项目，正式记录仍在Canvas。新原型计划做反思提示、模拟客户对话和同伴反馈整理；发文时还未实际授课。",
+      "why": "案例中可借鉴的是拆分职责：把需要保护的主系统和能快速试错的教练辅助环节分开。",
+      "practice": "体能培训可先用虚构数据搭建反馈工具，验证能否改善教练追问质量，再决定是否接入真实记录。",
+      "evidence": "作者自述的原型开发案例。",
+      "confidence": "中",
+      "confidence_reason": "设计与取舍有直接描述；教学效果尚未测量。",
+      "source": {
+        "label": "Ethan Mollick",
+        "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+      },
+      "limit": "",
+      "published_date": "2026-12-21",
+      "author": "Ethan Mollick",
+      "platform": "One Useful Thing 通讯"
+    }
+  ],
+  "professional_judgment": [
+    "队内报告把“哪些指标提示问题”和“用哪项专项表现验收”分开写，避免把预测信号当成训练靶点。",
+    "试跑运动数据助手时，先用脱敏或虚构样例，正式记录继续存放在原系统。"
+  ],
+  "version": 1,
+  "observed_at": "2026-12-28T07:49:36+08:00",
+  "trends_url": "data/social/trends/2026-12-28.json"
+}
