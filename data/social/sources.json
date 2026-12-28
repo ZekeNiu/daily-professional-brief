@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-27T02:33:52.521237+00:00",
+  "checked_at": "2026-12-28T02:51:05.928036+00:00",
   "total": 88,
-  "feeds_connected": 48,
+  "feeds_connected": 49,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -464,8 +464,8 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://www.sportsmith.co/feed/",
       "recent_items": 0
     },
     {
@@ -542,8 +542,8 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://www.strongerbyscience.com/feed/",
       "recent_items": 0
     },
     {
@@ -568,7 +568,7 @@
       "kind": "工具团队",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
+      "status": "homepage_only",
       "feed_url": null,
       "recent_items": 0
     },
@@ -763,8 +763,8 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://e3rehab.com/feed/",
       "recent_items": 0
     },
     {
@@ -776,9 +776,9 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://www.barbellmedicine.com/feed/",
+      "recent_items": 1
     },
     {
       "id": "painscience",
@@ -895,7 +895,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.interconnects.ai/feed",
-      "recent_items": 3
+      "recent_items": 2
     },
     {
       "id": "the-gradient",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 32
+      "recent_items": 28
     },
     {
       "id": "anthropic",
@@ -958,9 +958,9 @@
       "kind": "官方团队",
       "platform": "公开发布",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://deepmind.google/blog/rss.xml",
-      "recent_items": 6
+      "status": "homepage_only",
+      "feed_url": null,
+      "recent_items": 0
     },
     {
       "id": "google-ai",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 30
+      "recent_items": 29
     },
     {
       "id": "bair",
@@ -1051,7 +1051,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
-      "recent_items": 4
+      "recent_items": 2
     },
     {
       "id": "tim-dettmers",
@@ -1088,8 +1088,8 @@
       "kind": "专业作者",
       "platform": "通讯",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://importai.substack.com/feed",
+      "status": "unavailable",
+      "feed_url": null,
       "recent_items": 0
     },
     {
@@ -1101,9 +1101,9 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://thesequence.substack.com/feed",
-      "recent_items": 8
+      "status": "unavailable",
+      "feed_url": null,
+      "recent_items": 0
     },
     {
       "id": "allenai",
@@ -1127,7 +1127,7 @@
       "kind": "专业媒体",
       "platform": "通讯",
       "language": "en",
-      "status": "homepage_only",
+      "status": "unavailable",
       "feed_url": null,
       "recent_items": 0
     },
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 3
+      "recent_items": 4
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 2
+      "recent_items": 5
     },
     {
       "id": "reddit-ml",
