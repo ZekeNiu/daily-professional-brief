@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T04:38:40.217404+00:00",
+  "checked_at": "2026-12-30T03:30:33.773289+00:00",
   "total": 88,
   "feeds_connected": 50,
   "sources": [
@@ -557,7 +557,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://gabbettperformance.com.au/feed/",
-      "recent_items": 0
+      "recent_items": 1
     },
     {
       "id": "hrv4training",
@@ -895,7 +895,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.interconnects.ai/feed",
-      "recent_items": 1
+      "recent_items": 2
     },
     {
       "id": "the-gradient",
@@ -921,7 +921,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://huggingface.co/blog/feed.xml",
-      "recent_items": 9
+      "recent_items": 7
     },
     {
       "id": "openai",
@@ -934,7 +934,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://openai.com/news/rss.xml",
-      "recent_items": 23
+      "recent_items": 19
     },
     {
       "id": "anthropic",
@@ -960,7 +960,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://deepmind.google/blog/rss.xml",
-      "recent_items": 6
+      "recent_items": 4
     },
     {
       "id": "google-ai",
@@ -1038,7 +1038,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://vercel.com/atom",
-      "recent_items": 25
+      "recent_items": 20
     },
     {
       "id": "bair",
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 3
+      "recent_items": 4
     },
     {
       "id": "csss",
