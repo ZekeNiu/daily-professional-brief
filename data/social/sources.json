@@ -1,7 +1,7 @@
 {
-  "checked_at": "2027-01-01T03:48:18.173664+00:00",
+  "checked_at": "2027-01-02T03:29:02.166752+00:00",
   "total": 88,
-  "feeds_connected": 47,
+  "feeds_connected": 49,
   "sources": [
     {
       "id": "martin-buchheit",
@@ -326,7 +326,7 @@
       ],
       "status": "feed_ok",
       "feed_url": "https://simonwillison.net/atom/everything/",
-      "recent_items": 30
+      "recent_items": 29
     },
     {
       "id": "ethan-mollick",
@@ -434,7 +434,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://magazine.sebastianraschka.com/feed",
-      "recent_items": 4
+      "recent_items": 3
     },
     {
       "id": "jeremy-howard",
@@ -542,8 +542,8 @@
       "kind": "专业媒体",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://www.strongerbyscience.com/feed/",
       "recent_items": 0
     },
     {
@@ -763,8 +763,8 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
+      "status": "feed_ok",
+      "feed_url": "https://e3rehab.com/feed/",
       "recent_items": 0
     },
     {
@@ -776,9 +776,9 @@
       "kind": "临床团队",
       "platform": "博客",
       "language": "en",
-      "status": "unavailable",
-      "feed_url": null,
-      "recent_items": 0
+      "status": "feed_ok",
+      "feed_url": "https://www.barbellmedicine.com/feed/",
+      "recent_items": 1
     },
     {
       "id": "painscience",
@@ -856,7 +856,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.sportsinjurybulletin.com/feed/",
-      "recent_items": 2
+      "recent_items": 0
     },
     {
       "id": "karpathy",
@@ -882,7 +882,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://latent.space/feed",
-      "recent_items": 18
+      "recent_items": 16
     },
     {
       "id": "nathan-lambert",
@@ -895,7 +895,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://www.interconnects.ai/feed",
-      "recent_items": 2
+      "recent_items": 1
     },
     {
       "id": "the-gradient",
@@ -973,7 +973,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-      "recent_items": 5
+      "recent_items": 4
     },
     {
       "id": "microsoft-research",
@@ -999,7 +999,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://blog.github.com/feed/",
-      "recent_items": 7
+      "recent_items": 6
     },
     {
       "id": "langchain",
@@ -1140,8 +1140,8 @@
       "kind": "专业作者",
       "platform": "博客",
       "language": "en",
-      "status": "feed_ok",
-      "feed_url": "https://vickiboykis.com/index.xml",
+      "status": "homepage_only",
+      "feed_url": null,
       "recent_items": 0
     },
     {
@@ -1181,7 +1181,7 @@
       "language": "zh",
       "status": "feed_ok",
       "feed_url": "https://sspai.com/feed",
-      "recent_items": 3
+      "recent_items": 2
     },
     {
       "id": "csss",
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "feed_ok",
       "feed_url": "https://news.ycombinator.com/rss",
-      "recent_items": 8
+      "recent_items": 6
     },
     {
       "id": "reddit-ml",
